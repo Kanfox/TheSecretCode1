@@ -5,6 +5,7 @@ public class PlayerMV : MonoBehaviour
 {
     [SerializeField] private float Speed = 5f;
     [SerializeField] private float JumpForce = 7f;
+    [SerializeField] private float ShiftSpeed = 10f;
     private Rigidbody rb;
     private float Horizontal;
     private float Vertical;
