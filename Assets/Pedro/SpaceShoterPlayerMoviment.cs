@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class SpaceShoterPlayerMoviment : MonoBehaviour
@@ -11,9 +12,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     [Header("Bullet")]
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private Transform firePoint;
-    [SerializeField] private float fireRate = 0.2f;
-    private float nextFireTime;
-
+    private bool isShotting = false;
     void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
@@ -22,10 +21,13 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     {
         _movement = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
 
-        if (Input.GetButtonDown("Jump") && Time.time >= nextFireTime)
+        if (Input.GetButtonDown("Jump"))
         {
+            if (!isShotting == false)
+                return;
+            isShotting = true;
+            StartCoroutine(Reload());
             Shoot();
-            nextFireTime = Time.time + fireRate;
         }
     }
     private void FixedUpdate()
@@ -35,5 +37,10 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     void Shoot()
     {
         Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+    }
+    IEnumerator Reload()
+    {
+        yield return new WaitForSeconds(0.25f);
+        isShotting = false;
     }
 }
