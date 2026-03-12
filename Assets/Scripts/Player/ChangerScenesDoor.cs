@@ -4,9 +4,8 @@ using UnityEngine.SceneManagement;
 public class ChangerScenesDoor : MonoBehaviour
 {
     public string NomeDaCena;
-    public float time = 3f;
    
-    public void TrocarCena()
+    public void Active()
     {
         SceneManager.LoadScene(NomeDaCena);
     }
