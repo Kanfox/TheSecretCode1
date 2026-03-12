@@ -5,7 +5,7 @@ public class SceneChanger : MonoBehaviour
 {
     public string nomeDaCena;
 
-    public void TrocarCena()
+    public void Active()
     {
         SceneManager.LoadScene(nomeDaCena);
     }
