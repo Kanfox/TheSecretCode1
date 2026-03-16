@@ -7,6 +7,6 @@ public class DoorChanceScene : MonoBehaviour, IInteractable
 
     public void Active()
     {  
-      SceneManager.LoadScene(NomeDaCena); 
+      SceneManager.LoadScene(NomeDaCena);
     }
 }
