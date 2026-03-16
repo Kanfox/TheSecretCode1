@@ -5,51 +5,60 @@ using UnityEngine.SceneManagement;
 
 public class Diologues : MonoBehaviour
 {
-    public TMP_Text textoDialogo;
-    public TMP_Text textoNome;
-    public string[] frases;
-    public string[] nomes;
-    private int indice = 0;
-    private bool finaldaIntrodução = false;
-    
     public string cena;
+    [Header("Introduçaõ")]
+    [Space(20)]
+    public TMP_Text textoDialogoInicio;
+    public TMP_Text textoNomeInicio;
+    public string[] frasesInicio;
+    public string[] nomesInicio;
+    private int indiceInicio = 0;
+    private bool finaldaIntrodução = false;
+    [Space(60)]
     [SerializeField] private UnityEvent opcao1;
     [SerializeField] private UnityEvent opcao2;
-    [Header("Pos Primeiras Opcões")]
-    [Space (20)]
-    private int indice2_1 = 0;
-    public string[] nomes2_1;
-    public string[] frases2_1;
-    public TMP_Text textoDialogo2_1;
-    public TMP_Text textoNome2_1;
-    private bool finaldaIntrodução2_1 = false;
-    [Header("Pos Primeiras Opcões2")]
     [Space(20)]
-    private int indice2_2 = 0;
-    public string[] nomes2_2;
-    public string[] frases2_2;
-    public TMP_Text textoDialogo2_2;
-    public TMP_Text textoNome2_2;
-    
-
-
+    [Header("Direto/Falar a verdade")]
+    [Space (20)]
+    private int indiceDireto = 0;
+    public string[] nomesDireto;
+    public string[] frasesDireto;
+    public TMP_Text textoDialogoDireto;
+    public TMP_Text textoNomeDireto;
+    private bool finaldaIntroduçãoDireto = false;
+    [Header("Prolongar")]
+    [Space(20)]
+    private int indiceProlongar = 0;
+    public string[] nomesProlongar;
+    public string[] frasesProlongar;
+    public TMP_Text textoDialogoProlongar;
+    public TMP_Text textoNomeProlongar;
+    private bool finaldaProlongacao = false;
+    [SerializeField] private UnityEvent opcaoFalarAVerdade;
+    [SerializeField] private UnityEvent opcaoBlefar;
+    [Header("Falar a Verdade")]
+    [Space(20)]
+    private int indiceVerdade = 0;
+    public string[] nomesVerdade;
+    public string[] frasesVerdade;
+    public TMP_Text textoDialogoVerdade;
+    public TMP_Text textoNomeVerdade;
+    private bool finaldaVerdade = false;
+    [Header("Blefar")]
+    [Space(20)]
+    private int indiceBlefar = 0;
+    public string[] nomesBlefar;
+    public string[] frasesBlefar;
+    public TMP_Text textoDialogoBlefar;
+    public TMP_Text textoNomeBlefar;
+    private bool finaldaBlefar = false;
     void Start()
     {
-        if (frases2_2 != null && frases2_2.Length > 0)
+        if (frasesInicio != null && frasesInicio.Length > 0)
         {
-            indice2_2 = 0;
-            textoNome2_2.text = nomes2_2[0];
-            textoDialogo2_2.text = frases2_2[0];
-        }
-        else
-        {
-            Debug.LogWarning("Nenhuma frase foi atribu�da ao di�logo!2.2");
-        }
-        if (frases != null && frases.Length > 0)
-        {
-            indice = 0;
-            textoNome.text = nomes[0];
-            textoDialogo.text = frases[0];
+            indiceInicio = 0;
+            textoNomeInicio.text = nomesInicio[0];
+            textoDialogoInicio.text = frasesInicio[0];
         }
         else
         {
@@ -63,20 +72,32 @@ public class Diologues : MonoBehaviour
         {
             ProximaFrase();
         }
-        else if (Input.GetKeyDown(KeyCode.E) && finaldaIntrodução2_1 == false)
+        else if (Input.GetKeyDown(KeyCode.E) && finaldaIntroduçãoDireto == false)
         {
             Opcao1();
+        }
+        else if (Input.GetKeyDown(KeyCode.E) && finaldaProlongacao == false)
+        {
+            Opcao2();
+        }
+        else if (Input.GetKeyDown(KeyCode.E) && finaldaVerdade == false)
+        {
+            FalarAVerdade();
+        }
+        else if (Input.GetKeyDown(KeyCode.E) && finaldaBlefar == false)
+        {
+
         }
     }
 
     void ProximaFrase()
     {
-        indice++;
+        indiceInicio++;
 
-        if (indice < frases.Length)
+        if (indiceInicio < frasesInicio.Length)
         {
-            textoNome.text = nomes[indice];
-            textoDialogo.text = frases[indice];
+            textoNomeInicio.text = nomesInicio[indiceInicio];
+            textoDialogoInicio.text = frasesInicio[indiceInicio];
         }
         else
         {
@@ -86,23 +107,24 @@ public class Diologues : MonoBehaviour
     }
     public void Opcao1()
     {
-        if (frases2_1 != null && frases2_1.Length > 0)
+        finaldaIntroduçãoDireto = true;
+        if (frasesDireto != null && frasesDireto.Length > 0)
         {
-            indice2_1 = 0;
-            textoNome2_1.text = nomes2_1[0];
-            textoDialogo2_1.text = frases2_1[0];
+            indiceDireto = 0;
+            textoNomeDireto.text = nomesDireto[0];
+            textoDialogoDireto.text = frasesDireto[0];
         }
         else
         {
             Debug.LogWarning("Nenhuma frase foi atribu�da ao di�logo!2.1");
         }
         finaldaIntrodução = true;
-        indice2_1++;
+        indiceDireto++;
 
-        if (indice2_1 < frases2_1.Length)
+        if (indiceDireto < frasesDireto.Length)
         {
-            textoNome2_1.text = nomes2_1[indice];
-            textoDialogo2_1.text = frases2_1[indice];
+            textoNomeDireto.text = nomesDireto[indiceInicio];
+            textoDialogoDireto.text = frasesDireto[indiceInicio];
         }
         else
         {
@@ -111,14 +133,87 @@ public class Diologues : MonoBehaviour
     }
     public void Opcao2()
     {
-        finaldaIntrodução = true;
-
-        if (frases2_2 != null && frases2_2.Length > 0)
+        finaldaProlongacao = true;
+        if (frasesProlongar != null && frasesProlongar.Length > 0)
         {
-            indice2_2 = 0;
-            textoNome2_2.text = nomes2_2[0];
-            textoDialogo2_2.text = frases2_2[0];
+            indiceProlongar = 0;
+            textoNomeProlongar.text = nomesProlongar[0];
+            textoDialogoProlongar.text = frasesProlongar[0];
         }
-        Debug.Log("Ele fica visivelmente magoado");
+        else
+        {
+            Debug.LogWarning("Nenhuma frase foi atribuida ao dialogo!op2");
+        }
+
+        finaldaIntrodução = true;
+        indiceProlongar++;
+
+        if (indiceProlongar < frasesProlongar.Length)
+        {
+            textoNomeProlongar.text = nomesProlongar[indiceProlongar];
+            textoDialogoProlongar.text = frasesProlongar[indiceProlongar];
+        }
+        else
+        {
+            opcaoFalarAVerdade.Invoke();
+            opcaoBlefar.Invoke();
+            finaldaProlongacao = false;
+        }
+    }
+    public void FalarAVerdade()
+    {
+        finaldaVerdade = true;
+        if (frasesVerdade != null && frasesVerdade.Length > 0)
+        {
+            indiceVerdade = 0;
+            textoNomeVerdade.text = nomesVerdade[0];
+            textoDialogoVerdade.text = frasesVerdade[0];
+        }
+        else
+        {
+            Debug.LogWarning("Nenhuma frase foi atribuida ao dialogo!Verdade");
+        }
+
+        finaldaProlongacao = true;
+        indiceVerdade++;
+
+        if (indiceVerdade < frasesVerdade.Length)
+        {
+            textoNomeVerdade.text = nomesVerdade[indiceVerdade];
+            textoDialogoVerdade.text = frasesVerdade[indiceVerdade];
+        }
+        else
+        {
+            finaldaVerdade = false;
+        }
+    }
+    public void Blefar()
+    {
+        finaldaBlefar = true;
+        if (frasesBlefar != null && frasesBlefar.Length > 0)
+        {
+            indiceBlefar = 0;
+            textoNomeBlefar.text = nomesBlefar[0];
+            textoDialogoBlefar.text = frasesBlefar[0];
+        }
+        else
+        {
+            Debug.LogWarning("Nenhuma frase foi atribuida ao dialogo!Blefar");
+        }
+
+        finaldaProlongacao = true;
+        indiceBlefar++;
+
+        if (indiceBlefar < frasesBlefar.Length)
+        {
+            textoNomeBlefar.text = nomesBlefar[indiceBlefar];
+            textoDialogoBlefar.text = frasesBlefar[indiceBlefar];
+        }
+        else
+        {
+            finaldaBlefar = false;
+            SceneManager.LoadScene("cena");
+
+        }
     }
 }
