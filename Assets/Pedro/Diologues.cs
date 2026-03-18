@@ -15,8 +15,8 @@ public class Diologues : MonoBehaviour
     private int indiceInicio = 0;
     private bool finaldaIntrodução = false;
     [Space(60)]
-    [SerializeField] private UnityEvent opcao1;
-    [SerializeField] private UnityEvent opcao2;
+    [SerializeField] private UnityEvent opcaoDireto;
+    [SerializeField] private UnityEvent opcaoProlongar;
     [Space(20)]
     [Header("Direto/Falar a verdade")]
     [Space (20)]
@@ -86,7 +86,7 @@ public class Diologues : MonoBehaviour
         }
         else if (Input.GetKeyDown(KeyCode.E) && finaldaBlefar == false)
         {
-
+            Blefar();
         }
     }
 
@@ -101,14 +101,14 @@ public class Diologues : MonoBehaviour
         }
         else
         {
-            opcao1.Invoke();
-            opcao2.Invoke();
+            opcaoDireto.Invoke();
+            opcaoProlongar.Invoke();
         }
     }
     public void Opcao1()
     {
         finaldaIntroduçãoDireto = true;
-        if (frasesDireto != null && frasesDireto.Length > 0)
+        if (frasesDireto != null && frasesDireto.Length >= 0)
         {
             indiceDireto = 0;
             textoNomeDireto.text = nomesDireto[0];
@@ -119,8 +119,6 @@ public class Diologues : MonoBehaviour
             Debug.LogWarning("Nenhuma frase foi atribu�da ao di�logo!2.1");
         }
         finaldaIntrodução = true;
-        indiceDireto++;
-
         if (indiceDireto < frasesDireto.Length)
         {
             textoNomeDireto.text = nomesDireto[indiceInicio];
@@ -130,6 +128,7 @@ public class Diologues : MonoBehaviour
         {
             Debug.Log("Você o socou");
         }
+        indiceDireto++;
     }
     public void Opcao2()
     {
@@ -146,8 +145,6 @@ public class Diologues : MonoBehaviour
         }
 
         finaldaIntrodução = true;
-        indiceProlongar++;
-
         if (indiceProlongar < frasesProlongar.Length)
         {
             textoNomeProlongar.text = nomesProlongar[indiceProlongar];
@@ -159,6 +156,7 @@ public class Diologues : MonoBehaviour
             opcaoBlefar.Invoke();
             finaldaProlongacao = false;
         }
+        indiceProlongar++;
     }
     public void FalarAVerdade()
     {
@@ -175,8 +173,6 @@ public class Diologues : MonoBehaviour
         }
 
         finaldaProlongacao = true;
-        indiceVerdade++;
-
         if (indiceVerdade < frasesVerdade.Length)
         {
             textoNomeVerdade.text = nomesVerdade[indiceVerdade];
@@ -186,6 +182,7 @@ public class Diologues : MonoBehaviour
         {
             finaldaVerdade = false;
         }
+        indiceVerdade++;
     }
     public void Blefar()
     {
@@ -202,8 +199,6 @@ public class Diologues : MonoBehaviour
         }
 
         finaldaProlongacao = true;
-        indiceBlefar++;
-
         if (indiceBlefar < frasesBlefar.Length)
         {
             textoNomeBlefar.text = nomesBlefar[indiceBlefar];
@@ -215,5 +210,6 @@ public class Diologues : MonoBehaviour
             SceneManager.LoadScene("cena");
 
         }
+        indiceBlefar++;
     }
 }
