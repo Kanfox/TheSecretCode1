@@ -1,9 +1,11 @@
 using UnityEngine;
+using UnityEngine.Events;
 
-public class Health : MonoBehaviour
+public class PlayerHealth : MonoBehaviour
 {
-    private int maxHealth = 100;
-    private int currentHealth = 100;
+    private int maxHealth = 3;
+    private int currentHealth = 3;
+    [SerializeField] UnityEvent death;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -13,7 +15,7 @@ public class Health : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
     public void Damage(int amount)
     {
@@ -30,6 +32,6 @@ public class Health : MonoBehaviour
     void Die()
     {
         Debug.Log("morreu");
-        Destroy(gameObject);
+        death.Invoke();
     }
 }
