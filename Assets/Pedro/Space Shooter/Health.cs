@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Health : MonoBehaviour
 {
@@ -7,15 +8,12 @@ public class Health : MonoBehaviour
     private int currentHealth = 100;
     [SerializeField] GameObject bulletPrefab;
     [SerializeField] Transform firePoint;
-    [SerializeField] int pointsToVictoryTotal = 1000;
-    [SerializeField] int pointsToVictoryCurrent = 0;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         currentHealth = maxHealth;
         StartCoroutine(Shoot());
     }
-
     // Update is called once per frame
     IEnumerator Shoot()
     {
