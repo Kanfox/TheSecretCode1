@@ -69,4 +69,8 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
             Debug.Log("Depois");
         }
     }
+    public void Resetar()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
 }
