@@ -52,6 +52,8 @@ public class Diologues : MonoBehaviour
     public TMP_Text textoDialogoBlefar;
     public TMP_Text textoNomeBlefar;
     private bool finaldaBlefar = true;
+    [Header("final")]
+    [SerializeField] private UnityEvent end;
     void Start()
     {
         if (frasesInicio != null && frasesInicio.Length > 0)
@@ -118,7 +120,7 @@ public class Diologues : MonoBehaviour
         }
         else
         {
-            Debug.Log("Você o socou");
+            end.Invoke();
         }
     }
     public void Opcao2()
@@ -150,6 +152,7 @@ public class Diologues : MonoBehaviour
         else
         {
             finaldaVerdade = true;
+            end.Invoke();
         }
 
     }
@@ -168,5 +171,9 @@ public class Diologues : MonoBehaviour
             finaldaBlefar = true;
             //SceneManager.LoadScene("cena");
         } 
+    }
+    public void Resetar()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }

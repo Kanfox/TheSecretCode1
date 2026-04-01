@@ -6,6 +6,7 @@ public class InfiniteSpawn : MonoBehaviour
     [SerializeField] private GameObject enemyPrefab;
     [SerializeField] private Transform spawnPrefab;
     private bool cooldown = false;
+    [SerializeField] private float cooldownTime = 5f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -22,7 +23,7 @@ public class InfiniteSpawn : MonoBehaviour
     }
     IEnumerator Spawn()
     {
-        yield return  new WaitForSeconds(5f);
+        yield return  new WaitForSeconds(cooldownTime);
         Instantiate(enemyPrefab, spawnPrefab);
         cooldown = false;
     }

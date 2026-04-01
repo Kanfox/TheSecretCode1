@@ -1,29 +1,19 @@
 using UnityEngine;
-using UnityEngine.Events;
 
-public class Bullet : MonoBehaviour
+public class EnemyBullet : MonoBehaviour
 {
-    [SerializeField] private UnityEvent damage;
-    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         Destroy(gameObject, 1.5f);
-
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.GetComponent<Health>() != null)
+        if (collision.GetComponent<PlayerHealth>() != null)
         {
             Debug.Log("Acertou");
-            Health health = collision.GetComponent<Health>();
-            health.Damage(34);
+            PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
+            playerHealth.Damage(1);
             Destroy(gameObject);
         }
     }
