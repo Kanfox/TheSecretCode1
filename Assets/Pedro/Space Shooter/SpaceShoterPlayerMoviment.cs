@@ -65,7 +65,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
             pointsText.text = pointsToVictoryCurrent.ToString() + "/" + pointsToVictoryTotal.ToString();
             yield return new WaitForSeconds(1);
             Debug.Log("Depois");
-            pointsToVictoryCurrent += 90;
+            pointsToVictoryCurrent += 30;
             Debug.Log("Depois");
         }
     }

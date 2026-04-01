@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -6,6 +7,7 @@ public class PlayerHealth : MonoBehaviour
     private int maxHealth = 3;
     private int currentHealth = 3;
     [SerializeField] UnityEvent death;
+    [SerializeField] TMP_Text healthBar;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,7 +17,7 @@ public class PlayerHealth : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        healthBar.text = currentHealth.ToString() + "/" + maxHealth.ToString();
     }
     public void Damage(int amount)
     {
