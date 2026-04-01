@@ -54,6 +54,8 @@ public class Diologues : MonoBehaviour
     private bool finaldaBlefar = true;
     [Header("final")]
     [SerializeField] private UnityEvent end;
+    public TMP_Text tuturial;
+
     void Start()
     {
         if (frasesInicio != null && frasesInicio.Length > 0)
@@ -64,7 +66,7 @@ public class Diologues : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("Nenhuma frase foi atribu�da ao di�logo!");
+            Debug.LogWarning("Nenhuma frase foi atribuida ao dialogo!");
         }
     }
 
@@ -72,6 +74,7 @@ public class Diologues : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.E) && finaldaIntrodução == false)
         {
+            tuturial.text = " ";
             ProximaFrase();
         }
         else if (Input.GetKeyDown(KeyCode.E) && finaldaIntroduçãoDireto == false)
