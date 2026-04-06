@@ -7,8 +7,13 @@ TextureImporter:
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
+<<<<<<< Updated upstream
     sRGBTexture: 1
     linearTexture: 0
+=======
+    sRGBTexture: 0
+    linearTexture: 1
+>>>>>>> Stashed changes
     fadeOut: 0
     borderMipMap: 0
     mipMapsPreserveCoverage: 0
@@ -17,7 +22,11 @@ TextureImporter:
     mipMapFadeDistanceEnd: 3
   bumpmap:
     convertToNormalMap: 0
+<<<<<<< Updated upstream
     externalNormalMap: 0
+=======
+    externalNormalMap: 1
+>>>>>>> Stashed changes
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
@@ -30,8 +39,13 @@ TextureImporter:
   generateCubemap: 6
   cubemapConvolution: 0
   seamlessCubemap: 0
+<<<<<<< Updated upstream
   textureFormat: 1
   maxTextureSize: 2048
+=======
+  textureFormat: -1
+  maxTextureSize: 4096
+>>>>>>> Stashed changes
   textureSettings:
     serializedVersion: 2
     filterMode: 1
@@ -54,7 +68,11 @@ TextureImporter:
   alphaUsage: 1
   alphaIsTransparency: 0
   spriteTessellationDetail: -1
+<<<<<<< Updated upstream
   textureType: 0
+=======
+  textureType: 1
+>>>>>>> Stashed changes
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -63,6 +81,7 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
+<<<<<<< Updated upstream
   applyGammaDecoding: 0
   swizzle: 50462976
   cookieLightType: 0
@@ -70,6 +89,15 @@ TextureImporter:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
+=======
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+>>>>>>> Stashed changes
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -82,7 +110,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
+<<<<<<< Updated upstream
     maxTextureSize: 2048
+=======
+    maxTextureSize: 4096
+>>>>>>> Stashed changes
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -95,7 +127,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Android
+<<<<<<< Updated upstream
     maxTextureSize: 2048
+=======
+    maxTextureSize: 4096
+>>>>>>> Stashed changes
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -108,7 +144,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: WebGL
+<<<<<<< Updated upstream
     maxTextureSize: 2048
+=======
+    maxTextureSize: 4096
+>>>>>>> Stashed changes
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -121,7 +161,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: iOS
+<<<<<<< Updated upstream
     maxTextureSize: 2048
+=======
+    maxTextureSize: 4096
+>>>>>>> Stashed changes
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -154,3 +198,13 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+<<<<<<< Updated upstream
+=======
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16772
+  packageName: Suit Character Pack - Generic
+  packageVersion: 1.0
+  assetPath: Assets/genSuit/Textures/Dark Blue/genSuit_DarkBlue_NM.tif
+  uploadId: 5395
+>>>>>>> Stashed changes
