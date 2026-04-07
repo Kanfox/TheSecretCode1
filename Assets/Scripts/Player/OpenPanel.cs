@@ -7,7 +7,7 @@ public class OpenPanel : MonoBehaviour, IInteractable
 
     public void Active()
     {
-        print("ativou");
-        panel.SetActive(true);
+       panel.SetActive(!panel.activeSelf);
+
     }
 }
