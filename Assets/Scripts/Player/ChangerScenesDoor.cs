@@ -7,6 +7,9 @@ public class ChangerScenesDoor : MonoBehaviour
    
     public void Active()
     {
-        SceneManager.LoadScene(NomeDaCena);
+        if (gameObject.CompareTag("Door"))
+        {
+            SceneManager.LoadScene(NomeDaCena);
+        }
     }
 }
