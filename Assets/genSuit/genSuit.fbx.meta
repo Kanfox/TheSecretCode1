@@ -1,5 +1,7 @@
 fileFormatVersion: 2
 guid: 7aea2d469d67de44f9dd680a5088c739
+<<<<<<< HEAD
+=======
 AssetOrigin:
   serializedVersion: 1
   productId: 16772
@@ -7,6 +9,7 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/genSuit/genSuit.fbx
   uploadId: 5395
+>>>>>>> cce7373bcb7b46337eac2b90bc60afa1363c7219
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable:
@@ -332,7 +335,11 @@ ModelImporter:
     animationDoRetargetingWarnings: 0
     importAnimatedCustomProperties: 0
     importConstraints: 0
+<<<<<<< HEAD
+    animationCompression: 1
+=======
     animationCompression: 3
+>>>>>>> cce7373bcb7b46337eac2b90bc60afa1363c7219
     animationRotationError: 0.5
     animationPositionError: 0.5
     animationScaleError: 0.5
@@ -407,11 +414,19 @@ ModelImporter:
     globalScale: 0.01
     rootMotionBoneName: 
     hasTranslationDoF: 0
+<<<<<<< HEAD
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+=======
     hasExtraRoot: 1
     skeletonHasParents: 0
   lastHumanDescriptionAvatarSource: {instanceID: 0}
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 3
+>>>>>>> cce7373bcb7b46337eac2b90bc60afa1363c7219
   humanoidOversampling: 1
   avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 0
@@ -421,3 +436,13 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+<<<<<<< HEAD
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16772
+  packageName: Suit Character Pack - Generic
+  packageVersion: 1.0
+  assetPath: Assets/genSuit/genSuit.fbx
+  uploadId: 5395
+=======
+>>>>>>> cce7373bcb7b46337eac2b90bc60afa1363c7219
