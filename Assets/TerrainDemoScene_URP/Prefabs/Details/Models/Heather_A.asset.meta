@@ -1,4 +1,5 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 211a44eba6f5ca34ea3d3ac34bbc3469
 NativeFormatImporter:
   externalObjects: {}
@@ -13,3 +14,12 @@ AssetOrigin:
   packageVersion: 1.0.3
   assetPath: Assets/TerrainDemoScene_URP/Prefabs/Details/Models/Heather_A.asset
   uploadId: 727820
+=======
+guid: 7aa5750a8443d8f4abea38ab4ef13f87
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+>>>>>>> parent of 65499b9 (Revert ".")
