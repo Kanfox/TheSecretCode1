@@ -1,7 +1,8 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
-public class ChangerScenesDoor : MonoBehaviour
+public class ChangerScenesDoor : MonoBehaviour, IInteractable
 {
     public string NomeDaCena;
    
@@ -9,7 +10,12 @@ public class ChangerScenesDoor : MonoBehaviour
     {
         if (gameObject.CompareTag("Door"))
         {
-            SceneManager.LoadScene(NomeDaCena);
+            StartCoroutine(TrocarCenaComDelay(2f)); 
         }
+    }
+    IEnumerator TrocarCenaComDelay(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        SceneManager.LoadScene(NomeDaCena);
     }
 }
