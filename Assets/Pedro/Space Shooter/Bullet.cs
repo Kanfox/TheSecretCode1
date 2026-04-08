@@ -2,10 +2,11 @@ using UnityEngine;
 
 public class Bullet : MonoBehaviour
 {
+    [SerializeField] private GameObject parent;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Destroy(gameObject, 1.5f);
+        Destroy(parent, 1.5f);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -14,7 +15,7 @@ public class Bullet : MonoBehaviour
             Debug.Log("Acertou");
             Health health = collision.GetComponent<Health>();
             health.Damage(34);
-            Destroy(gameObject);
+            Destroy(parent);
         }
     }
 }

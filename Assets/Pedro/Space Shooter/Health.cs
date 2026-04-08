@@ -18,7 +18,7 @@ public class Health : MonoBehaviour
     IEnumerator Shoot()
     {
         yield return new WaitForSeconds(1.57437373f);
-        Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+        Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
         yield return 20;
     }
     public void Damage(int amount)

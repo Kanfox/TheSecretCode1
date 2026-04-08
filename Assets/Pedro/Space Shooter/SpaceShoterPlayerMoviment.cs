@@ -50,7 +50,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     }
     void Shoot()
     {
-        Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+        Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
     }
     IEnumerator Reload()
     {
