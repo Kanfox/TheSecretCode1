@@ -15,7 +15,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Cena Start.unity
     guid: dca09b5c40ed7804599451707b5a3863
   - enabled: 1
-    path: Assets/Scenes/CenaTesteSpaceShoter.unity
+    path: Assets/Scenes/SpaceShooter.unity
     guid: 1cb807f7e1807d2439e071a08dd1e393
   - enabled: 1
     path: Assets/Scenes/Interrogation.unity
