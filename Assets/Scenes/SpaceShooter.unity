@@ -1492,9 +1492,6 @@ MonoBehaviour:
   _speed: 5
   bulletPrefab: {fileID: 8235123435950737450, guid: 4a5526bda6a9a7a4f92c14c0c2d62e94, type: 3}
   firePoint: {fileID: 1045115483}
-  pointsToVictoryTotal: 1000
-  pointsToVictoryCurrent: 0
-  pointsText: {fileID: 295109963}
 --- !u!1 &1045115482
 GameObject:
   m_ObjectHideFlags: 0
@@ -1872,6 +1869,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -179.752
       objectReference: {fileID: 0}
+    - target: {fileID: 7930145023660139624, guid: 366706a4131605546b4162c390a8cdff, type: 3}
+      propertyPath: pointsText
+      value: 
+      objectReference: {fileID: 295109963}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
