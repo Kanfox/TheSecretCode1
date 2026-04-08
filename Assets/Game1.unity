@@ -529,9 +529,11 @@ MonoBehaviour:
   panel: {fileID: 1342043193}
   texto: {fileID: 1690491080}
   frases:
-  - 1
-  - 2
-  - 3
+  - "Governador: Alan Turing, voc\xEA ter que nos ajudar a decifrar as criptografias,
+    se falhar a Alemanha ganhara e espalhara seu imperador em todo o mundo."
+  - "Governador: voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
+  - 'Alan Turing: sim'
+  - "Governador: ent\xE3o comece a trabalhar agora!"
 --- !u!135 &1630429332
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -756,7 +758,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 451c9ac28e2f30240ae1ca4241ce35a2, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -822,7 +824,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: -814.26373, w: -90.582016}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1690491081
