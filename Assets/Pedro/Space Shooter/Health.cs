@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -6,6 +7,9 @@ public class Health : MonoBehaviour
 {
     private int maxHealth = 100;
     private int currentHealth = 100;
+    private int maxPoints = 1000;
+    private int currentPoints = 0;
+    [SerializeField] private TMP_Text pointsText;
     [SerializeField] GameObject bulletPrefab;
     [SerializeField] Transform firePoint;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -13,6 +17,15 @@ public class Health : MonoBehaviour
     {
         currentHealth = maxHealth;
         StartCoroutine(Shoot());
+    }
+    private void Update()
+    {
+        pointsText.text = currentPoints + "/" + maxPoints;
+
+        if (currentPoints >= maxPoints)
+        {
+            print("win");
+        }
     }
     // Update is called once per frame
     IEnumerator Shoot()
@@ -36,6 +49,7 @@ public class Health : MonoBehaviour
     void Die()
     {
         Debug.Log("morreu");
+        currentPoints += 100;
         Destroy(gameObject);
     }
 }
