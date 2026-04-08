@@ -10,7 +10,7 @@ public class ChangerScenesDoor : MonoBehaviour, IInteractable
     {
         if (gameObject.CompareTag("Door"))
         {
-            StartCoroutine(TrocarCenaComDelay(2f)); 
+            StartCoroutine(TrocarCenaComDelay(1f));
         }
     }
     IEnumerator TrocarCenaComDelay(float delay)
