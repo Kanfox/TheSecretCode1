@@ -12,7 +12,6 @@ public class Bullet : MonoBehaviour
     {
         if(collision.GetComponent<Health>() != null)
         {
-            Debug.Log("Acertou");
             Health health = collision.GetComponent<Health>();
             health.Damage(34);
             Destroy(parent);
