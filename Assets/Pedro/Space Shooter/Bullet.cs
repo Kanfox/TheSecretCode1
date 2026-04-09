@@ -13,7 +13,7 @@ public class Bullet : MonoBehaviour
         if(collision.GetComponent<Health>() != null)
         {
             Health health = collision.GetComponent<Health>();
-            health.Damage(34);
+            health.Damage(1);
             Destroy(parent);
         }
     }

@@ -8,8 +8,8 @@ using UnityEngine.SceneManagement;
 public class Health : MonoBehaviour
 {
     [Header("Health")]
-    private int maxHealth = 100;
-    private int currentHealth = 100;
+    private int maxHealth = 3;
+    private int currentHealth = 3;
     [Header("Objetos Serializados")]
     [SerializeField] GameObject bulletPrefab;
     [SerializeField] Transform firePoint;
