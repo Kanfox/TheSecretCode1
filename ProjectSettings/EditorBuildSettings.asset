@@ -9,11 +9,11 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
+    path: Assets/Scenes/Title.unity
+    guid: dca09b5c40ed7804599451707b5a3863
+  - enabled: 1
     path: Assets/Scenes/Cena Jogo.unity
     guid: f6a7a7d060ffab7419abbcb0ba6dbe59
-  - enabled: 1
-    path: Assets/Scenes/Cena Start.unity
-    guid: dca09b5c40ed7804599451707b5a3863
   - enabled: 1
     path: Assets/Scenes/SpaceShooter.unity
     guid: 1cb807f7e1807d2439e071a08dd1e393

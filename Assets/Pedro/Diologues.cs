@@ -170,9 +170,8 @@ public class Diologues : MonoBehaviour
         }
         else
         {
-            Debug.Log("Barra");
             finaldaBlefar = true;
-            //SceneManager.LoadScene("cena");
+            SceneManager.LoadScene(cena);
         } 
     }
     public void Resetar()

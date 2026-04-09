@@ -12,7 +12,6 @@ public class EnemyBullet : MonoBehaviour
     {
         if (collision.GetComponent<PlayerHealth>() != null)
         {
-            Debug.Log("Acertou");
             PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
             playerHealth.Damage(1);
             Destroy(parent);
