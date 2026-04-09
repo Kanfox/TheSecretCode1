@@ -1,11 +1,11 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using TMPro;
 
 public class OpenPanel2 : MonoBehaviour, IInteractable
 {
     public GameObject panel;
 
-    [Header("Sistema de Código")]
+    [Header("Sistema de CÃ³digo")]
     public string[] palavras = { "GUERRA", "CODIGO", "TURING", "SENHA" };
 
     public TMP_Text textoEmbaralhado;
@@ -13,9 +13,42 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
 
     private string palavraAtual;
 
+    void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+
+    void Update()
+    {
+        // verifica se existe algum painel com a tag "UI" ativo
+        GameObject[] paineis = GameObject.FindGameObjectsWithTag("UI");
+
+        bool algumAtivo = false;
+
+        foreach (GameObject p in paineis)
+        {
+            if (p.activeInHierarchy)
+            {
+                algumAtivo = true;
+                break;
+            }
+        }
+
+        if (algumAtivo)
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+        else
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+    }
+
     public void Active()
     {
-        // Só abre, nunca fecha aqui
         if (!panel.activeSelf)
         {
             panel.SetActive(true);
@@ -61,7 +94,8 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
         {
             Debug.Log("Acertou!");
             LiberarMinigame();
-            panel.SetActive(false); // fecha só aqui
+
+            panel.SetActive(false);
         }
         else
         {
