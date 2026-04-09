@@ -11,17 +11,22 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
     public TMP_Text textoEmbaralhado;
     public TMP_InputField input;
 
+    [Header("UI Feedback")]
+    public TMP_Text resultadoTexto;
+
     private string palavraAtual;
+    private int indiceAtual = 0; // 👈 controla progresso
 
     void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        resultadoTexto.text = "";
     }
 
     void Update()
     {
-        // verifica se existe algum painel com a tag "UI" ativo
         GameObject[] paineis = GameObject.FindGameObjectsWithTag("UI");
 
         bool algumAtivo = false;
@@ -52,13 +57,15 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
         if (!panel.activeSelf)
         {
             panel.SetActive(true);
-            GerarCodigo();
+            indiceAtual = 0; // reinicia
+            ProximaPalavra();
+            resultadoTexto.text = "";
         }
     }
 
-    void GerarCodigo()
+    void ProximaPalavra()
     {
-        palavraAtual = palavras[Random.Range(0, palavras.Length)];
+        palavraAtual = palavras[indiceAtual];
 
         string embaralhada;
 
@@ -92,14 +99,26 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
     {
         if (input.text.ToUpper() == palavraAtual)
         {
-            Debug.Log("Acertou!");
-            LiberarMinigame();
+            resultadoTexto.text = "Acertou!";
 
-            panel.SetActive(false);
+            indiceAtual++;
+
+            // 👇 ainda tem palavras?
+            if (indiceAtual < palavras.Length)
+            {
+                ProximaPalavra();
+            }
+            else
+            {
+                // 👇 terminou todas
+                resultadoTexto.text = "Você completou tudo!";
+                LiberarMinigame();
+                panel.SetActive(false);
+            }
         }
         else
         {
-            Debug.Log("Errou!");
+            resultadoTexto.text = "Errou! Tente novamente.";
         }
     }
 
