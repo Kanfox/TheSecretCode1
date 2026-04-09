@@ -426,7 +426,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7f188e2f524dc648a52458895e15673, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
-  nomeDaCena: Game1
+  nomeDaCena: SpaceShooter
 --- !u!4 &136918196
 Transform:
   m_ObjectHideFlags: 0
