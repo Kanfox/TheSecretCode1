@@ -116,7 +116,6 @@ public class Diologues : MonoBehaviour
         finaldaIntroduçãoDireto = false;
         if (indiceDireto < frasesDireto.Length)
         {
-            Debug.Log("gun direto");
             textoNomeDireto.text = nomesDireto[indiceDireto];
             textoDialogoDireto.text = frasesDireto[indiceDireto];
             indiceDireto++;

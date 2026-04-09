@@ -44,4 +44,13 @@ public class Health : MonoBehaviour
         pointsEvent.Invoke();
         Destroy(gameObject);
     }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.GetComponent<PlayerHealth>() != null)
+        {
+            PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
+            playerHealth.Damage(1);
+            Destroy(gameObject);
+        }
+    }
 }
