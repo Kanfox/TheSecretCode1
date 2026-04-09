@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class OpenPanel2 : MonoBehaviour, IInteractable
 {
@@ -14,8 +15,12 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
     [Header("UI Feedback")]
     public TMP_Text resultadoTexto;
 
+    [Header("Botão de Minigame")]
+    public GameObject botaoMinigame; // 👈 botão que aparece no final
+    public string nomeCena; // 👈 nome da cena do minigame
+
     private string palavraAtual;
-    private int indiceAtual = 0; // 👈 controla progresso
+    private int indiceAtual = 0;
 
     void Start()
     {
@@ -23,6 +28,7 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
         Cursor.visible = false;
 
         resultadoTexto.text = "";
+        botaoMinigame.SetActive(false); // começa escondido
     }
 
     void Update()
@@ -57,9 +63,10 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
         if (!panel.activeSelf)
         {
             panel.SetActive(true);
-            indiceAtual = 0; // reinicia
+            indiceAtual = 0;
             ProximaPalavra();
             resultadoTexto.text = "";
+            botaoMinigame.SetActive(false); // garante que tá escondido
         }
     }
 
@@ -100,26 +107,31 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
         if (input.text.ToUpper() == palavraAtual)
         {
             resultadoTexto.text = "Acertou!";
-
             indiceAtual++;
 
-            // 👇 ainda tem palavras?
             if (indiceAtual < palavras.Length)
             {
                 ProximaPalavra();
             }
             else
             {
-                // 👇 terminou todas
                 resultadoTexto.text = "Você completou tudo!";
                 LiberarMinigame();
-                panel.SetActive(false);
+
+                // 👇 mostra o botão ao invés de fechar
+                botaoMinigame.SetActive(true);
             }
         }
         else
         {
             resultadoTexto.text = "Errou! Tente novamente.";
         }
+    }
+
+    // 👇 CHAMAR NO BOTÃO
+    public void IrParaMinigame()
+    {
+        SceneManager.LoadScene(nomeCena);
     }
 
     void LiberarMinigame()
