@@ -293,13 +293,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 277119494342270915, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
+      propertyPath: m_Radius
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 699204619768258944, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
       propertyPath: text
       value: 
       objectReference: {fileID: 1474680325}
     - target: {fileID: 4559276402229116111, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
       propertyPath: far clip plane
-      value: 500
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4559276402283806924, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
       propertyPath: m_AnchoredPosition.y
