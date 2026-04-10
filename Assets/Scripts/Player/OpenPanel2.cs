@@ -7,7 +7,7 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
     public GameObject panel;
 
     [Header("Sistema de Código")]
-    public string[] palavras = { "GUERRA", "CODIGO", "TURING", "SENHA" };
+    public string[] palavras = { "Vamos atacar agora, tropa aérea chegando" };
 
     public TMP_Text textoEmbaralhado;
     public TMP_InputField input;
