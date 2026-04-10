@@ -1631,7 +1631,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a35abd1e6f957d24dac5cb026fe1c816, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Diologues
-  cena: Game1
+  cena: Title
   textoDialogoInicio: {fileID: 1715158452}
   textoNomeInicio: {fileID: 1058565120}
   frasesInicio:
