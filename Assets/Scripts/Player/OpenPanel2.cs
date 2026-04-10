@@ -127,13 +127,6 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
             resultadoTexto.text = "Errou! Tente novamente.";
         }
     }
-
-    // 👇 CHAMAR NO BOTÃO
-    public void IrParaMinigame()
-    {
-        SceneManager.LoadScene(nomeCena);
-    }
-
     void LiberarMinigame()
     {
         Debug.Log("Minigame liberado!");
