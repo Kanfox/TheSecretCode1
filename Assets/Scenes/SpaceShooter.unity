@@ -725,7 +725,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1018464294}
         m_TargetAssemblyTypeName: SpaceShoterPlayerMoviment, Assembly-CSharp
         m_MethodName: Resetar
         m_Mode: 1
