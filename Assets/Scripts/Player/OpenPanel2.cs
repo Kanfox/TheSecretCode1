@@ -119,7 +119,7 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
             else
             {
                 resultadoTexto.text = "Você completou tudo!";
-                LiberarMinigame();
+                
 
                 // 👇 mostra o botão ao invés de fechar
                 botaoMinigame.SetActive(true);
@@ -130,9 +130,5 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
         {
             resultadoTexto.text = "Errou! Tente novamente.";
         }
-    }
-    void LiberarMinigame()
-    {
-        Debug.Log("Minigame liberado!");
     }
 }
