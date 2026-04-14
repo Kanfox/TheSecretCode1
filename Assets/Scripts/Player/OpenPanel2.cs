@@ -16,7 +16,8 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
     public TMP_Text resultadoTexto;
 
     [Header("Botão de Minigame")]
-    public GameObject botaoMinigame; // 👈 botão que aparece no final
+    public GameObject botaoMinigame;// 👈 botão que aparece no final
+    public GameObject botaoMinigame2;
     public string nomeCena; // 👈 nome da cena do minigame
 
     private string palavraAtual;
@@ -29,6 +30,7 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
 
         resultadoTexto.text = "";
         botaoMinigame.SetActive(false); // começa escondido
+        botaoMinigame2.SetActive(false);
     }
 
     void Update()
@@ -67,6 +69,7 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
             ProximaPalavra();
             resultadoTexto.text = "";
             botaoMinigame.SetActive(false); // garante que tá escondido
+            botaoMinigame2.SetActive(false);
         }
     }
 
@@ -120,6 +123,7 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
 
                 // 👇 mostra o botão ao invés de fechar
                 botaoMinigame.SetActive(true);
+                botaoMinigame2.SetActive(true);
             }
         }
         else
