@@ -1,11 +1,13 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class End : MonoBehaviour
 {
     public TMP_Text textoEndFrase;
     public string[] frasesEnd;
     private int indiceEnd = 0;
+    [SerializeField] private UnityEvent botao;
     void Start()
     {
         if (frasesEnd != null && frasesEnd.Length > 0)
@@ -36,7 +38,7 @@ public class End : MonoBehaviour
         }
         else
         {
-            Debug.Log("Teste");
+            botao.Invoke();
         }
     }
 }
