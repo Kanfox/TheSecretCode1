@@ -744,7 +744,7 @@ MonoBehaviour:
   m_text: "Nome: Desconhecido.\nNacionalidade: Desconhecida.\n  Sobre:                                                           
     .\n Um suspeito de ser um espi\xE3o alem\xE3o. Tem um pavil curto, o qu\xEA faz
     contar o que n\xE3o devia. O encontramos fazendo discurso de \xF3dio contra italianos
-    e parece apoiar a Alemanha."
+    e parece apoiar a Alemanha.\n N\xE3o temos provas que confirmem"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
