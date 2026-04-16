@@ -2117,6 +2117,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7420519963854032394, guid: 09e46732df87dbb4cbe6441bc0d29e45, type: 3}
+      propertyPath: cena
+      value: Interrogation
+      objectReference: {fileID: 0}
+    - target: {fileID: 7420519963854032394, guid: 09e46732df87dbb4cbe6441bc0d29e45, type: 3}
       propertyPath: pointText
       value: 
       objectReference: {fileID: 295109963}

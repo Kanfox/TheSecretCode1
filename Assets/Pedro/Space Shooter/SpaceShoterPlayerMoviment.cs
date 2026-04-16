@@ -1,8 +1,6 @@
 using System.Collections;
-using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
 public class SpaceShoterPlayerMoviment : MonoBehaviour
 {
     [Header("Physics")]
@@ -15,17 +13,9 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private Transform firePoint;
     private bool isShotting = false;
-    [Header("points")]
-    [SerializeField] int pointsToVictoryTotal = 1000;
-    [SerializeField] public int pointsToVictoryCurrent = 0;
-    [SerializeField] TMP_Text pointsText;
     void Start()
     {
-        pointsToVictoryTotal = 1000;
-        pointsToVictoryCurrent = 0;
-
         _rb = GetComponent<Rigidbody2D>();
-        StartCoroutine(Points());
     }
     void Update()
     {
@@ -38,10 +28,6 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
             isShotting = true;
             StartCoroutine(Reload());
             Shoot();
-        }
-        if (pointsToVictoryTotal <= pointsToVictoryCurrent)
-        {
-            SceneManager.LoadScene("Interrogation");
         }
     }
     private void FixedUpdate()
@@ -56,15 +42,6 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     {
         yield return new WaitForSeconds(0.25f);
         isShotting = false;
-    }
-    IEnumerator Points(int ganho = 10)
-    {
-        while (true)
-        {
-            pointsText.text = pointsToVictoryCurrent.ToString() + "/" + pointsToVictoryTotal.ToString();
-            yield return new WaitForSeconds(1);
-            pointsToVictoryCurrent += 30;
-        }
     }
     public void Resetar()
     {

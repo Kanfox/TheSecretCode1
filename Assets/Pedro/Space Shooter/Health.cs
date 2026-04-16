@@ -1,12 +1,10 @@
 using System.Collections;
-using System.Runtime.InteropServices;
-using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.SceneManagement;
 
 public class Health : MonoBehaviour
 {
+    private IPointble pointble;
     [Header("Health")]
     [SerializeField]private int maxHealth = 2;
     [SerializeField]private int currentHealth = 2;
@@ -18,6 +16,7 @@ public class Health : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
+        pointble = FindFirstObjectByType<Points>();
         StartCoroutine(Shoot());
     }
     // Update is called once per frame
@@ -43,6 +42,7 @@ public class Health : MonoBehaviour
     {
         pointsEvent.Invoke();
         Destroy(gameObject);
+        pointble.VictoryThing(100);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
