@@ -1,22 +1,23 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class Points : MonoBehaviour
+public class Points : MonoBehaviour, IPointble
 {
-    //int maxPoints = 1000;
-    //int currentPoints = 0;
-    //[SerializeField] TMP_Text pointText;
-    //void Update()
-    //{
-    //    pointText.text = currentPoints.ToString() + "/" + maxPoints.ToString();
-    //
-      //  if (currentPoints >= maxPoints)
-        //{
-          //  print("win");
-       // } 
-    //}
-    //public void WinningPoints()
-    //{
-    //    currentPoints += 100;
-    //}
+    [SerializeField] private string cena;
+    [SerializeField] private int currentpoints;
+    [SerializeField] private int maxPoints = 1000;
+    [SerializeField] private TMP_Text pointText;
+    public void Update()
+    {
+        pointText.text = currentpoints + "/" + maxPoints;
+    }
+
+    public void VictoryThing(int pointsToVictory)
+    {
+        currentpoints += pointsToVictory;
+        if (currentpoints < maxPoints)
+            return;
+        SceneManager.LoadScene(cena);
+    }
 }
