@@ -19,7 +19,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     }
     void Update()
     {
-        _movement = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
+        _movement = new Vector2(Input.GetAxis("HorizontalShooter"), Input.GetAxis("VerticalShooter"));
 
         if (Input.GetButtonDown("Jump"))
         {
