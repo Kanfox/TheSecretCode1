@@ -61,7 +61,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.7557583
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
       propertyPath: m_LocalRotation.w
@@ -206,6 +206,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c41736757a6e1d4d8b624dc81466b8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 2
+  currentHealth: 2
   bulletPrefab: {fileID: 6788998682154369813, guid: abf5d9a6f239a084a921ab7ee4085f4e, type: 3}
   firePoint: {fileID: 516418296634957917}
   pointsEvent:
