@@ -6,7 +6,7 @@ public class Bullet : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Destroy(parent, 1.5f);
+        Destroy(parent, 2.5f);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
