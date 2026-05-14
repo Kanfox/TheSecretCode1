@@ -109,8 +109,8 @@ InputManager:
     positiveButton: right
     altNegativeButton: d
     altPositiveButton: a
-    gravity: 0
-    dead: 0
+    gravity: 3
+    dead: 0.001
     sensitivity: 3
     snap: 0
     invert: 0
@@ -125,8 +125,8 @@ InputManager:
     positiveButton: up
     altNegativeButton: s
     altPositiveButton: w
-    gravity: 0
-    dead: 0
+    gravity: 3
+    dead: 0.001
     sensitivity: 3
     snap: 0
     invert: 0
