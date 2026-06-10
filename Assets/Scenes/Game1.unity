@@ -413,7 +413,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2028876439}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: OpenPanel2, Assembly-CSharp
         m_MethodName: Verificar
         m_Mode: 1
@@ -1991,6 +1991,114 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1874837276086389017, guid: a62ebb512b53f2844b5b312cc82e6bcc, type: 3}
   m_PrefabInstance: {fileID: 840155737}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &847377916 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+  m_PrefabInstance: {fileID: 1173745674}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &847377917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847377916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06cec290319de5a4aa7614f78b44ab42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OpenPanel2
+  panel: {fileID: 1054137131}
+  palavras:
+  - VAMOS
+  - ATACAR
+  - AGORA
+  - TROPA
+  - AEREA
+  - CHEGANDO
+  textoEmbaralhado: {fileID: 307621575}
+  input: {fileID: 251800740}
+  resultadoTexto: {fileID: 462217110}
+  botaoMinigame: {fileID: 1501419796}
+  botaoMinigame2: {fileID: 667333280}
+  nomeCena: SpaceShooter
+--- !u!65 &847377919
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847377916}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.4553685, y: 0.51835847, z: 0.56627566}
+  m_Center: {x: 0.012779177, y: 0.24082382, z: -0.21686158}
+--- !u!23 &847377921
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847377916}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &847377922
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847377916}
+  m_Mesh: {fileID: -2419942016715492537, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
 --- !u!1 &868447979
 GameObject:
   m_ObjectHideFlags: 1
@@ -2325,6 +2433,87 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1173745674
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.5633
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.5633
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3.5633
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.27
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.989
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.41
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.70954096
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.70466423
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -89.605
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      propertyPath: m_Name
+      value: typewriter-black
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 847377919}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 847377917}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 847377922}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 847377921}
+  m_SourcePrefab: {fileID: 100100000, guid: a67d36a656bb5754099098e448ac75cb, type: 3}
 --- !u!1 &1247670014
 GameObject:
   m_ObjectHideFlags: 0
@@ -3601,14 +3790,13 @@ GameObject:
   - component: {fileID: 2028876436}
   - component: {fileID: 2028876435}
   - component: {fileID: 2028876434}
-  - component: {fileID: 2028876439}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!135 &2028876434
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -3722,32 +3910,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2028876439
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2028876433}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06cec290319de5a4aa7614f78b44ab42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::OpenPanel2
-  panel: {fileID: 1054137131}
-  palavras:
-  - VAMOS
-  - ATACAR
-  - AGORA
-  - TROPA
-  - AEREA
-  - CHEGANDO
-  textoEmbaralhado: {fileID: 307621575}
-  input: {fileID: 251800740}
-  resultadoTexto: {fileID: 462217110}
-  botaoMinigame: {fileID: 1501419796}
-  botaoMinigame2: {fileID: 667333280}
-  nomeCena: SpaceShooter
 --- !u!1001 &3787909127762585046
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3824,3 +3986,4 @@ SceneRoots:
   - {fileID: 1740678122}
   - {fileID: 1247670016}
   - {fileID: 1124809592}
+  - {fileID: 1173745674}
