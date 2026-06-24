@@ -413,7 +413,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 2129706619}
         m_TargetAssemblyTypeName: OpenPanel2, Assembly-CSharp
         m_MethodName: Verificar
         m_Mode: 1
@@ -3953,7 +3953,7 @@ MonoBehaviour:
   resultadoTexto: {fileID: 462217110}
   botaoMinigame: {fileID: 1501419796}
   botaoMinigame2: {fileID: 667333280}
-  nomeCena: SpaceShooter
+  nomeCena: Space Shooter
 --- !u!65 &2129706621
 BoxCollider:
   m_ObjectHideFlags: 0
