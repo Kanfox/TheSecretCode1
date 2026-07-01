@@ -483,24 +483,8 @@ ModelImporter:
     removeConstantScaleCurves: 0
     motionNodeName: 
     animationImportErrors: 
-    animationImportWarnings: "\nClip 'Take 001' has import animation warnings that
-      might lower retargeting quality:\nNote: Activate translation DOF on avatar
-      to improve retargeting quality.\n\t'MHuman_Chest' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n"
-    animationRetargetingWarnings: "\nRetargeting quality report for clip 'Take 001':\n\tLeftLowerLeg
-      average position error 0.4 mm and maximum position error 7.6 mm at time 0:
-      0 (0.0%) Frame 0\n\tRightLowerLeg average position error 0.4 mm and maximum
-      position error 7.6 mm at time 0: 0 (0.0%) Frame 0\n\tLeftUpperArm average position
-      error 6.9 mm and maximum position error 10.5 mm at time 8:27 (51.7%) Frame
-      267\n\tLeftLowerArm average position error 4.4 mm and maximum position error
-      7.9 mm at time 9:25 (57.2%) Frame 295\n\tLeftHand average position error 4.5
-      mm and maximum position error 10.2 mm at time 8:27 (51.7%) Frame 267\n\tRightUpperArm
-      average position error 6.7 mm and maximum position error 12.2 mm at time 8:
-      9 (48.3%) Frame 249\n\tRightLowerArm average position error 5.1 mm and maximum
-      position error 11.1 mm at time 8: 0 (46.5%) Frame 240\n\tRightHand average
-      position error 4.3 mm and maximum position error 10.1 mm at time 8:27 (51.7%)
-      Frame 267\n\tHead average position error 8.5 mm and maximum position error
-      13.9 mm at time 8: 9 (48.3%) Frame 249\n"
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 1
     importAnimatedCustomProperties: 0
     importConstraints: 0
