@@ -4008,6 +4008,7 @@ MonoBehaviour:
   resultadoTexto: {fileID: 462217110}
   botaoMinigame: {fileID: 1501419796}
   botaoMinigame2: {fileID: 667333280}
+  "bot\xE3odeConclus\xE3o": {fileID: 126707705}
   nomeCena: Space Shooter
 --- !u!65 &2129706621
 BoxCollider:
