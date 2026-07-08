@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class Bombe : MonoBehaviour, IAmACollectableItem
 {
     private Outline _outline;
-    private BetaInventory _inventory;
+    [SerializeField] private BetaInventory _inventory;
 
     public void Collect()
     {

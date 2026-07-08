@@ -591,6 +591,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: adf3be88ef4e13046a3f918ba800cd45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bombe
+  _inventory: {fileID: 1853608208}
 --- !u!65 &1556266904
 BoxCollider:
   m_ObjectHideFlags: 0
