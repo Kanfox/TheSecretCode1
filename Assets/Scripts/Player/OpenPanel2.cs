@@ -16,9 +16,10 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
     public TMP_Text resultadoTexto;
 
     [Header("Botão de Minigame")]
-    public GameObject botaoMinigame;// 👈 botão que aparece no final
+    public GameObject botaoMinigame;
     public GameObject botaoMinigame2;
-    public string nomeCena; // 👈 nome da cena do minigame
+    [SerializeField] private GameObject botãodeConclusão;
+    public string nomeCena; 
 
     private string palavraAtual;
     private int indiceAtual = 0;
@@ -121,9 +122,9 @@ public class OpenPanel2 : MonoBehaviour, IInteractable
                 resultadoTexto.text = "Você completou tudo!";
                 
 
-                // 👇 mostra o botão ao invés de fechar
                 botaoMinigame.SetActive(true);
                 botaoMinigame2.SetActive(true);
+                botãodeConclusão.SetActive(false);
             }
         }
         else
