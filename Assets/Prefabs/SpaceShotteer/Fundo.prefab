@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 3815948150147545414}
   - component: {fileID: 4262065566974019007}
   - component: {fileID: 6037705584574950987}
-  - component: {fileID: 7420519963854032394}
   m_Layer: 0
   m_Name: Fundo
   m_TagString: Untagged
@@ -112,16 +111,3 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &7420519963854032394
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7975686493812637624}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 778478f3c7f5e7a47b1f8074b0b024a5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Points
-  pointText: {fileID: 0}
