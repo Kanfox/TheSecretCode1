@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class MenuSpaceShotter : MonoBehaviour
 {
+    [Header("Booleana")]
+    [SerializeField] bool _isMenuActive = false;
     [Header("GameObject")]
     private GameObject _menu;
     [Header("Events")]
@@ -13,6 +15,7 @@ public class MenuSpaceShotter : MonoBehaviour
     void Start()
     {
         _menu = GameController.Instance.Menu;
+        _menu.SetActive(false);
     }
 
     // Update is called once per frame
@@ -21,17 +24,21 @@ public class MenuSpaceShotter : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             print("menu erro");
-            if (_menu == false)
+            if (_isMenuActive == false)
             {
+                print("Erro no false");
                 Time.timeScale = 0f;
                 Cursor.lockState = CursorLockMode.None;
                 _menu.SetActive(true);
+                _isMenuActive = true;
             }
             else
             {
+                print("Ou deu certo ou deu errado");
                 Time.timeScale = 1f;
                 Cursor.lockState = CursorLockMode.Confined;
                 _menu.SetActive(false);
+                _isMenuActive = false;
             }
         }
     }

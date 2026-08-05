@@ -17,17 +17,17 @@ public class PointStatus
 public class Points : MonoBehaviour, IPointble
 {
     [SerializeField] private string cena;
-    [SerializeField] private int currentpoints;
+    [SerializeField] private int _currentPoints;
     [SerializeField] private int _maxPoints = 1000;
     [SerializeField] private TMP_Text pointText;
     public void Start()
     {
-        GameController.Instance.OnSaveGame.AddListener(SaveFlashlightStatus);
-        GameController.Instance.OnLoadGame.AddListener(LoadFlashlightStatus);
+        GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
+        GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
     }
-    public void SaveFlashlightStatus()
+    public void SavePointStatus()
     {
-        PointStatus status = new PointStatus(currentpoints);
+        PointStatus status = new PointStatus(_currentPoints);
         string json = JsonUtility.ToJson(status);
         JsonUtility.ToJson(json);
 
@@ -35,22 +35,22 @@ public class Points : MonoBehaviour, IPointble
         File.WriteAllText(path, json);
     }
 
-    public void LoadFlashlightStatus()
+    public void LoadPointStatus()
     {
         string json = File.ReadAllText(Application.persistentDataPath + "/points.json");
         PointStatus status = JsonUtility.FromJson<PointStatus>(json);
-        _maxPoints = status.CurrentPoints;
+        _currentPoints = status.CurrentPoints;
     }
 
     public void Update()
     {
-        pointText.text = currentpoints + "/" + _maxPoints;
+        pointText.text = _currentPoints + "/" + _maxPoints;
     }
 
     public void VictoryThing(int pointsToVictory)
     {
-        currentpoints += pointsToVictory;
-        if (currentpoints < _maxPoints)
+        _currentPoints += pointsToVictory;
+        if (_currentPoints < _maxPoints)
             return;
         SceneManager.LoadScene(cena);
     }

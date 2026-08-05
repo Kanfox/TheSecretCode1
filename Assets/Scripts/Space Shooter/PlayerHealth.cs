@@ -1,8 +1,21 @@
+using System;
 using System.Collections;
+using System.IO;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 
+public class PlayerHealthStatus
+{
+    private int _currentHealth = 3;
+
+    public PlayerHealthStatus(int currentHealth)
+    {
+        _currentHealth = currentHealth;
+    }
+
+    public int CurrentHealth { get => _currentHealth;}
+}
 public class PlayerHealth : MonoBehaviour
 {
     private int maxHealth = 3;
@@ -15,6 +28,30 @@ public class PlayerHealth : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
+        GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
+        GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
+    }
+
+    private void SavePointStatus()
+    {
+        /*
+        PlayerHealthStatus status = new PlayerHealthStatus(currentHealth);
+        int json = JsonUtility.ToJson(status);
+        JsonUtility.ToJson(json);
+
+        int path = Application.persistentDataPath + "/playerhealth.json";
+        File.WriteAllText(path, json);*/
+    }
+
+    private void LoadPointStatus()
+    {
+        print(currentHealth + " quando começa a carregar");
+        string json = File.ReadAllText(Application.persistentDataPath + "/playerhealth.json");
+        print(json + " json");
+        PlayerHealthStatus status = JsonUtility.FromJson<PlayerHealthStatus>(json);
+        print(status + " status");
+        currentHealth = status.CurrentHealth;
+        print(currentHealth + " Depois de carregar");
     }
 
     // Update is called once per frame
@@ -24,6 +61,7 @@ public class PlayerHealth : MonoBehaviour
     }
     public void Damage(int amount)
     {
+        print(currentHealth + " quando leva dano");
         StartCoroutine(Hit());
         if (amount < 0)
         {

@@ -21,15 +21,15 @@ public class SaveSystemSpaceShotter : MonoBehaviour
     }
     public void SaveButton()
     {
-        _watingScreen.SetActive(true);
+        //_watingScreen.SetActive(true);
         SaveGame();
-        StartCoroutine(WaitingScreenTimeInScene());
+        //StartCoroutine(WaitingScreenTimeInScene());
     }
     public void LoadButton()
     {
-        _watingScreen.SetActive(true);
+        //_watingScreen.SetActive(true);
         LoadGame();
-        StartCoroutine(WaitingScreenTimeInScene());
+        //StartCoroutine(WaitingScreenTimeInScene());
     }
     private void SaveGame()
     {
@@ -51,9 +51,11 @@ public class SaveSystemSpaceShotter : MonoBehaviour
         GameController.Instance.OnLoadGame.Invoke();
         print("carregou");
     }
+    /*
     IEnumerator WaitingScreenTimeInScene()
     {
         yield return new WaitForSeconds(5f);
         _watingScreen.SetActive(false);
     }
+    */
 }
