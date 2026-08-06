@@ -9,16 +9,12 @@ using UnityEngine.UIElements;
 public class PlayerHealthStatus
 {
     public int _currentHealth;
-    private Transform _playerTransform;
-
-    public PlayerHealthStatus(int currentHealth, Transform playerTransform)
+    public PlayerHealthStatus(int currentHealth)
     {
         _currentHealth = currentHealth;
-        _playerTransform = playerTransform;
-    }
 
+    }
     public int CurrentHealth { get => _currentHealth;}
-    public Transform PlayerTransform { get => _playerTransform;}
 }
 public class PlayerHealth : MonoBehaviour
 {
@@ -27,28 +23,26 @@ public class PlayerHealth : MonoBehaviour
     [Header("Events")]
     [SerializeField] UnityEvent death;
     [Space]
-    [SerializeField] UnityEvent hurtPanelOn;
-    [SerializeField] UnityEvent hurtPanelOff;
+    [Header("Panels")]
+    private GameObject _hurtPanel;
+    private GameObject _restorePanel;
     [Space]
     [Header("Text")]
     [SerializeField] TMP_Text healthBar;
-    [Space]
-    [Header("GameObject")]
-    private Transform _playerTransform;
-    private Position _playerPosition;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _currentHealth = maxHealth;
-        _playerTransform = GameController.Instance.PlayerTransform;
+        _hurtPanel = GameController.Instance.HurtPanel;
+        _restorePanel = GameController.Instance.RestorePanel;
         GameController.Instance.OnSaveGame.AddListener(SavePlayerHealthStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPlayerHealthStatus);
     }
 
     private void SavePlayerHealthStatus()
     {
-        PlayerHealthStatus pstatus = new PlayerHealthStatus(_currentHealth, _playerTransform);
+        PlayerHealthStatus pstatus = new PlayerHealthStatus(_currentHealth);
         string pjson = JsonUtility.ToJson(pstatus);
         JsonUtility.ToJson(pjson);
 
@@ -61,7 +55,6 @@ public class PlayerHealth : MonoBehaviour
         string pjson = File.ReadAllText(Application.persistentDataPath + "/playerhealth.json");
         PlayerHealthStatus pstatus = JsonUtility.FromJson<PlayerHealthStatus>(pjson);
         _currentHealth = pstatus.CurrentHealth;
-        _playerTransform = pstatus.PlayerTransform;
     }
 
     // Update is called once per frame
@@ -82,10 +75,25 @@ public class PlayerHealth : MonoBehaviour
             death.Invoke();
         }
     }
+    public void Heal(int amount)
+    {
+        StartCoroutine(Restore());
+        if (amount < 0)
+        {
+            throw new System.ArgumentOutOfRangeException("Cura negativa e dano ;-;");
+        }
+        this._currentHealth += amount;
+    }
     IEnumerator Hit()
     {
-        hurtPanelOn.Invoke();
+        _hurtPanel.SetActive(true);
         yield return new WaitForSeconds(0.2f);
-        hurtPanelOff.Invoke();
+        _hurtPanel.SetActive(false);
+    }
+    IEnumerator Restore()
+    {
+        _restorePanel.SetActive(true);
+        yield return new WaitForSeconds(0.2f);
+        _restorePanel.SetActive(false);
     }
 }

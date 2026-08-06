@@ -8,16 +8,17 @@ public class Enemy : MonoBehaviour
     [Header("Variavel do Tiro")]
     private float _fireRate = 1.57437373f;
     [Header("Health")]
-    [SerializeField]private int maxHealth = 1;
-    [SerializeField]private int currentHealth = 1;
+    [SerializeField] private int maxHealth = 1;
+    [SerializeField] private int currentHealth = 1;
     [Header("Objetos Serializados")]
-    [SerializeField] GameObject bulletPrefab;
-    [SerializeField] Transform firePoint;
-    [SerializeField] UnityEvent pointsEvent;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private Transform firePoint;
+    [SerializeField] private UnityEvent pointsEvent;
+    private GameObject _healDrop;
     void Start()
     {
         currentHealth = maxHealth;
+        _healDrop = GameController.Instance.HealDrop;
         pointble = FindFirstObjectByType<Points>();
         StartCoroutine(Shoot());
     }
@@ -45,6 +46,24 @@ public class Enemy : MonoBehaviour
         pointsEvent.Invoke();
         Destroy(gameObject);
         pointble.VictoryThing(100);
+        int randomEvent = Random.Range(0, 7);
+
+        switch (randomEvent)
+        {
+            case 0:
+                print("Dropu a cura");
+                Instantiate(_healDrop, this.transform);
+                break;
+            case 1:
+                print("Caso 1");
+                break;
+
+            case 2:
+                break; 
+
+            case 3:
+                break;
+        }
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
