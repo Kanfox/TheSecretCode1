@@ -4,37 +4,51 @@ using System.IO;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.UIElements;
 
 public class PlayerHealthStatus
 {
     public int _currentHealth;
+    private Transform _playerTransform;
 
-    public PlayerHealthStatus(int currentHealth)
+    public PlayerHealthStatus(int currentHealth, Transform playerTransform)
     {
         _currentHealth = currentHealth;
+        _playerTransform = playerTransform;
     }
 
     public int CurrentHealth { get => _currentHealth;}
+    public Transform PlayerTransform { get => _playerTransform;}
 }
 public class PlayerHealth : MonoBehaviour
 {
     private int maxHealth = 3;
     private int _currentHealth = 3;
+    [Header("Events")]
     [SerializeField] UnityEvent death;
+    [Space]
     [SerializeField] UnityEvent hurtPanelOn;
     [SerializeField] UnityEvent hurtPanelOff;
+    [Space]
+    [Header("Text")]
     [SerializeField] TMP_Text healthBar;
+    [Space]
+    [Header("GameObject")]
+    private Transform _playerTransform;
+    private Position _playerPosition;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _currentHealth = maxHealth;
+        _playerTransform = GameController.Instance.PlayerTransform;
         GameController.Instance.OnSaveGame.AddListener(SavePlayerHealthStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPlayerHealthStatus);
     }
 
     private void SavePlayerHealthStatus()
     {
-        PlayerHealthStatus pstatus = new PlayerHealthStatus(_currentHealth);
+        PlayerHealthStatus pstatus = new PlayerHealthStatus(_currentHealth, _playerTransform);
         string pjson = JsonUtility.ToJson(pstatus);
         JsonUtility.ToJson(pjson);
 
@@ -47,6 +61,7 @@ public class PlayerHealth : MonoBehaviour
         string pjson = File.ReadAllText(Application.persistentDataPath + "/playerhealth.json");
         PlayerHealthStatus pstatus = JsonUtility.FromJson<PlayerHealthStatus>(pjson);
         _currentHealth = pstatus.CurrentHealth;
+        _playerTransform = pstatus.PlayerTransform;
     }
 
     // Update is called once per frame
