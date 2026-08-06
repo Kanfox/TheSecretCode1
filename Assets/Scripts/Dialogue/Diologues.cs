@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class Diologues : MonoBehaviour
 {
     public string cena;
-    [Header("Introduçaõ")]
+    [Header("Introdução")]
     [Space(20)]
     public TMP_Text textoDialogoInicio;
     public TMP_Text textoNomeInicio;

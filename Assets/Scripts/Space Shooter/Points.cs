@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 
 public class PointStatus
 {
-    private int _currentpoints;
+    public int _currentpoints;
 
     public PointStatus(int currentpoints)
     {
@@ -25,7 +25,7 @@ public class Points : MonoBehaviour, IPointble
         GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
     }
-    public void SavePointStatus()
+    private void SavePointStatus()
     {
         PointStatus status = new PointStatus(_currentPoints);
         string json = JsonUtility.ToJson(status);
@@ -35,7 +35,7 @@ public class Points : MonoBehaviour, IPointble
         File.WriteAllText(path, json);
     }
 
-    public void LoadPointStatus()
+    private void LoadPointStatus()
     {
         string json = File.ReadAllText(Application.persistentDataPath + "/points.json");
         PointStatus status = JsonUtility.FromJson<PointStatus>(json);

@@ -7,7 +7,7 @@ using UnityEngine.Events;
 
 public class PlayerHealthStatus
 {
-    private int _currentHealth = 3;
+    public int _currentHealth;
 
     public PlayerHealthStatus(int currentHealth)
     {
@@ -19,7 +19,7 @@ public class PlayerHealthStatus
 public class PlayerHealth : MonoBehaviour
 {
     private int maxHealth = 3;
-    private int currentHealth = 3;
+    private int _currentHealth = 3;
     [SerializeField] UnityEvent death;
     [SerializeField] UnityEvent hurtPanelOn;
     [SerializeField] UnityEvent hurtPanelOff;
@@ -27,51 +27,43 @@ public class PlayerHealth : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        currentHealth = maxHealth;
-        GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
-        GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
+        _currentHealth = maxHealth;
+        GameController.Instance.OnSaveGame.AddListener(SavePlayerHealthStatus);
+        GameController.Instance.OnLoadGame.AddListener(LoadPlayerHealthStatus);
     }
 
-    private void SavePointStatus()
+    private void SavePlayerHealthStatus()
     {
-        /*
-        PlayerHealthStatus status = new PlayerHealthStatus(currentHealth);
-        int json = JsonUtility.ToJson(status);
-        JsonUtility.ToJson(json);
+        PlayerHealthStatus pstatus = new PlayerHealthStatus(_currentHealth);
+        string pjson = JsonUtility.ToJson(pstatus);
+        JsonUtility.ToJson(pjson);
 
-        int path = Application.persistentDataPath + "/playerhealth.json";
-        File.WriteAllText(path, json);*/
+        string ppath = Application.persistentDataPath + "/playerhealth.json";
+        File.WriteAllText(ppath, pjson);
     }
 
-    private void LoadPointStatus()
+    private void LoadPlayerHealthStatus()
     {
-        print(currentHealth + " quando começa a carregar");
-        string json = File.ReadAllText(Application.persistentDataPath + "/playerhealth.json");
-        print(json + " json");
-        PlayerHealthStatus status = JsonUtility.FromJson<PlayerHealthStatus>(json);
-        print(status + " status");
-        currentHealth = status.CurrentHealth;
-        print(currentHealth + " Depois de carregar");
+        string pjson = File.ReadAllText(Application.persistentDataPath + "/playerhealth.json");
+        PlayerHealthStatus pstatus = JsonUtility.FromJson<PlayerHealthStatus>(pjson);
+        _currentHealth = pstatus.CurrentHealth;
     }
 
     // Update is called once per frame
     void Update()
     {
-        healthBar.text = currentHealth.ToString() + "/" + maxHealth.ToString();
+        healthBar.text = _currentHealth.ToString() + "/" + maxHealth.ToString();
     }
     public void Damage(int amount)
     {
-        print(currentHealth + " quando leva dano");
         StartCoroutine(Hit());
         if (amount < 0)
         {
             throw new System.ArgumentOutOfRangeException("Dano negativo é cura ;-;");
         }
-        this.currentHealth -= amount;
-        print(currentHealth);
-        if (currentHealth <= 0)
+        this._currentHealth -= amount;
+        if (_currentHealth <= 0)
         {
-            print("Morreu");
             death.Invoke();
         }
     }

@@ -2,12 +2,14 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 
-public class Health : MonoBehaviour
+public class Enemy : MonoBehaviour
 {
     private IPointble pointble;
+    [Header("Variavel do Tiro")]
+    private float _fireRate = 1.57437373f;
     [Header("Health")]
-    [SerializeField]private int maxHealth = 2;
-    [SerializeField]private int currentHealth = 2;
+    [SerializeField]private int maxHealth = 1;
+    [SerializeField]private int currentHealth = 1;
     [Header("Objetos Serializados")]
     [SerializeField] GameObject bulletPrefab;
     [SerializeField] Transform firePoint;
@@ -22,7 +24,7 @@ public class Health : MonoBehaviour
     // Update is called once per frame
     IEnumerator Shoot()
     {
-        yield return new WaitForSeconds(1.57437373f);
+        yield return new WaitForSeconds(_fireRate);
         Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
         yield return 20;
     }

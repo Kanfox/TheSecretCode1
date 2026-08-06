@@ -10,9 +10,9 @@ public class Bullet : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.GetComponent<Health>() != null)
+        if(collision.GetComponent<Enemy>() != null)
         {
-            Health health = collision.GetComponent<Health>();
+            Enemy health = collision.GetComponent<Enemy>();
             health.Damage(1);
             Destroy(parent);
         }

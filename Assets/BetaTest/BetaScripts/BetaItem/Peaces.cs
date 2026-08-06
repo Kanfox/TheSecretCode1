@@ -5,12 +5,10 @@ using UnityEngine.UI;
 public class Peaces : MonoBehaviour, IAmACollectableItem
 {
     private Outline _outline;
-
     public void Collect()
     {
         Destroy(gameObject);
     }
-
     public void ShowOutline()
     {
         if (_outline != null)
@@ -18,7 +16,6 @@ public class Peaces : MonoBehaviour, IAmACollectableItem
             _outline.enabled = true;
         }
     }
-
     public void HideOutline()
     {
         if (_outline != null)
