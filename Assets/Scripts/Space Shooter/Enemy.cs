@@ -1,7 +1,6 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.UIElements;
 
 public class Enemy : MonoBehaviour
 {
@@ -56,9 +55,11 @@ public class Enemy : MonoBehaviour
         switch (randomEvent)
         {
             case 0:
+                _gameObjectPosition = gameObject.transform.position;
                 Instantiate(_healDrop, _gameObjectPosition, _healDrop.transform.rotation);
                 break;
             case 1:
+                _gameObjectPosition = gameObject.transform.position;
                 Instantiate(_speeDrop, _gameObjectPosition, _speeDrop.transform.rotation);
                 break;
             case 2:
@@ -74,6 +75,12 @@ public class Enemy : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.GetComponent<PlayerHealth>() != null)
+        {
+            PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
+            playerHealth.Damage(1);
+            Destroy(gameObject);
+        }
+        if (collision.GetComponent<EnemyLeavingZone>() != null)
         {
             PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
             playerHealth.Damage(1);

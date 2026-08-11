@@ -1,13 +1,11 @@
-using System;
 using System.Collections;
 using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UIElements;
 
 public class PlayerMovimentStatus
 {
-    private Vector3 _playerPosition;
+    public Vector3 _playerPosition;
     public  PlayerMovimentStatus(Vector3 playerPosition)
     {
         _playerPosition = playerPosition;
@@ -18,8 +16,7 @@ public class PlayerMovimentStatus
 public class SpaceShoterPlayerMoviment : MonoBehaviour
 {
     [Header("Player")]
-    //private Transform _playerTransform;
-    //private Rotate _playerRotate;
+    private Transform _playerTransform;
     private Vector3 _playerPosition;
     [Header("Physics")]
     private Rigidbody2D _rb;
@@ -37,7 +34,8 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     private bool isShotting = false;
     void Start()
     {
-        _playerPosition = transform.position;
+        _playerTransform = GameController.Instance.PlayerTransform;
+        print(_playerTransform.position);  
         _rb = GetComponent<Rigidbody2D>();
         _normalSpeed = _speed;
         GameController.Instance.OnSaveGame.AddListener(SavePlayerMovimentStatus);
@@ -46,7 +44,10 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
 
     private void SavePlayerMovimentStatus()
     {
-        _playerPosition = transform.position;
+        print(_playerTransform.position);
+        print(_playerPosition);
+        _playerPosition = _playerTransform.position;
+        print(_playerPosition);
         PlayerMovimentStatus status = new PlayerMovimentStatus(_playerPosition);
         string json = JsonUtility.ToJson(status);
         JsonUtility.ToJson(json);
@@ -60,6 +61,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
         string json = File.ReadAllText(Application.persistentDataPath + "/playermoviment.json");
         PlayerMovimentStatus status = JsonUtility.FromJson<PlayerMovimentStatus>(json);
         _playerPosition = status.PlayerPosition;
+        print(_playerPosition);
         gameObject.transform.position = _playerPosition;
     }
 
