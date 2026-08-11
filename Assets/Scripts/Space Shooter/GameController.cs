@@ -11,6 +11,8 @@ public class GameController : MonoBehaviour
     public GameObject RestorePanel { get => _restorePanel;}
     public float HealTimeInScreen { get => _healTimeInScreen;}
     public GameObject HealDrop { get => _healDrop;}
+    public UnityEvent GenericPowerUpActivate { get => _genericPowerUpActivate;}
+    public GameObject SpeeDrop { get => _speeDrop;}
 
     [Header("Int")]
     [SerializeField] private float _healTimeInScreen = 5;
@@ -20,9 +22,11 @@ public class GameController : MonoBehaviour
     [SerializeField] private GameObject _hurtPanel;
     [SerializeField] private GameObject _restorePanel;
     [SerializeField] private GameObject _healDrop;
+    [SerializeField] private GameObject _speeDrop;
     [Space(20)]
     [SerializeField] private Vector2 _playerTransform;
-    [Header("Events")]   
+    [Header("Events")]
+    [SerializeField] private UnityEvent _genericPowerUpActivate;
     public UnityEvent OnSaveGame;
     public UnityEvent OnLoadGame;
     // Start is called once before the first execution of Update after the MonoBehaviour is created

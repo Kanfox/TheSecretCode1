@@ -334,7 +334,7 @@ GameObject:
   m_Layer: 0
   m_Name: SpawnEnemy
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 4422084297763085224, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -347,7 +347,7 @@ Transform:
   m_GameObject: {fileID: 204836800}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.21, y: 11.33, z: 0}
+  m_LocalPosition: {x: -0.21, y: 10, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1134,7 +1134,7 @@ GameObject:
   m_Layer: 0
   m_Name: SpawnEnemy (2)
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 7148428337604731935, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -1162,7 +1162,7 @@ Transform:
   m_GameObject: {fileID: 735776870}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.66, y: 11.34, z: 0}
+  m_LocalPosition: {x: -4.66, y: 10.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1317,7 +1317,7 @@ GameObject:
   m_Layer: 0
   m_Name: SpawnEnemy (1)
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 2488908585195742037, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -1345,7 +1345,7 @@ Transform:
   m_GameObject: {fileID: 950035931}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.6, y: 11.71, z: 0}
+  m_LocalPosition: {x: 3.6, y: 10.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1823,6 +1823,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceShoterPlayerMoviment
   _speed: 5
+  _speedWhilePowerUp: 10
+  _coolDownSpeedPowerUp: 5
   bulletPrefab: {fileID: 8235123435950737450, guid: 4a5526bda6a9a7a4f92c14c0c2d62e94, type: 3}
   firePoint: {fileID: 1045115483}
 --- !u!1 &1045115482
@@ -2566,7 +2568,24 @@ MonoBehaviour:
   _watingScreen: {fileID: 1767477260}
   _hurtPanel: {fileID: 182083021}
   _restorePanel: {fileID: 963609473}
+  _healDrop: {fileID: 2369113241544266303, guid: 9fe47eea94213544aa9e9aba0378632f, type: 3}
+  _speeDrop: {fileID: 6721209300933010449, guid: 97fac4af6439f47469c74e4f76334da6, type: 3}
   _playerTransform: {x: 0, y: 0}
+  _genericPowerUpActivate:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1018464294}
+        m_TargetAssemblyTypeName: SpaceShoterPlayerMoviment, Assembly-CSharp
+        m_MethodName: SpeedPowerUp
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   OnSaveGame:
     m_PersistentCalls:
       m_Calls: []

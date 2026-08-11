@@ -78,6 +78,8 @@ public class PlayerHealth : MonoBehaviour
     public void Heal(int amount)
     {
         StartCoroutine(Restore());
+        if (_currentHealth >= maxHealth)
+            return;
         if (amount < 0)
         {
             throw new System.ArgumentOutOfRangeException("Cura negativa e dano ;-;");

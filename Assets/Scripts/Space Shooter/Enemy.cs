@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.UIElements;
 
 public class Enemy : MonoBehaviour
 {
@@ -14,11 +15,15 @@ public class Enemy : MonoBehaviour
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private Transform firePoint;
     [SerializeField] private UnityEvent pointsEvent;
+    private Vector3 _gameObjectPosition;
     private GameObject _healDrop;
+    private GameObject _speeDrop;
     void Start()
     {
         currentHealth = maxHealth;
         _healDrop = GameController.Instance.HealDrop;
+        _speeDrop = GameController.Instance.SpeeDrop;
+        _gameObjectPosition = gameObject.transform.position;
         pointble = FindFirstObjectByType<Points>();
         StartCoroutine(Shoot());
     }
@@ -52,10 +57,11 @@ public class Enemy : MonoBehaviour
         {
             case 0:
                 print("Dropu a cura");
-                Instantiate(_healDrop, this.transform);
+                Instantiate(_healDrop, _gameObjectPosition, _healDrop.transform.rotation);
                 break;
             case 1:
                 print("Caso 1");
+                Instantiate(_speeDrop, _gameObjectPosition, _speeDrop.transform.rotation);
                 break;
 
             case 2:

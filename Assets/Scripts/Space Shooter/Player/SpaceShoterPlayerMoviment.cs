@@ -10,6 +10,10 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     private Vector2 _movement;
     [Header("Speed")]
     [SerializeField] private float _speed = 5;
+    [SerializeField] private float _speedWhilePowerUp = 10f;
+    private float _normalSpeed;
+    [Header("CoolDown")]
+    [SerializeField] private float _coolDownSpeedPowerUp = 5f;
     [Header("Bullet")]
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private Transform firePoint;
@@ -17,6 +21,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
+        _normalSpeed = _speed;
     }
     void Update()
     {
@@ -47,5 +52,15 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     public void Resetar()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+    public void SpeedPowerUp()
+    {
+        _speed = _speedWhilePowerUp;
+        StartCoroutine(CoolDown());
+    }
+    IEnumerator CoolDown()
+    {
+        yield return new WaitForSeconds(_coolDownSpeedPowerUp);
+        _speed = _normalSpeed;
     }
 }
