@@ -51,23 +51,23 @@ public class Enemy : MonoBehaviour
         pointsEvent.Invoke();
         Destroy(gameObject);
         pointble.VictoryThing(100);
-        int randomEvent = Random.Range(0, 7);
+        int randomEvent = Random.Range(0, 5);
 
         switch (randomEvent)
         {
             case 0:
-                print("Dropu a cura");
                 Instantiate(_healDrop, _gameObjectPosition, _healDrop.transform.rotation);
                 break;
             case 1:
-                print("Caso 1");
                 Instantiate(_speeDrop, _gameObjectPosition, _speeDrop.transform.rotation);
                 break;
-
             case 2:
                 break; 
-
             case 3:
+                break;
+            case 4:
+                break;
+            case 5:
                 break;
         }
     }

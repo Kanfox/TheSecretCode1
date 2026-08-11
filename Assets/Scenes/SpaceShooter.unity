@@ -2563,7 +2563,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098bce7a729a60e4e93c95fce4d673ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameController
-  _healTimeInScreen: 5
+  _healTimeInScreen: 10
   _menu: {fileID: 1221279454}
   _watingScreen: {fileID: 1767477260}
   _hurtPanel: {fileID: 182083021}

@@ -1,9 +1,26 @@
+using System;
 using System.Collections;
+using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
+
+public class PlayerMovimentStatus
+{
+    private Vector3 _playerPosition;
+    public  PlayerMovimentStatus(Vector3 playerPosition)
+    {
+        _playerPosition = playerPosition;
+    }
+
+    public Vector3 PlayerPosition { get => _playerPosition;}
+}
 public class SpaceShoterPlayerMoviment : MonoBehaviour
 {
+    [Header("Player")]
+    //private Transform _playerTransform;
+    //private Rotate _playerRotate;
+    private Vector3 _playerPosition;
     [Header("Physics")]
     private Rigidbody2D _rb;
     [Header("Moviment")]
@@ -20,9 +37,32 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     private bool isShotting = false;
     void Start()
     {
+        _playerPosition = transform.position;
         _rb = GetComponent<Rigidbody2D>();
         _normalSpeed = _speed;
+        GameController.Instance.OnSaveGame.AddListener(SavePlayerMovimentStatus);
+        GameController.Instance.OnLoadGame.AddListener(LoadPlayerMovimentStatus);
     }
+
+    private void SavePlayerMovimentStatus()
+    {
+        _playerPosition = transform.position;
+        PlayerMovimentStatus status = new PlayerMovimentStatus(_playerPosition);
+        string json = JsonUtility.ToJson(status);
+        JsonUtility.ToJson(json);
+
+        string path = Application.persistentDataPath + "/playermoviment.json";
+        File.WriteAllText(path, json);
+    }
+
+    private void LoadPlayerMovimentStatus()
+    {
+        string json = File.ReadAllText(Application.persistentDataPath + "/playermoviment.json");
+        PlayerMovimentStatus status = JsonUtility.FromJson<PlayerMovimentStatus>(json);
+        _playerPosition = status.PlayerPosition;
+        gameObject.transform.position = _playerPosition;
+    }
+
     void Update()
     {
         _movement = new Vector2(Input.GetAxis("HorizontalShooter"), Input.GetAxis("VerticalShooter"));
