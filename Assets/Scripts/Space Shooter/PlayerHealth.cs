@@ -70,6 +70,7 @@ public class PlayerHealth : MonoBehaviour
         this._currentHealth -= amount;
         if (_currentHealth <= 0)
         {
+            Cursor.lockState = CursorLockMode.None;
             death.Invoke();
         }
     }

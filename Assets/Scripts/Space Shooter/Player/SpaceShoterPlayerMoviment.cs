@@ -36,6 +36,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     private bool isShotting = false;
     void Start()
     {
+        Cursor.lockState = CursorLockMode.Locked;
         _shotAudio = GameController.Instance.ShotAudio;
         _playerTransform = GameController.Instance.PlayerTransform;
         print(_playerTransform.position);  

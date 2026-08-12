@@ -36,7 +36,7 @@ public class MenuSpaceShotter : MonoBehaviour
             {
                 print("Ou deu certo ou deu errado");
                 Time.timeScale = 1f;
-                Cursor.lockState = CursorLockMode.Confined;
+                Cursor.lockState = CursorLockMode.Locked;
                 _menu.SetActive(false);
                 _isMenuActive = false;
             }
