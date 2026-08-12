@@ -14,7 +14,10 @@ public class GameController : MonoBehaviour
     public UnityEvent GenericPowerUpActivate { get => _genericPowerUpActivate;}
     public GameObject SpeeDrop { get => _speeDrop;}
     public Transform PlayerTransform { get => _playerTransform; set => _playerTransform = value; }
+    public AudioSource ShotAudio { get => _shotAudio;}
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource _shotAudio;
     [Header("Int")]
     [SerializeField] private float _healTimeInScreen = 5;
     [Space(20)]

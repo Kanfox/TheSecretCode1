@@ -5,6 +5,8 @@ using UnityEngine.Events;
 public class Enemy : MonoBehaviour
 {
     private IPointble pointble;
+    [Header("Audio")]
+    private AudioSource _shotAudio;
     [Header("Variavel do Tiro")]
     private float _fireRate = 1.57437373f;
     [Header("Health")]
@@ -20,6 +22,7 @@ public class Enemy : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
+        _shotAudio = GameController.Instance.ShotAudio;
         _healDrop = GameController.Instance.HealDrop;
         _speeDrop = GameController.Instance.SpeeDrop;
         _gameObjectPosition = gameObject.transform.position;
@@ -30,6 +33,7 @@ public class Enemy : MonoBehaviour
     IEnumerator Shoot()
     {
         yield return new WaitForSeconds(_fireRate);
+        _shotAudio.Play();
         Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
         yield return 20;
     }

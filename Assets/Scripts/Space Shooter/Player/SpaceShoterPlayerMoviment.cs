@@ -15,6 +15,8 @@ public class PlayerMovimentStatus
 }
 public class SpaceShoterPlayerMoviment : MonoBehaviour
 {
+    [Header("Audio")]
+    private AudioSource _shotAudio;
     [Header("Player")]
     private Transform _playerTransform;
     private Vector3 _playerPosition;
@@ -34,6 +36,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     private bool isShotting = false;
     void Start()
     {
+        _shotAudio = GameController.Instance.ShotAudio;
         _playerTransform = GameController.Instance.PlayerTransform;
         print(_playerTransform.position);  
         _rb = GetComponent<Rigidbody2D>();
@@ -84,6 +87,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     }
     void Shoot()
     {
+        _shotAudio.Play();
         Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
     }
     IEnumerator Reload()
