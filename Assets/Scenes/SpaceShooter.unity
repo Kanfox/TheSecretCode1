@@ -2494,7 +2494,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1348429675}
   - component: {fileID: 1348429676}
-  - component: {fileID: 1348429677}
+  - component: {fileID: 1348429678}
   m_Layer: 0
   m_Name: LateralWall
   m_TagString: Untagged
@@ -2563,52 +2563,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.6420155, y: 28.9217}
   m_EdgeRadius: 0
---- !u!61 &1348429677
-BoxCollider2D:
+--- !u!114 &1348429678
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1348429674}
   m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 8.987908, y: -8.755586}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.86489296, y: 26.959578}
-  m_EdgeRadius: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cba1583c406313145b1022720253ca07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LateralWall
 --- !u!1 &1422843356
 GameObject:
   m_ObjectHideFlags: 0
@@ -2997,7 +2963,6 @@ MonoBehaviour:
   _shotAudio: {fileID: 1573870274}
   _healTimeInScreen: 10
   _playerTransform: {fileID: 1018464292}
-  _lateralWalls: {fileID: 1348429674}
   _menu: {fileID: 1221279454}
   _watingScreen: {fileID: 1767477260}
   _hurtPanel: {fileID: 182083021}
@@ -3296,6 +3261,97 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1767477260}
   m_CullTransparentMesh: 1
+--- !u!1 &1770413221
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1770413224}
+  - component: {fileID: 1770413223}
+  - component: {fileID: 1770413222}
+  m_Layer: 0
+  m_Name: LateralWall (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1770413222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1770413221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cba1583c406313145b1022720253ca07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LateralWall
+--- !u!61 &1770413223
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1770413221}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -2.3458252, y: -6.8291264}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.6420155, y: 28.9217}
+  m_EdgeRadius: 0
+--- !u!4 &1770413224
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1770413221}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 8.4, y: 10.78982, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1794397955
 GameObject:
   m_ObjectHideFlags: 0
@@ -4062,8 +4118,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fundo
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 6037705584574950987, guid: 09e46732df87dbb4cbe6441bc0d29e45, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -4140,6 +4195,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -179.752
       objectReference: {fileID: 0}
+    - target: {fileID: 6702493058632951897, guid: 366706a4131605546b4162c390a8cdff, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6750336181518630258, guid: 366706a4131605546b4162c390a8cdff, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -4186,3 +4245,4 @@ SceneRoots:
   - {fileID: 1573870271}
   - {fileID: 1820427123}
   - {fileID: 1348429675}
+  - {fileID: 1770413224}

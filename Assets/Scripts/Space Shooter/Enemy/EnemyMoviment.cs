@@ -1,5 +1,4 @@
 using UnityEngine;
-using static UnityEditor.Experimental.GraphView.GraphView;
 
 public enum EnemyMovementPattern
 {
@@ -9,7 +8,6 @@ public enum EnemyMovementPattern
 public class EnemyMoviment : MonoBehaviour
 {
     private EnemyMovementPattern _movimentPattern;
-    private GameObject _lateralWalls;
     private Collider _collider;
     [Header("Physics")]
     private Rigidbody2D _rb;
@@ -22,14 +20,14 @@ public class EnemyMoviment : MonoBehaviour
         _collider = GetComponent<Collider>();
         int _random = Random.Range(0, 1);
         _rb = GetComponent<Rigidbody2D>();
-        switch (0)
+        switch (1)
         {
-            case 0:
+            /*case 0:
                 SetState(EnemyMovementPattern.Avancing);
-                break;
-            /*case 1:
-                SetState(EnemyMovementPattern.BackLine);
                 break;*/
+            case 1:
+                SetState(EnemyMovementPattern.BackLine);
+                break;
         }
     }
     private void FixedUpdate()
@@ -37,12 +35,11 @@ public class EnemyMoviment : MonoBehaviour
         switch (_movimentPattern)
         {
             case EnemyMovementPattern.Avancing:
-                print("Avançando" + _movimentPattern);
                 _rb.linearVelocity = Vector2.down * _speed;
                 break;
             case EnemyMovementPattern.BackLine:
                 _rb.linearVelocity = Vector2.right * _direction * _speed;
-                _rb.linearVelocity = Vector2.left * _direction * _speed;
+                //_rb.linearVelocity = Vector2.left * _direction * _speed;
                 break;
         }
     }
@@ -62,6 +59,14 @@ public class EnemyMoviment : MonoBehaviour
                 break;
             case EnemyMovementPattern.BackLine:
                 break;
+        }
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.GetComponent<LateralWall>() == null)
+        {
+            print("Oque que aconteceu?????");
+            _direction *= -1;
         }
     }
 }
