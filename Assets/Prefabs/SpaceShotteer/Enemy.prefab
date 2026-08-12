@@ -119,6 +119,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7930145023660139624}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 524667531093881147}
   m_SourcePrefab: {fileID: 100100000, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
 --- !u!1 &5126589850865563437 stripped
 GameObject:
@@ -139,8 +142,8 @@ Rigidbody2D:
   m_UseAutoMass: 0
   m_Mass: 1
   m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0.05
+  m_AngularDamping: 0
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -217,6 +220,19 @@ MonoBehaviour:
   pointsEvent:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &524667531093881147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5126589850865563437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 739de4df1da5a8448a661ac87d4a3815, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyMoviment
+  _speed: 2.5
 --- !u!4 &5507514088412327319 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}

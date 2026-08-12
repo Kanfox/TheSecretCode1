@@ -5,13 +5,13 @@ using UnityEngine.SceneManagement;
 
 public class Diologues : MonoBehaviour
 {
-    public string cena;
+    [SerializeField] private string cena;
     [Header("Introdução")]
     [Space(20)]
-    public TMP_Text textoDialogoInicio;
-    public TMP_Text textoNomeInicio;
-    public string[] frasesInicio;
-    public string[] nomesInicio;
+    [SerializeField] private TMP_Text textoDialogoInicio;
+    [SerializeField] private TMP_Text textoNomeInicio;
+    [SerializeField] private string[] frasesInicio;
+    [SerializeField] private string[] nomesInicio;
     private int indiceInicio = 0;
     private bool finaldaIntrodução = false;
     [Space(60)]
@@ -21,40 +21,40 @@ public class Diologues : MonoBehaviour
     [Header("Direto/Falar a verdade")]
     [Space (20)]
     private int indiceDireto = 0;
-    public string[] nomesDireto;
-    public string[] frasesDireto;
-    public TMP_Text textoDialogoDireto;
-    public TMP_Text textoNomeDireto;
+    [SerializeField] private string[] nomesDireto;
+    [SerializeField] private string[] frasesDireto;
+    [SerializeField] private TMP_Text textoDialogoDireto;
+    [SerializeField] private TMP_Text textoNomeDireto;
     private bool finaldaIntroduçãoDireto = true;
     [Header("Prolongar")]
     [Space(20)]
     private int indiceProlongar = 0;
-    public string[] nomesProlongar;
-    public string[] frasesProlongar;
-    public TMP_Text textoDialogoProlongar;
-    public TMP_Text textoNomeProlongar;
+    [SerializeField] private string[] nomesProlongar;
+    [SerializeField] private string[] frasesProlongar;
+    [SerializeField] private TMP_Text textoDialogoProlongar;
+    [SerializeField] private TMP_Text textoNomeProlongar;
     private bool finaldaProlongacao = true;
     [SerializeField] private UnityEvent opcaoFalarAVerdade;
     [SerializeField] private UnityEvent opcaoBlefar;
     [Header("Falar a Verdade")]
     [Space(20)]
     private int indiceVerdade = 0;
-    public string[] nomesVerdade;
-    public string[] frasesVerdade;
-    public TMP_Text textoDialogoVerdade;
-    public TMP_Text textoNomeVerdade;
+    [SerializeField] private string[] nomesVerdade;
+    [SerializeField] private string[] frasesVerdade;
+    [SerializeField] private TMP_Text textoDialogoVerdade;
+    [SerializeField] private TMP_Text textoNomeVerdade;
     private bool finaldaVerdade = true;
     [Header("Blefar")]
     [Space(20)]
     private int indiceBlefar = 0;
-    public string[] nomesBlefar;
-    public string[] frasesBlefar;
-    public TMP_Text textoDialogoBlefar;
-    public TMP_Text textoNomeBlefar;
+    [SerializeField] private string[] nomesBlefar;
+    [SerializeField] private string[] frasesBlefar;
+    [SerializeField] private TMP_Text textoDialogoBlefar;
+    [SerializeField] private TMP_Text textoNomeBlefar;
     private bool finaldaBlefar = true;
     [Header("final")]
     [SerializeField] private UnityEvent end;
-    public TMP_Text tuturial;
+    [SerializeField] private TMP_Text tuturial;
 
     void Start()
     {

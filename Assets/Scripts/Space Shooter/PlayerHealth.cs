@@ -19,14 +19,14 @@ public class PlayerHealth : MonoBehaviour
     private int maxHealth = 3;
     private int _currentHealth = 3;
     [Header("Events")]
-    [SerializeField] UnityEvent death;
+    [SerializeField] private UnityEvent death;
     [Space]
     [Header("Panels")]
     private GameObject _hurtPanel;
     private GameObject _restorePanel;
     [Space]
     [Header("Text")]
-    [SerializeField] TMP_Text healthBar;
+    [SerializeField] private TMP_Text healthBar;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

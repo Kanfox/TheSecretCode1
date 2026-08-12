@@ -13,8 +13,9 @@ public class GameController : MonoBehaviour
     public GameObject HealDrop { get => _healDrop;}
     public UnityEvent GenericPowerUpActivate { get => _genericPowerUpActivate;}
     public GameObject SpeeDrop { get => _speeDrop;}
-    public Transform PlayerTransform { get => _playerTransform; set => _playerTransform = value; }
+    public Transform PlayerTransform { get => _playerTransform;}
     public AudioSource ShotAudio { get => _shotAudio;}
+    public GameObject LateralWalls { get => _lateralWalls;}
 
     [Header("Audio")]
     [SerializeField] private AudioSource _shotAudio;
@@ -24,6 +25,7 @@ public class GameController : MonoBehaviour
     [Header("Transform")]
     [SerializeField] private Transform _playerTransform;
     [Header("GameObjects")]
+    [SerializeField] private GameObject _lateralWalls;
     [SerializeField] private GameObject _menu;
     [SerializeField] private GameObject _watingScreen;
     [SerializeField] private GameObject _hurtPanel;
