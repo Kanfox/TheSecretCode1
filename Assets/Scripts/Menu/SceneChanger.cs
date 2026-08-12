@@ -3,9 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class SceneChanger : MonoBehaviour
 {
-    public string nomeDaCena;
-
-    public void Active()
+    public void Active(string nomeDaCena)
     {
         SceneManager.LoadScene(nomeDaCena);
     }

@@ -10,6 +10,7 @@ public class End : MonoBehaviour
     [SerializeField] private UnityEvent botao;
     void Start()
     {
+        Cursor.lockState = CursorLockMode.None;
         if (frasesEnd != null && frasesEnd.Length > 0)
         {
             indiceEnd = 0;

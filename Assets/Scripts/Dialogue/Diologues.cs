@@ -58,6 +58,7 @@ public class Diologues : MonoBehaviour
 
     void Start()
     {
+        Cursor.lockState = CursorLockMode.None;
         if (frasesInicio != null && frasesInicio.Length > 0)
         {
             indiceInicio = 0;
