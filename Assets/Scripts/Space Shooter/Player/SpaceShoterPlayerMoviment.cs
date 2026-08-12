@@ -39,7 +39,6 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
         Cursor.lockState = CursorLockMode.Locked;
         _shotAudio = GameController.Instance.ShotAudio;
         _playerTransform = GameController.Instance.PlayerTransform;
-        print(_playerTransform.position);  
         _rb = GetComponent<Rigidbody2D>();
         _normalSpeed = _speed;
         GameController.Instance.OnSaveGame.AddListener(SavePlayerMovimentStatus);
@@ -48,10 +47,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
 
     private void SavePlayerMovimentStatus()
     {
-        print(_playerTransform.position);
-        print(_playerPosition);
         _playerPosition = _playerTransform.position;
-        print(_playerPosition);
         PlayerMovimentStatus status = new PlayerMovimentStatus(_playerPosition);
         string json = JsonUtility.ToJson(status);
         JsonUtility.ToJson(json);
@@ -65,7 +61,6 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
         string json = File.ReadAllText(Application.persistentDataPath + "/playermoviment.json");
         PlayerMovimentStatus status = JsonUtility.FromJson<PlayerMovimentStatus>(json);
         _playerPosition = status.PlayerPosition;
-        print(_playerPosition);
         gameObject.transform.position = _playerPosition;
     }
 

@@ -23,10 +23,8 @@ public class MenuSpaceShotter : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            print("menu erro");
             if (_isMenuActive == false)
             {
-                print("Erro no false");
                 Time.timeScale = 0f;
                 Cursor.lockState = CursorLockMode.None;
                 _menu.SetActive(true);
@@ -34,7 +32,6 @@ public class MenuSpaceShotter : MonoBehaviour
             }
             else
             {
-                print("Ou deu certo ou deu errado");
                 Time.timeScale = 1f;
                 Cursor.lockState = CursorLockMode.Locked;
                 _menu.SetActive(false);

@@ -8,14 +8,13 @@ public class Enemy : MonoBehaviour
     [Header("Audio")]
     private AudioSource _shotAudio;
     [Header("Variavel do Tiro")]
-    private float _fireRate = 1.57437373f;
+    private float _fireRate = 2f;
     [Header("Health")]
     [SerializeField] private int maxHealth = 1;
     [SerializeField] private int currentHealth = 1;
     [Header("Objetos Serializados")]
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private Transform firePoint;
-    [SerializeField] private UnityEvent pointsEvent;
     private Vector3 _gameObjectPosition;
     private GameObject _healDrop;
     private GameObject _speeDrop;
@@ -29,13 +28,12 @@ public class Enemy : MonoBehaviour
         pointble = FindFirstObjectByType<Points>();
         StartCoroutine(Shoot());
     }
-    // Update is called once per frame
     IEnumerator Shoot()
     {
         yield return new WaitForSeconds(_fireRate);
         _shotAudio.Play();
         Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
-        yield return 20;
+        StartCoroutine(Shoot());
     }
     public void Damage(int amount)
     {
@@ -51,7 +49,6 @@ public class Enemy : MonoBehaviour
     }
     void Die()
     {
-        pointsEvent.Invoke();
         Destroy(gameObject);
         pointble.VictoryThing(100);
         int randomEvent = Random.Range(0, 5);

@@ -1,7 +1,5 @@
-using System.Collections;
 using System.IO;
 using UnityEngine;
-using UnityEngine.Events;
 
 public class Save
 {
@@ -14,22 +12,13 @@ public class Save
 }
 public class SaveSystemSpaceShotter : MonoBehaviour
 {
-    private GameObject _watingScreen;
-    private void Start()
-    {
-        _watingScreen = GameController.Instance.WatingScreen;
-    }
     public void SaveButton()
     {
-        //_watingScreen.SetActive(true);
         SaveGame();
-        //StartCoroutine(WaitingScreenTimeInScene());
     }
     public void LoadButton()
     {
-        //_watingScreen.SetActive(true);
         LoadGame();
-        //StartCoroutine(WaitingScreenTimeInScene());
     }
     private void SaveGame()
     {
@@ -51,11 +40,4 @@ public class SaveSystemSpaceShotter : MonoBehaviour
         GameController.Instance.OnLoadGame.Invoke();
         print("carregou");
     }
-    /*
-    IEnumerator WaitingScreenTimeInScene()
-    {
-        yield return new WaitForSeconds(5f);
-        _watingScreen.SetActive(false);
-    }
-    */
 }
