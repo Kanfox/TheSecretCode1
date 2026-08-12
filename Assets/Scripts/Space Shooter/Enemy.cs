@@ -84,11 +84,5 @@ public class Enemy : MonoBehaviour
             playerHealth.Damage(1);
             Destroy(gameObject);
         }
-        if (collision.GetComponent<EnemyLeavingZone>() != null)
-        {
-            PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
-            playerHealth.Damage(1);
-            Destroy(gameObject);
-        }
     }
 }

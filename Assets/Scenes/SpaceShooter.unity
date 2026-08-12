@@ -1619,7 +1619,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.37
+      value: -0.47
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 00b0fb6de4ff4024d8588fc792612004, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3297,7 +3297,7 @@ Transform:
   m_GameObject: {fileID: 1820427122}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.32, y: 0.59, z: -6.70784}
+  m_LocalPosition: {x: 1.32, y: -2.15, z: -6.70784}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3361,6 +3361,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd968d0a237c0b74daec93ed05e75f6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyLeavingZone
+  player: {fileID: 1018464293}
 --- !u!1 &2047085773
 GameObject:
   m_ObjectHideFlags: 0
@@ -3430,7 +3431,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 25.882435, y: -5.808461}
+  m_Offset: {x: 27.752636, y: -5.808461}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -3440,7 +3441,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.3678226, y: 20.916487}
+  m_Size: {x: 1.7974033, y: 20.916487}
   m_EdgeRadius: 0
 --- !u!61 &2047085777
 BoxCollider2D:
@@ -3522,7 +3523,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 15.448871, y: -5.5649824}
+  m_Offset: {x: 13.205369, y: -5.5649824}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -3532,7 +3533,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.4470806, y: 21.21921}
+  m_Size: {x: 2.2081242, y: 21.21921}
   m_EdgeRadius: 0
 --- !u!61 &2047085779
 BoxCollider2D:
@@ -3676,7 +3677,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5507514088412327319, guid: 366706a4131605546b4162c390a8cdff, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10.3
+      value: 10.5
       objectReference: {fileID: 0}
     - target: {fileID: 5507514088412327319, guid: 366706a4131605546b4162c390a8cdff, type: 3}
       propertyPath: m_LocalPosition.z
