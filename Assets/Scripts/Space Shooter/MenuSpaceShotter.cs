@@ -46,4 +46,9 @@ public class MenuSpaceShotter : MonoBehaviour
     {
         SceneManager.LoadScene(scene);
     }
+    public void Resume()
+    {
+        _menu.SetActive(false);
+        Cursor.lockState = CursorLockMode.None;
+    }
 }
