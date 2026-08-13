@@ -868,7 +868,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &523137306
 Transform:
   m_ObjectHideFlags: 0
@@ -3089,9 +3089,9 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: c8954a2cb06e86c42a48ebd5fc9c77a0, type: 3}
-  m_PlayOnAwake: 1
-  m_Volume: 0.833
-  m_Pitch: 1
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 0.7
   Loop: 0
   Mute: 0
   Spatialize: 0
@@ -3383,7 +3383,7 @@ AudioSource:
   m_Resource: {fileID: 8300000, guid: fa8c8dc5d921b9948b4df9be29778f3d, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
-  m_Pitch: 1
+  m_Pitch: 0
   Loop: 1
   Mute: 0
   Spatialize: 0

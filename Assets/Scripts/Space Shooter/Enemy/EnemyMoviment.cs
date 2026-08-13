@@ -13,22 +13,32 @@ public class EnemyMoviment : MonoBehaviour
     private Rigidbody2D _rb;
     [Header("Speed")]
     [SerializeField] private float _speed = 3f;
+    [SerializeField] private float _speedBacklineForward = 0.4f;
     [Header("Int")]
     [SerializeField] private int _direction = 1;
-    void Start()
+    private void Awake()
     {
-        _collider = GetComponent<Collider>();
-        int _random = Random.Range(0, 1);
-        _rb = GetComponent<Rigidbody2D>();
-        switch (1)
+        int _random = Random.Range(0, 4);
+        switch (_random)
         {
-            /*case 0:
+            case 0:
                 SetState(EnemyMovementPattern.Avancing);
-                break;*/
+                break;
             case 1:
                 SetState(EnemyMovementPattern.BackLine);
                 break;
+            case 2:
+                SetState(EnemyMovementPattern.Avancing);
+                break;
+            case 3:
+                SetState(EnemyMovementPattern.BackLine);
+                break;
         }
+    }
+    void Start()
+    {
+        _collider = GetComponent<Collider>();
+        _rb = GetComponent<Rigidbody2D>();
     }
     private void FixedUpdate()
     {
@@ -38,8 +48,7 @@ public class EnemyMoviment : MonoBehaviour
                 _rb.linearVelocity = Vector2.down * _speed;
                 break;
             case EnemyMovementPattern.BackLine:
-                _rb.linearVelocity = Vector2.right * _direction * _speed;
-                //_rb.linearVelocity = Vector2.left * _direction * _speed;
+                _rb.linearVelocity = Vector2.right * _direction * _speed + Vector2.down * _speedBacklineForward;
                 break;
         }
     }
@@ -63,9 +72,12 @@ public class EnemyMoviment : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.GetComponent<LateralWall>() == null)
+        if(collision.GetComponent<LateralWall>() != null)
+        { 
+            _direction *= -1;
+        }
+        if (collision.GetComponent<Enemy>() != null)
         {
-            print("Oque que aconteceu?????");
             _direction *= -1;
         }
     }

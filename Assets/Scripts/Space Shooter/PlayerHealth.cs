@@ -71,6 +71,7 @@ public class PlayerHealth : MonoBehaviour
         if (_currentHealth <= 0)
         {
             Cursor.lockState = CursorLockMode.None;
+            Time.timeScale = 0;
             death.Invoke();
         }
     }

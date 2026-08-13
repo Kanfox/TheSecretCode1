@@ -93,6 +93,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     }
     public void Resetar()
     {
+        Time.timeScale = 1.0f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
     public void SpeedPowerUp()
