@@ -8,17 +8,14 @@ public class InfiniteSpawn : MonoBehaviour
     private bool cooldown = false;
     [SerializeField] private float cooldownTime = 5f;
     // Update is called once per frame
-    void Update()
+    void Start()
     {
-        if (cooldown != false)
-            return;
-        cooldown = true;
         StartCoroutine(Spawn());
     }
     IEnumerator Spawn()
     {
         yield return  new WaitForSeconds(cooldownTime);
         Instantiate(enemyPrefab, spawnPrefab);
-        cooldown = false;
+        StartCoroutine(Spawn());
     }
 }
