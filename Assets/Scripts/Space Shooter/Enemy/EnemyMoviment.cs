@@ -8,7 +8,6 @@ public enum EnemyMovementPattern
 public class EnemyMoviment : MonoBehaviour
 {
     private EnemyMovementPattern _movimentPattern;
-    private Collider _collider;
     [Header("Physics")]
     private Rigidbody2D _rb;
     [Header("Speed")]
@@ -37,7 +36,6 @@ public class EnemyMoviment : MonoBehaviour
     }
     void Start()
     {
-        _collider = GetComponent<Collider>();
         _rb = GetComponent<Rigidbody2D>();
     }
     private void FixedUpdate()

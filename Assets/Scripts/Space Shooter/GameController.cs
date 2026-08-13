@@ -15,7 +15,11 @@ public class GameController : MonoBehaviour
     public GameObject SpeeDrop { get => _speeDrop;}
     public Transform PlayerTransform { get => _playerTransform;}
     public AudioSource ShotAudio { get => _shotAudio;}
+    public Transform[] SpawnPrefab { get => spawnPrefab;}
 
+    [Header("[]")]
+    [SerializeField] private Transform[] spawnPrefab;
+    [Space(40)]
     [Header("Audio")]
     [SerializeField] private AudioSource _shotAudio;
     [Header("Int")]
