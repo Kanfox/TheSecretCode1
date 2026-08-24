@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class OpenPanel : MonoBehaviour, IInteractable
+public class OpenPanel : MonoBehaviour, IActivate
 {
     public GameObject panel;
     public TMP_Text texto;

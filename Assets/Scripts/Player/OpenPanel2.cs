@@ -2,7 +2,7 @@
 using TMPro;
 using UnityEngine.SceneManagement;
 
-public class OpenPanel2 : MonoBehaviour, IInteractable
+public class OpenPanel2 : MonoBehaviour, IActivate
 {
     public GameObject panel;
 

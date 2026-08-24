@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Interaction : MonoBehaviour
 {
-    private IInteractable Target;
+    private IActivate Target;
 
     void Update()
     {
