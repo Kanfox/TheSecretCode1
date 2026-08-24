@@ -1,6 +1,5 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.Events;
 
 public class Enemy : MonoBehaviour
 {
@@ -50,7 +49,7 @@ public class Enemy : MonoBehaviour
     void Die()
     {
         Destroy(gameObject);
-        pointble.VictoryThing(100);
+        pointble.VictoryThing();
         int randomEvent = Random.Range(0, 5);
 
         switch (randomEvent)

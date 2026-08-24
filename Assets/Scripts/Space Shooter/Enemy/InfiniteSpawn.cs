@@ -6,6 +6,7 @@ public class InfiniteSpawn : MonoBehaviour
     [SerializeField] private GameObject enemyPrefab;
     private Transform[] spawnPrefab;
     [SerializeField] private float cooldownTime = 5f;
+    private int _check;
 
     void Start()
     {
@@ -26,6 +27,7 @@ public class InfiniteSpawn : MonoBehaviour
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 if (_randomTransform >= 4)
                 {
+                    _check = _randomTransform;
                     int _randomNegativeInt = Random.Range(1, 4);
                     _randomTransform -= _randomNegativeInt;
                 }
@@ -40,6 +42,8 @@ public class InfiniteSpawn : MonoBehaviour
                         _randomTransform++;
                     }
                 }
+                if (_randomTransform == _check)
+                    break;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                     break;
             case 2:
@@ -47,6 +51,7 @@ public class InfiniteSpawn : MonoBehaviour
                 if (_randomTransform >= 4)
                 {
                     int _randomNegativeInt = Random.Range(1, 4);
+                    _check = _randomTransform;
                     _randomTransform -= _randomNegativeInt;
                 }
                 else
@@ -58,12 +63,16 @@ public class InfiniteSpawn : MonoBehaviour
                     else
                     {
                         _randomTransform++;
+                        if (_randomTransform == _check)
+                            break;
                     }
                 }
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
+                int _checkSeconmt = 0;
                 if ( _randomTransform <= 0)
                 {
                     int _randomPositiveInt = Random.Range(1, 5);
+                    _checkSeconmt = _randomTransform;
                     _randomTransform += _randomPositiveInt;
                 }
                 else
@@ -77,6 +86,8 @@ public class InfiniteSpawn : MonoBehaviour
                         _randomTransform--;
                     }
                 }
+                if (_randomTransform == _checkSeconmt)
+                    break;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 break;
         }

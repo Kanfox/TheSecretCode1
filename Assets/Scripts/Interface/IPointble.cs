@@ -1,4 +1,4 @@
 public interface IPointble
 {
-    public void VictoryThing(int pointsToVictory);
+    public void VictoryThing();
 }

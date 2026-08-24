@@ -1,4 +1,4 @@
-using System;
+using System.Collections;
 using System.IO;
 using TMPro;
 using UnityEngine;
@@ -20,8 +20,10 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private int _currentPoints;
     [SerializeField] private int _maxPoints = 1000;
     [SerializeField] private TMP_Text pointText;
+    [SerializeField] private GameObject victoryText;
     public void Start()
     {
+        victoryText.SetActive(false);
         GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
     }
@@ -47,11 +49,20 @@ public class Points : MonoBehaviour, IPointble
         pointText.text = _currentPoints + "/" + _maxPoints;
     }
 
-    public void VictoryThing(int pointsToVictory)
+    public void VictoryThing()
     {
-        _currentPoints += pointsToVictory;
+        _currentPoints += 100;
         if (_currentPoints < _maxPoints)
             return;
+
+        StartCoroutine(EndGame());
+    }
+    private IEnumerator EndGame()
+    {
+        victoryText.SetActive(true);
+        Time.timeScale = 0;
+        yield return new WaitForSecondsRealtime(2f);
+        Time.timeScale = 1;
         SceneManager.LoadScene(cena);
     }
 }
