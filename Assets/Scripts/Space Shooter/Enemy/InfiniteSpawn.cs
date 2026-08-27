@@ -1,11 +1,11 @@
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class InfiniteSpawn : MonoBehaviour
 {
     [SerializeField] private GameObject enemyPrefab;
     private int _points;
+    private int _enemysAliveValue = 0;
     private Transform[] spawnPrefab;
     [SerializeField] private float cooldownTime = 5f;
     private int _check;
@@ -27,9 +27,11 @@ public class InfiniteSpawn : MonoBehaviour
         switch (_randomInt)
         {
             case 0:
+                _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                  break;
             case 1:
+                _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 if (_randomTransform >= 4)
                 {
@@ -50,9 +52,11 @@ public class InfiniteSpawn : MonoBehaviour
                 }
                 if (_randomTransform == _check)
                     break;
+                _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                     break;
             case 2:
+                _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 if (_randomTransform >= 4)
                 {
@@ -73,6 +77,7 @@ public class InfiniteSpawn : MonoBehaviour
                             break;
                     }
                 }
+                _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 int _checkSeconmt = 0;
                 if ( _randomTransform <= 0)
@@ -94,6 +99,7 @@ public class InfiniteSpawn : MonoBehaviour
                 }
                 if (_randomTransform == _checkSeconmt)
                     break;
+                _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 break;
         }
@@ -103,5 +109,9 @@ public class InfiniteSpawn : MonoBehaviour
     public void GetPointsValue(int convertPoints)
     {
         _points = convertPoints;
+    }
+    public void VerifyEnemyDeath()
+    {
+        _enemysAliveValue -= 1;
     }
 }

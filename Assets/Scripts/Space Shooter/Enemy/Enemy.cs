@@ -17,6 +17,7 @@ public class Enemy : MonoBehaviour
     private Vector3 _gameObjectPosition;
     private GameObject _healDrop;
     private GameObject _speeDrop;
+    private InfiniteSpawn infinite;
     void Start()
     {
         currentHealth = maxHealth;
@@ -48,6 +49,7 @@ public class Enemy : MonoBehaviour
     }
     void Die()
     {
+        infinite.VerifyEnemyDeath();
         Destroy(gameObject);
         pointble.VictoryThing();
         int randomEvent = Random.Range(0, 5);
