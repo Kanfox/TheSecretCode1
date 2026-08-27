@@ -330,7 +330,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 204836801}
-  - component: {fileID: 204836802}
   m_Layer: 0
   m_Name: SpawnEnemyTransform1
   m_TagString: Untagged
@@ -353,20 +352,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 523137306}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &204836802
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 204836800}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d738e40aba1c3c48b9998ca04138e42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSpawn
-  enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
-  cooldownTime: 5
 --- !u!1 &247776173
 GameObject:
   m_ObjectHideFlags: 0
@@ -997,6 +982,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 523137306}
+  - component: {fileID: 523137307}
   m_Layer: 0
   m_Name: EnemySpawner
   m_TagString: Untagged
@@ -1024,6 +1010,23 @@ Transform:
   - {fileID: 1465523330}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &523137307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 523137305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d738e40aba1c3c48b9998ca04138e42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSpawn
+  pointsCode: {fileID: 1573870272}
+  enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
+  _points: 0
+  _enemysAliveValue: 1
+  cooldownTime: 8
 --- !u!1 &524256770
 GameObject:
   m_ObjectHideFlags: 0
@@ -1302,7 +1305,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 735776872}
-  - component: {fileID: 735776871}
   m_Layer: 0
   m_Name: SpawnEnemyTransform3SpawnEnemyTransform
   m_TagString: Untagged
@@ -1310,20 +1312,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &735776871
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 735776870}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d738e40aba1c3c48b9998ca04138e42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSpawn
-  enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
-  cooldownTime: 15
 --- !u!4 &735776872
 Transform:
   m_ObjectHideFlags: 0
@@ -1617,7 +1605,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 950035933}
-  - component: {fileID: 950035932}
   m_Layer: 0
   m_Name: SpawnEnemyTransform2
   m_TagString: Untagged
@@ -1625,20 +1612,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &950035932
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 950035931}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d738e40aba1c3c48b9998ca04138e42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSpawn
-  enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
-  cooldownTime: 10
 --- !u!4 &950035933
 Transform:
   m_ObjectHideFlags: 0
@@ -2170,7 +2143,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1129457315}
-  - component: {fileID: 1129457316}
   m_Layer: 0
   m_Name: SpawnEnemyTransform4
   m_TagString: Untagged
@@ -2193,20 +2165,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 523137306}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1129457316
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1129457314}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d738e40aba1c3c48b9998ca04138e42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSpawn
-  enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
-  cooldownTime: 15
 --- !u!1 &1221279454
 GameObject:
   m_ObjectHideFlags: 0
@@ -3117,7 +3075,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1465523330}
-  - component: {fileID: 1465523331}
   m_Layer: 0
   m_Name: SpawnEnemyTransform5
   m_TagString: Untagged
@@ -3140,20 +3097,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 523137306}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1465523331
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1465523329}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d738e40aba1c3c48b9998ca04138e42, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSpawn
-  enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
-  cooldownTime: 15
 --- !u!1 &1573870268
 GameObject:
   m_ObjectHideFlags: 0
@@ -3194,6 +3137,7 @@ MonoBehaviour:
   - {fileID: 735776872}
   - {fileID: 1129457315}
   - {fileID: 1465523330}
+  infinite: {fileID: 523137307}
   _shotAudio: {fileID: 1573870274}
   _healTimeInScreen: 10
   _playerTransform: {fileID: 1018464292}
@@ -3267,6 +3211,7 @@ MonoBehaviour:
   cena: Interrogation
   _currentPoints: 0
   _maxPoints: 1000
+  _enemyQuantity: 0
   pointText: {fileID: 295109963}
   victoryText: {fileID: 247776173}
 --- !u!114 &1573870273

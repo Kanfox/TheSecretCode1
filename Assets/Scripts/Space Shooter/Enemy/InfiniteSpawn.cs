@@ -1,11 +1,13 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class InfiniteSpawn : MonoBehaviour
 {
+    [SerializeField] private Points pointsCode;
     [SerializeField] private GameObject enemyPrefab;
-    private int _points;
-    private int _enemysAliveValue = 0;
+    [SerializeField] private int _points;
+    [SerializeField] private int _enemysAliveValue = 1;
     private Transform[] spawnPrefab;
     [SerializeField] private float cooldownTime = 5f;
     private int _check;
@@ -24,16 +26,20 @@ public class InfiniteSpawn : MonoBehaviour
         yield return  new WaitForSeconds(cooldownTime);
         int _randomTransform = Random.Range(0, spawnPrefab.Length);
         int _randomInt = Random.Range(0, 3);
-        yield return new WaitUntil(_enemysAliveValue == 0);
+        yield return new WaitUntil(() => _enemysAliveValue == 0);
         switch (_randomInt)
         {
             case 0:
+                print("case 0");
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
-                 break;
+                pointsCode.GetEnemyQuantity(_enemysAliveValue);
+                break;
             case 1:
+                print("case 1");
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
+                pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 if (_randomTransform >= 4)
                 {
                     _check = _randomTransform;
@@ -55,10 +61,13 @@ public class InfiniteSpawn : MonoBehaviour
                     break;
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
-                    break;
+                pointsCode.GetEnemyQuantity(_enemysAliveValue);
+                break;
             case 2:
+                print("case 2");
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
+                pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 if (_randomTransform >= 4)
                 {
                     int _randomNegativeInt = Random.Range(1, 4);
@@ -80,6 +89,7 @@ public class InfiniteSpawn : MonoBehaviour
                 }
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
+                pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 int _checkSeconmt = 0;
                 if ( _randomTransform <= 0)
                 {
@@ -102,6 +112,7 @@ public class InfiniteSpawn : MonoBehaviour
                     break;
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
+                pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 break;
         }
         Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
@@ -111,8 +122,17 @@ public class InfiniteSpawn : MonoBehaviour
     {
         _points = convertPoints;
     }
-    public void VerifyEnemyDeath()
+    public void VerifyEnemyValor(bool dying)
     {
-        _enemysAliveValue -= 1;
+        if(dying == false)
+        {
+            _enemysAliveValue++;
+            pointsCode.GetEnemyQuantity(_enemysAliveValue);
+        }
+        else
+        {
+            _enemysAliveValue -= 1;
+            pointsCode.GetEnemyQuantity(_enemysAliveValue);
+        }
     }
 }

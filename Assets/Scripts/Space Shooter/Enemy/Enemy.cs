@@ -21,6 +21,7 @@ public class Enemy : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
+        infinite = GameController.Instance.Infinite;
         _shotAudio = GameController.Instance.ShotAudio;
         _healDrop = GameController.Instance.HealDrop;
         _speeDrop = GameController.Instance.SpeeDrop;
@@ -49,10 +50,11 @@ public class Enemy : MonoBehaviour
     }
     void Die()
     {
-        infinite.VerifyEnemyDeath();
+        Destroy(this);
         Destroy(gameObject);
+        infinite.VerifyEnemyValor(true);
         pointble.VictoryThing();
-        int randomEvent = Random.Range(0, 5);
+        int randomEvent = Random.Range(0, 6);
 
         switch (randomEvent)
         {
@@ -81,6 +83,7 @@ public class Enemy : MonoBehaviour
             PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
             playerHealth.Damage(1);
             Destroy(gameObject);
+            infinite.VerifyEnemyValor(true);
         }
     }
 }

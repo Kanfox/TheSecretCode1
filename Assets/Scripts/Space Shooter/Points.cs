@@ -19,12 +19,14 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private string cena;
     [SerializeField] private int _currentPoints;
     [SerializeField] private int _maxPoints = 1000;
+    [SerializeField] private int _enemyQuantity;
     [SerializeField] private TMP_Text pointText;
     [SerializeField] private GameObject victoryText;
     private InfiniteSpawn infinite;
     public void Start()
     {
         victoryText.SetActive(false);
+        infinite = GameController.Instance.Infinite;
         GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
     }
@@ -54,6 +56,8 @@ public class Points : MonoBehaviour, IPointble
     {
         _currentPoints += 100;
         infinite.GetPointsValue(_currentPoints);
+        if (_enemyQuantity == 0)
+            return;
         if (_currentPoints < _maxPoints)
             return;
 
@@ -66,5 +70,9 @@ public class Points : MonoBehaviour, IPointble
         yield return new WaitForSecondsRealtime(2f);
         Time.timeScale = 1;
         SceneManager.LoadScene(cena);
+    }
+    public void GetEnemyQuantity(int enemyQuantity)
+    {
+        _enemyQuantity = enemyQuantity;
     }
 }
