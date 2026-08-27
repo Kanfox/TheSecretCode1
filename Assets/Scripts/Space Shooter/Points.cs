@@ -21,6 +21,7 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private int _maxPoints = 1000;
     [SerializeField] private TMP_Text pointText;
     [SerializeField] private GameObject victoryText;
+    private InfiniteSpawn infinite;
     public void Start()
     {
         victoryText.SetActive(false);
@@ -52,6 +53,7 @@ public class Points : MonoBehaviour, IPointble
     public void VictoryThing()
     {
         _currentPoints += 100;
+        infinite.GetPointsValue(_currentPoints);
         if (_currentPoints < _maxPoints)
             return;
 

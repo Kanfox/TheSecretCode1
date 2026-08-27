@@ -1,9 +1,11 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class InfiniteSpawn : MonoBehaviour
 {
     [SerializeField] private GameObject enemyPrefab;
+    private int _points;
     private Transform[] spawnPrefab;
     [SerializeField] private float cooldownTime = 5f;
     private int _check;
@@ -15,6 +17,10 @@ public class InfiniteSpawn : MonoBehaviour
     }
     IEnumerator Spawn()
     {
+        print(_points);
+        if (_points >= 1000)
+            yield return null;
+        print(_points);
         yield return  new WaitForSeconds(cooldownTime);
         int _randomTransform = Random.Range(0, spawnPrefab.Length);
         int _randomInt = Random.Range(0, 3);
@@ -93,5 +99,9 @@ public class InfiniteSpawn : MonoBehaviour
         }
         Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
         StartCoroutine(Spawn());
+    }
+    public void GetPointsValue(int convertPoints)
+    {
+        _points = convertPoints;
     }
 }

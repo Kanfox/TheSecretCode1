@@ -6,6 +6,7 @@ public class Cartomant : MonoBehaviour, IInteractable
 {
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private string[] dialogue;
+    private int indice = 0;
     private Outline _outline;
     public void Interact()
     {
@@ -33,6 +34,7 @@ public class Cartomant : MonoBehaviour, IInteractable
     }
     private void Dialogue()
     {
-
+        dialogueText.text = dialogue[indice];
+        indice++;
     }
 }
