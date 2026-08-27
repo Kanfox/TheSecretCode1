@@ -24,6 +24,7 @@ public class InfiniteSpawn : MonoBehaviour
         yield return  new WaitForSeconds(cooldownTime);
         int _randomTransform = Random.Range(0, spawnPrefab.Length);
         int _randomInt = Random.Range(0, 3);
+        yield return new WaitUntil(_enemysAliveValue == 0);
         switch (_randomInt)
         {
             case 0:
