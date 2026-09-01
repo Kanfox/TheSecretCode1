@@ -62,57 +62,6 @@ public class InfiniteSpawn : MonoBehaviour
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 break;
-            case 2:
-                print("case 2");
-                _enemysAliveValue++;
-                Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
-                pointsCode.GetEnemyQuantity(_enemysAliveValue);
-                if (_randomTransform >= 4)
-                {
-                    int _randomNegativeInt = Random.Range(1, 4);
-                    _check = _randomTransform;
-                    _randomTransform -= _randomNegativeInt;
-                }
-                else
-                {
-                    if (_randomTransform == 3)
-                    {
-
-                    }
-                    else
-                    {
-                        _randomTransform++;
-                        if (_randomTransform == _check)
-                            break;
-                    }
-                }
-                _enemysAliveValue++;
-                Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
-                pointsCode.GetEnemyQuantity(_enemysAliveValue);
-                int _checkSeconmt = 0;
-                if (_randomTransform <= 0)
-                {
-                    int _randomPositiveInt = Random.Range(1, 5);
-                    _checkSeconmt = _randomTransform;
-                    _randomTransform += _randomPositiveInt;
-                }
-                else
-                {
-                    if (_randomTransform == 1)
-                    {
-
-                    }
-                    else
-                    {
-                        _randomTransform--;
-                    }
-                }
-                if (_randomTransform == _checkSeconmt)
-                    break;
-                _enemysAliveValue++;
-                Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
-                pointsCode.GetEnemyQuantity(_enemysAliveValue);
-                break;
         }
         StartCoroutine(Spawn());
     }
