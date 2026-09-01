@@ -1,5 +1,4 @@
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class InfiniteSpawn : MonoBehaviour
@@ -91,7 +90,7 @@ public class InfiniteSpawn : MonoBehaviour
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 int _checkSeconmt = 0;
-                if ( _randomTransform <= 0)
+                if (_randomTransform <= 0)
                 {
                     int _randomPositiveInt = Random.Range(1, 5);
                     _checkSeconmt = _randomTransform;
@@ -99,7 +98,7 @@ public class InfiniteSpawn : MonoBehaviour
                 }
                 else
                 {
-                    if ( _randomTransform == 1)
+                    if (_randomTransform == 1)
                     {
 
                     }
@@ -115,7 +114,6 @@ public class InfiniteSpawn : MonoBehaviour
                 pointsCode.GetEnemyQuantity(_enemysAliveValue);
                 break;
         }
-        Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
         StartCoroutine(Spawn());
     }
     public void GetPointsValue(int convertPoints)
@@ -125,7 +123,7 @@ public class InfiniteSpawn : MonoBehaviour
     public void VerifyEnemyValor(bool dying)
     {
         if(dying == false)
-        {
+        { 
             _enemysAliveValue++;
             pointsCode.GetEnemyQuantity(_enemysAliveValue);
         }

@@ -56,12 +56,12 @@ public class Points : MonoBehaviour, IPointble
     {
         _currentPoints += 100;
         infinite.GetPointsValue(_currentPoints);
-        if (_enemyQuantity == 0)
+        if (_enemyQuantity > 0)
             return;
-        if (_currentPoints < _maxPoints)
-            return;
-
-        StartCoroutine(EndGame());
+        if (_currentPoints >= _maxPoints)
+        {
+            StartCoroutine(EndGame());
+        }
     }
     private IEnumerator EndGame()
     {
