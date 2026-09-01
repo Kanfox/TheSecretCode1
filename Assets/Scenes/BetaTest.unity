@@ -779,7 +779,7 @@ Transform:
   m_GameObject: {fileID: 1123527567}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.2513, y: -1.9587, z: 5.24}
+  m_LocalPosition: {x: -5.2513, y: -5.42, z: 5.24}
   m_LocalScale: {x: 3.2503, y: 3.0224278, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1016,7 +1016,7 @@ Transform:
   m_GameObject: {fileID: 1757232225}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7, y: -3.18, z: 1.9}
+  m_LocalPosition: {x: 1.7, y: -4.22, z: 1.9}
   m_LocalScale: {x: 1, y: 0.30845, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1209,6 +1209,7 @@ MonoBehaviour:
   dialogue:
   - "Ol\xE1, quer ver seu futuro?"
   - Morte
+  scene: Title
 --- !u!114 &1912803844
 MonoBehaviour:
   m_ObjectHideFlags: 0
