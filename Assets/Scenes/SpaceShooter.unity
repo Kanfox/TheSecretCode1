@@ -4319,6 +4319,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 524667531093881147, guid: 366706a4131605546b4162c390a8cdff, type: 3}
+      propertyPath: _speedBacklineForward
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 2122256954537468577, guid: 366706a4131605546b4162c390a8cdff, type: 3}
       propertyPath: m_UseAutoMass
       value: 0
