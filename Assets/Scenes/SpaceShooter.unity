@@ -1026,7 +1026,7 @@ MonoBehaviour:
   enemyPrefab: {fileID: 5126589850865563437, guid: 366706a4131605546b4162c390a8cdff, type: 3}
   _points: 0
   _enemysAliveValue: 1
-  cooldownTime: 8
+  cooldownTime: 5
 --- !u!1 &524256770
 GameObject:
   m_ObjectHideFlags: 0
@@ -4424,9 +4424,9 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 961739753}
   - {fileID: 203844589}
   - {fileID: 2588208473842562040}
+  - {fileID: 961739753}
   - {fileID: 523137306}
   - {fileID: 1306209962}
   - {fileID: 1432496760}
