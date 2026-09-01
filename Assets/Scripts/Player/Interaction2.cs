@@ -7,7 +7,6 @@ public class Interaction2 : MonoBehaviour
     [SerializeField] private float _interactionRange = 3f;
     private Camera MainCamera;
 
-    // Agora existe APENAS a variável da Interface. Sumiu o "TargetDoor".
     private Iinteractable Target;
 
     void Start()

@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 84270ec213e2c7046b8353e0950b7ed6, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -177,6 +177,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.73837006, y: 2.04517, z: 0.13093051}
   m_Center: {x: 0.36889517, y: 0.077632904, z: 0.03848457}
+--- !u!114 &397915126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397915121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b9424992cc2cc84eb9bd9c6a31db45e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
+  _name: Game1
+  _sceneTransition: {fileID: 1741558501}
 --- !u!1001 &453396490
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -185,6 +199,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 51830339009702961, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.47700024
+      objectReference: {fileID: 0}
+    - target: {fileID: 51830339009702966, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: far clip plane
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303519202466692184, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_Lens.FarClipPlane
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303519202466692185, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.47700024
+      objectReference: {fileID: 0}
+    - target: {fileID: 3680632341414729003, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_Radius
+      value: 0.29
+      objectReference: {fileID: 0}
     - target: {fileID: 6895750275296089395, guid: d0dcd0b993204114c944eee046180256, type: 3}
       propertyPath: m_LocalPosition.x
       value: 62.61
@@ -229,13 +263,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: KitFirstPerson
       objectReference: {fileID: 0}
+    - target: {fileID: 9070848508791303293, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.852
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3680632341414728993, guid: d0dcd0b993204114c944eee046180256, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 453396493}
+      addedObject: {fileID: 453396501}
   m_SourcePrefab: {fileID: 100100000, guid: d0dcd0b993204114c944eee046180256, type: 3}
 --- !u!1 &453396491 stripped
 GameObject:
@@ -247,7 +285,7 @@ Camera:
   m_CorrespondingSourceObject: {fileID: 51830339009702966, guid: d0dcd0b993204114c944eee046180256, type: 3}
   m_PrefabInstance: {fileID: 453396490}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &453396493
+--- !u!114 &453396501
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -256,15 +294,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 453396491}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 619a6bb3183363d409f780f65ee23712, type: 3}
+  m_Script: {fileID: 11500000, guid: 8ba3b473b5457d64aae4e960561521c0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorChangeScenes
-  _MainCamera: {fileID: 453396492}
+  m_EditorClassIdentifier: Assembly-CSharp::Interaction2
   _interactionRange: 3
-  LayerMask:
-    serializedVersion: 2
-    m_Bits: 64
-  _nomeDaCena: Game1
 --- !u!1 &700498443
 GameObject:
   m_ObjectHideFlags: 0
@@ -404,6 +437,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 5337485395894167720, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      propertyPath: m_TagString
+      value: Door
+      objectReference: {fileID: 0}
     - target: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_Name
       value: TstLvl_Door_C_Grp (1)
@@ -412,17 +449,21 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      propertyPath: m_TagString
+      value: Door
+      objectReference: {fileID: 0}
     - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_LocalScale.x
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_LocalScale.y
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_LocalPosition.x
@@ -430,7 +471,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.4
+      value: 11.22
       objectReference: {fileID: 0}
     - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_LocalPosition.z
@@ -464,40 +505,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8327933314294827400, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      propertyPath: m_TagString
+      value: Door
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1054633751}
     - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       insertIndex: -1
       addedObject: {fileID: 397915125}
+    - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 397915126}
   m_SourcePrefab: {fileID: 100100000, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
---- !u!1 &1054633750 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
-  m_PrefabInstance: {fileID: 1054633749}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1054633751
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1054633750}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9b9424992cc2cc84eb9bd9c6a31db45e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
-  _name: Game1
-  _sceneTransition: {fileID: 1741558501}
 --- !u!1 &1281786623
 GameObject:
   m_ObjectHideFlags: 0
@@ -770,9 +800,9 @@ Canvas:
   m_GameObject: {fileID: 1437783096}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
+  m_RenderMode: 1
+  m_Camera: {fileID: 453396492}
+  m_PlaneDistance: 1
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
   m_OverrideSorting: 0
