@@ -10,7 +10,12 @@ public class Cartomant : MonoBehaviour, IInteractable
     private Outline _outline;
     public void Interact()
     {
-        Dialogue();
+        print("printado");
+        dialogueText.text = " ";
+        if (indice >= dialogue.Length)
+            return;
+        dialogueText.text = dialogue[indice];
+        indice++;
     }
     public void ShowOutline()
     {
@@ -31,10 +36,5 @@ public class Cartomant : MonoBehaviour, IInteractable
     {
         _outline = GetComponentInChildren<Outline>();
         _outline.enabled = false;
-    }
-    private void Dialogue()
-    {
-        dialogueText.text = dialogue[indice];
-        indice++;
     }
 }
