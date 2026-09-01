@@ -39,6 +39,7 @@ public class InfiniteSpawn : MonoBehaviour
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
                 pointsCode.GetEnemyQuantity(_enemysAliveValue);
+                int oldRandomTransform = _randomTransform;
                 if (_randomTransform >= 4)
                 {
                     _check = _randomTransform;
@@ -47,16 +48,13 @@ public class InfiniteSpawn : MonoBehaviour
                 }
                 else
                 {
-                    if (_randomTransform == 3)
+                    _randomTransform += 2;
+                    if(oldRandomTransform == 3)
                     {
-
-                    }
-                    else
-                    {
-                        _randomTransform++;
+                        _randomTransform--;
                     }
                 }
-                if (_randomTransform == _check)
+                if (_randomTransform == oldRandomTransform)
                     break;
                 _enemysAliveValue++;
                 Instantiate(enemyPrefab, spawnPrefab[_randomTransform]);
