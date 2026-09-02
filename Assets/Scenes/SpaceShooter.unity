@@ -3214,6 +3214,7 @@ MonoBehaviour:
   _enemyQuantity: 0
   pointText: {fileID: 295109963}
   victoryText: {fileID: 247776173}
+  menuCode: {fileID: 1221279454}
 --- !u!114 &1573870273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3226,6 +3227,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 688f789c28cb9ca479b698b3de332b96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuSpaceShotter
+  _points: {fileID: 1573870272}
   _isMenuActive: 0
   saveGame:
     m_PersistentCalls:

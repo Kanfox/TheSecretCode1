@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class MenuSpaceShotter : MonoBehaviour
 {
+    [SerializeField] Points _points;
     [Header("Booleana")]
     [SerializeField] bool _isMenuActive = false;
     [Header("GameObject")]

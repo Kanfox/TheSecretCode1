@@ -22,6 +22,7 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private int _enemyQuantity;
     [SerializeField] private TMP_Text pointText;
     [SerializeField] private GameObject victoryText;
+    [SerializeField] private GameObject menuCode;
     private InfiniteSpawn infinite;
     public void Start()
     {
@@ -65,6 +66,7 @@ public class Points : MonoBehaviour, IPointble
     }
     private IEnumerator EndGame()
     {
+        Destroy(menuCode);
         victoryText.SetActive(true);
         Time.timeScale = 0;
         yield return new WaitForSecondsRealtime(2f);
