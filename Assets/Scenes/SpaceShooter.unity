@@ -3210,7 +3210,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Points
   cena: Interrogation
   _currentPoints: 0
-  _maxPoints: 1000
+  _maxPoints: 1600
   _enemyQuantity: 0
   pointText: {fileID: 295109963}
   victoryText: {fileID: 247776173}
