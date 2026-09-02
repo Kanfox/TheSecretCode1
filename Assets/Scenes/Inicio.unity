@@ -165,7 +165,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Menu
   _panel: {fileID: 967601607}
-  _firstPersonController: {fileID: 0}
   _player: {fileID: 0}
 --- !u!1 &397915121 stripped
 GameObject:
@@ -466,7 +465,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Menu
   _panel: {fileID: 967601607}
-  _firstPersonController: {fileID: 0}
   _player: {fileID: 0}
 --- !u!1 &571671422
 GameObject:
@@ -527,8 +525,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Achar e entrar no Bunker
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 451c9ac28e2f30240ae1ca4241ce35a2, type: 2}
+  m_sharedMaterial: {fileID: -7489765113027175155, guid: 451c9ac28e2f30240ae1ca4241ce35a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -590,7 +588,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -231.0346, w: 0}
+  m_margin: {x: 0, y: 0, z: -245.90042, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1499,8 +1497,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Objetivo:'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 451c9ac28e2f30240ae1ca4241ce35a2, type: 2}
+  m_sharedMaterial: {fileID: -7489765113027175155, guid: 451c9ac28e2f30240ae1ca4241ce35a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
