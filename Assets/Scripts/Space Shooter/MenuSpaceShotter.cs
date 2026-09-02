@@ -22,6 +22,8 @@ public class MenuSpaceShotter : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (gameObject == null)
+            return;
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (_isMenuActive == false)
