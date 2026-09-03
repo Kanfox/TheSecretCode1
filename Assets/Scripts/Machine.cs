@@ -23,9 +23,11 @@ public class Machine : MonoBehaviour, Iinteractable
 
     private string palavraAtual;
     private int indiceAtual = 0;
+    private Outline _outline;
     public void HideOutline()
     {
-        
+        if(_outline != null)
+        _outline.enabled = false;
     }
 
     public void Interact()
@@ -43,7 +45,8 @@ public class Machine : MonoBehaviour, Iinteractable
 
     public void ShowOutline()
     {
-       
+       if(_outline != null)
+        _outline.enabled = true;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -55,6 +58,8 @@ public class Machine : MonoBehaviour, Iinteractable
         resultadoTexto.text = "";
         botaoMinigame.SetActive(false); // começa escondido
         botaoMinigame2.SetActive(false);
+        _outline = GetComponent<Outline>();
+        _outline.enabled = false;
     }
 
     void Update()

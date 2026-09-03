@@ -2698,6 +2698,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9155383927600286674, guid: cb7859fb03ee4cd4c84153c0109280ae, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1590947810}
+    - targetCorrespondingSourceObject: {fileID: 9155383927600286674, guid: cb7859fb03ee4cd4c84153c0109280ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1590947814}
   m_SourcePrefab: {fileID: 100100000, guid: cb7859fb03ee4cd4c84153c0109280ae, type: 3}
 --- !u!1 &1590947809 stripped
 GameObject:
@@ -2731,6 +2734,24 @@ MonoBehaviour:
   botaoMinigame2: {fileID: 1386396221}
   "bot\xE3odeConclus\xE3o": {fileID: 751069444}
   nomeCena: SpaceShooter
+--- !u!114 &1590947814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1590947809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1001 &1726592675
 PrefabInstance:
   m_ObjectHideFlags: 0

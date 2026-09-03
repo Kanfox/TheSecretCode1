@@ -206,6 +206,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
   _name: Game1
   _sceneTransition: {fileID: 1741558501}
+--- !u!114 &397915130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397915121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1 &446048896
 GameObject:
   m_ObjectHideFlags: 0
@@ -909,6 +927,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       insertIndex: -1
       addedObject: {fileID: 397915126}
+    - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 397915130}
   m_SourcePrefab: {fileID: 100100000, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
 --- !u!1 &1281786623
 GameObject:
