@@ -2,9 +2,10 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class TribunalDialogue : MonoBehaviour
+public class TribunalDialogueManeger : MonoBehaviour
 {
     [SerializeField] private string[] dialogues;
+    [SerializeField] private string[] Birfucação;
     [SerializeField] private string[] names;
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private TMP_Text namesText;
@@ -18,8 +19,15 @@ public class TribunalDialogue : MonoBehaviour
     public void OnInteract(InputValue value)
     {
         if (index >= dialogues.Length)
+            return;
+        index++;
         dialogueText.text = dialogues[index];
         namesText.text = names[index];
-        index++;
+    }
+    public void IndexChanger(int indexValue)
+    {
+        index = indexValue;
+        dialogueText.text = dialogues[index];
+        namesText.text = names[index];
     }
 }
