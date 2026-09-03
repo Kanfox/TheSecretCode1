@@ -17,6 +17,7 @@ public class TribunalDialogue : MonoBehaviour
     }
     public void OnInteract(InputValue value)
     {
+        if (index >= dialogues.Length)
         dialogueText.text = dialogues[index];
         namesText.text = names[index];
         index++;

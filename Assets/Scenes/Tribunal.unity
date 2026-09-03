@@ -791,8 +791,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDialogue
   dialogues:
-  - 
-  names: []
+  - O tribunal teste dialogo
+  - Todos entenderam?
+  - Naturalmente meritissimo
+  names:
+  - Juiz
+  - Juiz
+  - Advogado
   dialogueText: {fileID: 1017935841}
   namesText: {fileID: 546585644}
 --- !u!1 &1279285350
