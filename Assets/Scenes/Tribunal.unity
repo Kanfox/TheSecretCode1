@@ -695,7 +695,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -0.21503454, y: 0, z: -3.993309, w: 0.1803208}
+  m_margin: {x: 14.452202, y: 0, z: 23.165962, w: 0.1803208}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -717,6 +717,38 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 51830339009702961, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 51830339009702961, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.475
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303519202466692185, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303519202466692185, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.475
+      objectReference: {fileID: 0}
+    - target: {fileID: 3680632341414728998, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3680632341414729003, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4062223986751606683, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4062223986751606683, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.1
+      objectReference: {fileID: 0}
     - target: {fileID: 6895750275296089395, guid: d0dcd0b993204114c944eee046180256, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.1638918
@@ -755,6 +787,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6895750275296089395, guid: d0dcd0b993204114c944eee046180256, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6914244535445700561, guid: d0dcd0b993204114c944eee046180256, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8279051748875534326, guid: d0dcd0b993204114c944eee046180256, type: 3}

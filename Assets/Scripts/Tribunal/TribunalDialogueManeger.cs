@@ -1,33 +1,38 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 public class TribunalDialogueManeger : MonoBehaviour
 {
-    [SerializeField] private string[] dialogues;
-    [SerializeField] private string[] Birfucação;
-    [SerializeField] private string[] names;
-    [SerializeField] private TMP_Text dialogueText;
-    [SerializeField] private TMP_Text namesText;
+    [SerializeField] private UnityEvent OnTribunalEnd;
+    [SerializeField] private string[] _dialogues;
+    [SerializeField] private string[] _birfucação;
+    [SerializeField] private string[] _names;
+    [SerializeField] private TMP_Text _dialogueText;
+    [SerializeField] private TMP_Text _namesText;
     private int index = 1;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        dialogueText.text = dialogues[0];
-        namesText.text = names[0];
+        _dialogueText.text = _dialogues[0];
+        _namesText.text = _names[0];
     }
     public void OnInteract(InputValue value)
     {
-        if (index >= dialogues.Length)
-            return;
+        if (index >= _dialogues.Length)
+        {
+            Destroy(this);
+            OnTribunalEnd.Invoke();
+        }
+        _dialogueText.text = _dialogues[index];
+        _namesText.text = _names[index];
         index++;
-        dialogueText.text = dialogues[index];
-        namesText.text = names[index];
     }
     public void IndexChanger(int indexValue)
     {
         index = indexValue;
-        dialogueText.text = dialogues[index];
-        namesText.text = names[index];
+        _dialogueText.text = _dialogues[index];
+        _namesText.text = _names[index];
     }
 }
