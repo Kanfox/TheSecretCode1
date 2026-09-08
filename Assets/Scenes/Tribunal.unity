@@ -791,15 +791,40 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TribunalDialogue
   dialogues:
-  - O tribunal teste dialogo
-  - Todos entenderam?
-  - Naturalmente meritissimo
-  - "//BArra de identifica\xE7\xE3o"
+  - "O r\xE9u deste caso foi acusado de cometer o crime de homossexualidade."
+  - 'Passo a palavra agora para o promotor do caso. '
+  - "Boa tarde, Vossa Excel\xEAncia."
+  - "Sou o promotor ########. Venho aqui para trazer justi\xE7a contra esse infrator."
+  - "O r\xE9u chamou a pol\xEDcia \xE0 sua casa ap\xF3s ter sido roubado."
+  - "Durante a investiga\xE7\xE3o, o r\xE9u declarou abertamente ter cometido o delito."
+  - Hmmm...
+  - "R\xE9u voc\xEA atesta essa informa\xE7\xE3o?"
+  - "Sim, Vossa Excel\xEAncia, mas eu fui roubado!"
+  - "Com roubo ou n\xE3o, isso n\xE3o vem ao caso."
+  - "N\xE3o vejo mais necessidade de continuar o caso, j\xE1 que o r\xE9u j\xE1 confirmou
+    a declara\xE7\xE3o."
+  - "Mas, antes de encerrarmos este processo, precisamos conhecer a senten\xE7a."
+  - "Alan Turing, qual das senten\xE7as voc\xEA escolhe: 2 anos de pris\xE3o ou castra\xE7\xE3o
+    qu\xEDmica?"
+  - "Castra\xE7\xE3o qu\xEDmica..."
+  - "\xD3timo... Declaro o r\xE9u, senhor Alan Turing, como culpado."
   "Birfuca\xE7\xE3o": []
   names:
   - Juiz
   - Juiz
-  - Advogado
+  - Promotor
+  - Promotor
+  - Promotor
+  - Promotor
+  - Juiz
+  - Juiz
+  - Alan
+  - Juiz
+  - Juiz
+  - Juiz
+  - Juiz
+  - Alan
+  - Juiz
   dialogueText: {fileID: 1017935841}
   namesText: {fileID: 546585644}
 --- !u!1 &1279285350
