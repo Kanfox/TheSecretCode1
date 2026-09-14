@@ -24,6 +24,7 @@ public class TribunalDialogueManeger : MonoBehaviour
         {
             Destroy(this);
             OnTribunalEnd.Invoke();
+            return;
         }
         _dialogueText.text = _dialogues[index];
         _namesText.text = _names[index];

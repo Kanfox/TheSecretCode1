@@ -1335,11 +1335,9 @@ MonoBehaviour:
   textoEndFrase: {fileID: 396537335}
   frasesEnd:
   - "Com a a ajuda de Alan Turing o mundo foi capaz de parar as ideias alem\xE3..."
-  - "Mas o futuro veio e foi descoberto que ele era gay e por isso sofreu castra\xE7\xE3o
-    quimica..."
-  - "Pouco tempo depois ele foi encontrado morto envenenado por cianeto, algumas
-    pessoas acreditavam que ele havia cometido suicidio, mas o que \xE9 mais provavel
-    \xE9 que sua morte foi acidental."
+  - "Anos depois ele foi encontrado morto envenenado por cianeto, algumas pessoas
+    acreditavam que ele havia cometido suicidio, mas o que \xE9 mais provavel \xE9
+    que sua morte foi acidental."
   botao:
     m_PersistentCalls:
       m_Calls:
