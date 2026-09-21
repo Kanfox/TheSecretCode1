@@ -26,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Inicio.unity
     guid: c4850d5e24900814ba474fa3782fe8b4
+  - enabled: 1
+    path: Assets/Scenes/Tribunal.unity
+    guid: e0943b75fa695914ca952029b936ae39
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

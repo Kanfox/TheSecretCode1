@@ -18,6 +18,7 @@ public class Enemy : MonoBehaviour
     private GameObject _healDrop;
     private GameObject _speeDrop;
     private InfiniteSpawn infinite;
+    private bool _startImunity;
     void Start()
     {
         currentHealth = maxHealth;
@@ -27,6 +28,8 @@ public class Enemy : MonoBehaviour
         _speeDrop = GameController.Instance.SpeeDrop;
         _gameObjectPosition = gameObject.transform.position;
         pointble = FindFirstObjectByType<Points>();
+        _startImunity = true;
+        StartCoroutine(EnemyStartImunity());
         StartCoroutine(Shoot());
     }
     IEnumerator Shoot()
@@ -36,8 +39,15 @@ public class Enemy : MonoBehaviour
         Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
         StartCoroutine(Shoot());
     }
+    IEnumerator EnemyStartImunity()
+    {
+        yield return new WaitForSeconds(0.5f);
+        _startImunity = false;
+    }
     public void Damage(int amount)
     {
+        if (_startImunity == true)
+            return;
         if (amount < 0)
         {
             throw new System.ArgumentOutOfRangeException("Dano negativo é cura ;-;");

@@ -3208,7 +3208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 778478f3c7f5e7a47b1f8074b0b024a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Points
-  cena: Interrogation
+  scene: Tribunal
   _currentPoints: 0
   _maxPoints: 1600
   _enemyQuantity: 0

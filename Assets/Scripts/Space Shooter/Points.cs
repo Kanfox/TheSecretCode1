@@ -16,7 +16,7 @@ public class PointStatus
 }
 public class Points : MonoBehaviour, IPointble
 {
-    [SerializeField] private string cena;
+    [SerializeField] private string scene;
     [SerializeField] private int _currentPoints;
     [SerializeField] private int _maxPoints = 1000;
     [SerializeField] private int _enemyQuantity;
@@ -70,8 +70,7 @@ public class Points : MonoBehaviour, IPointble
         victoryText.SetActive(true);
         Time.timeScale = 0;
         yield return new WaitForSecondsRealtime(2f);
-        Time.timeScale = 1;
-        SceneManager.LoadScene(cena);
+        SceneManager.LoadScene(scene);
     }
     public void GetEnemyQuantity(int enemyQuantity)
     {
