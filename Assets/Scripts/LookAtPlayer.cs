@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class LookAtPlayer : MonoBehaviour
 {
-    [Header("Configurações")]
+    [Header("Configurations")]
     public Transform playerTarget;
     public float rotationSpeed = 5f;
     public bool lockYAxis = true;
