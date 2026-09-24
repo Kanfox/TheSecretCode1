@@ -3711,6 +3711,26 @@ PrefabInstance:
       propertyPath: m_Mass
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 4559276400835483217, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
+      propertyPath: jumpPower
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4559276400835483217, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
+      propertyPath: enableJump
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4559276400835483217, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
+      propertyPath: enableCrouch
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4559276400835483217, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
+      propertyPath: enableSprint
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4559276400835483217, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
+      propertyPath: holdToCrouch
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4559276400835483220, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
       propertyPath: m_Radius
       value: 0.29
