@@ -18,11 +18,15 @@ public class Points : MonoBehaviour, IPointble
 {
     [SerializeField] private string scene;
     [SerializeField] private int _currentPoints;
-    [SerializeField] private int _maxPoints = 1000;
+    [SerializeField] private int _maxPoints = 1600;
     [SerializeField] private int _enemyQuantity;
     [SerializeField] private TMP_Text pointText;
+    [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private GameObject victoryText;
     [SerializeField] private GameObject menuCode;
+    private bool _isHalfTextAlredygone = false;
+    private bool _isHalfTextAlredyInstacied = false;
+    private bool _isStartTextAlredygone = false;
     private InfiniteSpawn infinite;
     public void Start()
     {
@@ -30,6 +34,8 @@ public class Points : MonoBehaviour, IPointble
         infinite = GameController.Instance.Infinite;
         GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
+        dialogueText.text = "Parece que a informação do senhor turing estava certa";
+        Time.timeScale = 0;
     }
     private void SavePointStatus()
     {
@@ -51,6 +57,35 @@ public class Points : MonoBehaviour, IPointble
     public void Update()
     {
         pointText.text = _currentPoints + "/" + _maxPoints;
+        if (Input.GetButtonDown("Jump"))
+        {
+            if (_isStartTextAlredygone == true)
+                return;
+            Time.timeScale = 1;
+            dialogueText.text = "";
+            _isStartTextAlredygone = true;
+        }
+        int halfMaxPoints = _maxPoints / 2;
+        print("Idk text");
+        /*
+        if (_currentPoints >= halfMaxPoints && _isHalfTextAlredygone == false)
+        {
+            print("Dentro do if1");
+            dialogueText.text = "Nós estamos ganhando vantagem... devemos continuar!!";
+            _isHalfTextAlredyInstacied = true;
+            _isHalfTextAlredygone = true;
+            Time.timeScale = 0;
+        }
+        if (Input.GetButtonDown("Jump"))
+        {
+            print("if2 antes do if veridicar");
+            if (_isHalfTextAlredyInstacied == true)
+                return;
+            print("desnecessario print já que já sei que if 2 não vai");
+            Time.timeScale = 1;
+            dialogueText.text = "325ed21";
+            _isHalfTextAlredyInstacied = false;
+        }*/
     }
 
     public void VictoryThing()

@@ -18,10 +18,8 @@ public class InfiniteSpawn : MonoBehaviour
     }
     IEnumerator Spawn()
     {
-        print(_points);
-        if (_points >= 1000)
+        if (_points >= 1600)
             yield return null;
-        print(_points);
         yield return  new WaitForSeconds(cooldownTime);
         int _randomTransform = Random.Range(0, spawnPrefab.Length);
         int _randomInt = Random.Range(0, 3);
