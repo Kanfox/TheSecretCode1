@@ -2734,6 +2734,7 @@ MonoBehaviour:
   botaoMinigame2: {fileID: 1386396221}
   "bot\xE3odeConclus\xE3o": {fileID: 751069444}
   nomeCena: SpaceShooter
+  _panel: {fileID: 668247012}
 --- !u!114 &1590947814
 MonoBehaviour:
   m_ObjectHideFlags: 0

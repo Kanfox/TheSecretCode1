@@ -24,6 +24,7 @@ public class Machine : MonoBehaviour, Iinteractable
     private string palavraAtual;
     private int indiceAtual = 0;
     private Outline _outline;
+    [SerializeField]private GameObject _panel;
     public void HideOutline()
     {
         if(_outline != null)
@@ -32,6 +33,7 @@ public class Machine : MonoBehaviour, Iinteractable
 
     public void Interact()
     {
+        _panel.SetActive(false);
         if (!panel.activeSelf)
         {
             panel.SetActive(true);
