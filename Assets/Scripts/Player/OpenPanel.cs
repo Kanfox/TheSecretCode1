@@ -2,17 +2,21 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class OpenPanel : MonoBehaviour, IActivate
+public class OpenPanel : MonoBehaviour, Iinteractable
 {
     public GameObject panel;
     public TMP_Text texto;
     public string[] frases;
-
     int i = 0;
+    private Outline _outline;
 
-    public void Active()
+    private void Start()
     {
-        // abre o painel se estiver fechado
+        _outline = GetComponent<Outline>();
+        _outline.enabled = false;
+    }
+    public void Interact()
+    {
         if (!panel.activeSelf)
         {
             panel.SetActive(true);
@@ -23,7 +27,6 @@ public class OpenPanel : MonoBehaviour, IActivate
             i++;
         }
 
-        // verifica se ainda tem frase
         if (i < frases.Length)
         {
             texto.text = frases[i];
@@ -33,5 +36,17 @@ public class OpenPanel : MonoBehaviour, IActivate
             panel.SetActive(false);
             i = 0;
         }
+    }
+
+    public void HideOutline()
+    {
+       if(_outline  != null)
+        _outline.enabled = false;
+    }
+
+    public void ShowOutline()
+    {
+        if(_outline != null)
+        _outline.enabled = true;
     }
 }
