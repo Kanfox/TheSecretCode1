@@ -6,10 +6,15 @@ public class NPC : MonoBehaviour
 
     [SerializeField] private Transform[] _points;
     [SerializeField] private float _speed;
+    [SerializeField]private Animator _animator;
 
     private int _curentPoints = 0;
     private bool _isWaiting = false;
 
+    private void Start()
+    {
+        _animator.SetBool("isWalking", true);
+    }
 
     void Update()
     {
@@ -48,9 +53,11 @@ public class NPC : MonoBehaviour
     private IEnumerator WaitAndChooseNewPoint()
     {
         _isWaiting = true;
-        yield return new WaitForSeconds(2);
+        _animator.SetBool("isWalking", false);
+        yield return new WaitForSeconds(3);
 
         ChooseNewPoint();
+        _animator.SetBool("isWalking", true);
         _isWaiting = false;
     }
     private void ChooseNewPoint()
