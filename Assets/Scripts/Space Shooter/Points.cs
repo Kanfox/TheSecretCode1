@@ -24,6 +24,7 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private GameObject victoryText;
     [SerializeField] private GameObject menuCode;
+    private SpaceShoterPlayerMoviment _playerMoviment;
     private bool _isHalfTextAlredygone = false;
     private bool _isHalfTextAlredyInstacied = false;
     private bool _isStartTextAlredygone = false;
@@ -34,6 +35,7 @@ public class Points : MonoBehaviour, IPointble
         infinite = GameController.Instance.Infinite;
         GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
+        _playerMoviment = GameController.Instance.PlayerMoviment;
         dialogueText.text = "Parece que a informação do senhor turing estava certa";
         Time.timeScale = 0;
     }
@@ -64,6 +66,7 @@ public class Points : MonoBehaviour, IPointble
             Time.timeScale = 1;
             dialogueText.text = "";
             _isStartTextAlredygone = true;
+            _playerMoviment.ChangeBoolIsOnDialogue(false);
         }
         int halfMaxPoints = _maxPoints / 2;
         print("Idk text");

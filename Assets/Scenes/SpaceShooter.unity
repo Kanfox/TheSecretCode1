@@ -3139,6 +3139,7 @@ MonoBehaviour:
   - {fileID: 1129457315}
   - {fileID: 1465523330}
   infinite: {fileID: 523137307}
+  playerMoviment: {fileID: 1018464294}
   _shotAudio: {fileID: 1573870274}
   _healTimeInScreen: 10
   _playerTransform: {fileID: 1018464292}
@@ -3211,7 +3212,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Points
   scene: Tribunal
   _currentPoints: 0
-  _maxPoints: 200
+  _maxPoints: 1600
   _enemyQuantity: 0
   pointText: {fileID: 295109963}
   dialogueText: {fileID: 1586138588}

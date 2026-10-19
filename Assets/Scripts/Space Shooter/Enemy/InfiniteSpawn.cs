@@ -22,7 +22,7 @@ public class InfiniteSpawn : MonoBehaviour
             yield return null;
         yield return  new WaitForSeconds(cooldownTime);
         int _randomTransform = Random.Range(0, spawnPrefab.Length);
-        int _randomInt = Random.Range(0, 3);
+        int _randomInt = Random.Range(0, 2);
         yield return new WaitUntil(() => _enemysAliveValue == 0);
         switch (_randomInt)
         {
@@ -67,8 +67,8 @@ public class InfiniteSpawn : MonoBehaviour
     }
     public void VerifyEnemyValor(bool dying)
     {
-        if(dying == false)
-        { 
+        if (dying == false)
+        {
             _enemysAliveValue++;
             pointsCode.GetEnemyQuantity(_enemysAliveValue);
         }

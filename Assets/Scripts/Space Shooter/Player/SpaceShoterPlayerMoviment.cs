@@ -33,7 +33,8 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     [Header("Bullet")]
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private Transform firePoint;
-    private bool isShotting = false;
+    private bool isShotting;
+    private bool _isOnDialogue = true;
     void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
@@ -68,7 +69,7 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     {
         _movement = new Vector2(Input.GetAxis("HorizontalShooter"), Input.GetAxis("VerticalShooter"));
 
-        if (Input.GetButtonDown("Jump"))
+        if (Input.GetButtonDown("Jump") && _isOnDialogue == false)
         {
             if (!isShotting == false)
                 return;
@@ -85,6 +86,10 @@ public class SpaceShoterPlayerMoviment : MonoBehaviour
     {
         _shotAudio.Play();
         Instantiate(bulletPrefab, firePoint.position, bulletPrefab.transform.rotation);
+    }
+    public void ChangeBoolIsOnDialogue(bool value)
+    {
+        _isOnDialogue = value;
     }
     IEnumerator Reload()
     {

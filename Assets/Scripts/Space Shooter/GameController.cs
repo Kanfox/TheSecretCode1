@@ -17,12 +17,14 @@ public class GameController : MonoBehaviour
     public AudioSource ShotAudio { get => _shotAudio;}
     public Transform[] SpawnPrefab { get => spawnPrefab;}
     public InfiniteSpawn Infinite { get => infinite;}
+    public SpaceShoterPlayerMoviment PlayerMoviment { get => playerMoviment;}
 
     [Header("[]")]
     [SerializeField] private Transform[] spawnPrefab;
     [Space(40)]
     [Header("Codes")]
     [SerializeField] private InfiniteSpawn infinite;
+    [SerializeField] private SpaceShoterPlayerMoviment playerMoviment;
     [Space(40)]
     [Header("Audio")]
     [SerializeField] private AudioSource _shotAudio;
