@@ -1,12 +1,12 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-//namespace DoorScript
-//{
-    [RequireComponent(typeof(AudioSource))]
+using UnityEngine.InputSystem;
+
+[RequireComponent(typeof(AudioSource))]
 
 
-    public class Door : MonoBehaviour
+    public class Door : MonoBehaviour, Iinteractable
     {
         private bool _open;
         [SerializeField] private float _smooth = 1.0f;
@@ -16,14 +16,16 @@ using UnityEngine;
         [SerializeField] private AudioClip _openDoor, _closeDoor;
         private bool _isMove;
         private PlayerCollect _playerCollect;
+        private Outline _outline;
 
         void Start()
         {
-            //_playerCollect = GameController2.Instance2.PlayerTrasform.GetComponent<PlayerCollect>();
             _audioSource = GetComponent<AudioSource>();
+            _outline = GetComponent<Outline>();
+            _outline.enabled = false;
         }
 
-        void Update()
+        public void Update()
         {
             Quaternion target;
             if (_open)
@@ -43,7 +45,7 @@ using UnityEngine;
             }
         }
 
-        public void OpenDoor()
+        public void Interact()
         {
             if (_isMove)
                 return;
@@ -54,5 +56,16 @@ using UnityEngine;
             _audioSource.clip = _open ? _openDoor : _closeDoor;
             _audioSource.Play();
         }
+
+         public void ShowOutline()
+         {
+            if( _outline != null )
+               _outline.enabled = true;
+         }
+
+         public void HideOutline()
+         {
+            if (_outline != null)
+               _outline.enabled = false;
+         }
     }
-//}
