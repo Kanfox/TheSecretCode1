@@ -26,7 +26,7 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private GameObject menuCode;
     private SpaceShoterPlayerMoviment _playerMoviment;
     private bool _isHalfTextAlredygone = false;
-    private bool _isHalfTextAlredyInstacied = false;
+    private bool _isHalfTextAlredyAppear = false;
     private bool _isStartTextAlredygone = false;
     private InfiniteSpawn infinite;
     public void Start()
@@ -61,36 +61,37 @@ public class Points : MonoBehaviour, IPointble
         pointText.text = _currentPoints + "/" + _maxPoints;
         if (Input.GetButtonDown("Jump"))
         {
-            if (_isStartTextAlredygone == true)
-                return;
-            Time.timeScale = 1;
-            dialogueText.text = "";
-            _isStartTextAlredygone = true;
-            _playerMoviment.ChangeBoolIsOnDialogue(false);
+            print("sei la");
+            if (_isStartTextAlredygone == false)
+            {
+                Time.timeScale = 1;
+                dialogueText.text = "";
+                _isStartTextAlredygone = true;
+                _playerMoviment.ChangeBoolIsOnDialogue(false);
+            }
+            else if (_isHalfTextAlredyAppear == true)
+            {
+                Time.timeScale = 1;
+                dialogueText.text = "";
+                _isHalfTextAlredygone = true;
+                _isHalfTextAlredyAppear = false;
+                _playerMoviment.ChangeBoolIsOnDialogue(false);
+            }
         }
         int halfMaxPoints = _maxPoints / 2;
-        print("Idk text");
-        /*
         if (_currentPoints >= halfMaxPoints && _isHalfTextAlredygone == false)
         {
-            print("Dentro do if1");
             dialogueText.text = "Nós estamos ganhando vantagem... devemos continuar!!";
-            _isHalfTextAlredyInstacied = true;
-            _isHalfTextAlredygone = true;
+            _playerMoviment.ChangeBoolIsOnDialogue(true);
             Time.timeScale = 0;
+            StartCoroutine(WatingToBeAbleToDisableDialogue());
         }
-        if (Input.GetButtonDown("Jump"))
-        {
-            print("if2 antes do if veridicar");
-            if (_isHalfTextAlredyInstacied == true)
-                return;
-            print("desnecessario print já que já sei que if 2 não vai");
-            Time.timeScale = 1;
-            dialogueText.text = "325ed21";
-            _isHalfTextAlredyInstacied = false;
-        }*/
     }
-
+    private IEnumerator WatingToBeAbleToDisableDialogue()
+    {
+        yield return new WaitForSecondsRealtime(1.2f);
+        _isHalfTextAlredyAppear = true;
+    }
     public void VictoryThing()
     {
         _currentPoints += 100;
