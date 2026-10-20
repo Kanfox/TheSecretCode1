@@ -5949,11 +5949,11 @@ MonoBehaviour:
   panel: {fileID: 835663943}
   texto: {fileID: 749490299}
   frases:
-  - "Governador: Alan Turing, voc\xEA ter que nos ajudar a decifrar as criptografias,
-    se falhar a Alemanha ganhara e espalhara seu ditador em todo o mundo."
-  - "Governador: voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
-  - 'Alan Turing: sim'
-  - "Governador: ent\xE3o comece a trabalhar agora!"
+  - "Governador: Alan Turing, voc\xEA tem que nos ajudar a decifrar as criptografias.
+    Se falhar, a Alemanha ganhar\xE1 e espalhar\xE1 seu ditador em todo o mundo."
+  - "Governador: Voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
+  - 'Alan Turing: Sim.'
+  - "Governador: \xD3timo. Ent\xE3o comece a trabalhar, agora!"
 --- !u!114 &1112704256
 MonoBehaviour:
   m_ObjectHideFlags: 0
