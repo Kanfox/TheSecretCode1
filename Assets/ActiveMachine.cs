@@ -7,8 +7,7 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
 {
     private Outline _outline;
     [SerializeField]private StarterAssets.FirstPersonController _firstPersonController;
-    [SerializeField]private Machine2 _machine2;
-    [SerializeField] private Escritora _writer;
+    [SerializeField] private writer _writer;
     public GameObject _camera;
     public GameObject _camera2;
 
@@ -16,9 +15,6 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
     {
         _outline = GetComponent<Outline>();
         _outline.enabled = false;
-        //_firstPersonController = GetComponent<StarterAssets.FirstPersonController>();
-        //_machine2 = GetComponent<Machine2>();
-        //_escritora = GetComponent<Escritora>();
     }
     public void HideOutline()
     {

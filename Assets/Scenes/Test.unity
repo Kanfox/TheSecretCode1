@@ -5110,6 +5110,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exitwriter
   _activeMachine: {fileID: 8863093999611516249}
   _firstPersonController: {fileID: 1726592687}
+  _escritora: {fileID: 1427445000}
 --- !u!1 &1754252991
 GameObject:
   m_ObjectHideFlags: 0

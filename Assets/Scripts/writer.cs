@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using UnityEngine.UIElements;
 
-public class Escritora : MonoBehaviour
+public class writer : MonoBehaviour
 {
     [SerializeField] private Animator _teclaW;
     [SerializeField] private Animator _teclaE;
@@ -169,5 +169,9 @@ public class Escritora : MonoBehaviour
     {
         tecla.Play("Pressionado", 0, 0f);
         _folha.text += letra;
+    }
+    public void Cancel()
+    {
+        _canStart = false;
     }
 }
