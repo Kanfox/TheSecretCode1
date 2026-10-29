@@ -7,7 +7,6 @@ public class Menu : MonoBehaviour
    // [SerializeField] private AudioSource _audioSource;
     [SerializeField] private GameObject _panel;
     private StarterAssets.FirstPersonController _firstPersonController;
-    [SerializeField] private GameObject _player;
     private bool _isPressed = false;
 
     private void Awake()
