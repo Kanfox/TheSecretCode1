@@ -6757,15 +6757,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6271034422097667490, guid: 58df32160ce9e454ebe4891db99c8033, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.7
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6271034422097667490, guid: 58df32160ce9e454ebe4891db99c8033, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.7
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6271034422097667490, guid: 58df32160ce9e454ebe4891db99c8033, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.7
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6271034422097667490, guid: 58df32160ce9e454ebe4891db99c8033, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6810,6 +6810,10 @@ PrefabInstance:
     - target: {fileID: 6271034422097667490, guid: 58df32160ce9e454ebe4891db99c8033, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8675034551665208284, guid: 58df32160ce9e454ebe4891db99c8033, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7100,7 +7104,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ActiveMachine
   _firstPersonController: {fileID: 1726592687}
-  _machine2: {fileID: 8863093999611516245}
   _writer: {fileID: 1427445000}
   _camera: {fileID: 1268800387}
   _camera2: {fileID: 54902104}

@@ -15,5 +15,7 @@ public class Exitwriter : MonoBehaviour
         _activeMachine._camera2.SetActive(true);
         _firstPersonController.enabled = true;
         _escritora.Cancel();
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 }
