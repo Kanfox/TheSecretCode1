@@ -1,14 +1,16 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using System.Collections;
 
 public class OpenPanel : MonoBehaviour, Iinteractable
 {
-    public GameObject panel;
-    public TMP_Text texto;
-    public string[] frases;
+    public GameObject _panel;
+    public TMP_Text _text;
+    public string[] _frases;
     int i = 0;
     private Outline _outline;
+    private float _speed = 0.05f;
 
     private void Start()
     {
@@ -17,9 +19,9 @@ public class OpenPanel : MonoBehaviour, Iinteractable
     }
     public void Interact()
     {
-        if (!panel.activeSelf)
+        if (!_panel.activeSelf)
         {
-            panel.SetActive(true);
+            _panel.SetActive(true);
             i = 0;
         }
         else
@@ -27,13 +29,14 @@ public class OpenPanel : MonoBehaviour, Iinteractable
             i++;
         }
 
-        if (i < frases.Length)
+        if (i < _frases.Length)
         {
-            texto.text = frases[i];
+            _text.text = _frases[i];
+            StartCoroutine(Delay());
         }
         else
         {
-            panel.SetActive(false);
+            _panel.SetActive(false);
             i = 0;
         }
     }
@@ -48,5 +51,19 @@ public class OpenPanel : MonoBehaviour, Iinteractable
     {
         if(_outline != null)
         _outline.enabled = true;
+    }
+
+    IEnumerator Delay()
+    {
+        _text.text = _frases[i];
+
+        _text.maxVisibleCharacters = 0;
+
+        foreach (char letra in _frases[i])
+        {
+            _text.maxVisibleCharacters++;
+
+            yield return new WaitForSeconds(_speed);
+        }
     }
 }
