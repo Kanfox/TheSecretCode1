@@ -37,6 +37,7 @@ public class writer : MonoBehaviour
     [SerializeField] private Animator _teclaEnter;
     [SerializeField] private TMP_Text _folha;
     public bool _canStart = false;
+    [SerializeField] private Machine2 _machine2;
 
     void Update()
     {
@@ -160,7 +161,8 @@ public class writer : MonoBehaviour
             }
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                _folha.text = "";
+                //_folha.text = "";
+                _machine2.VerificarResposta(_folha.text);
             }
         }
     }

@@ -9,6 +9,7 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
     [SerializeField]private StarterAssets.FirstPersonController _firstPersonController;
     [SerializeField] private writer _writer;
     [SerializeField]private Machine2 _machine2;
+    [SerializeField]private GameObject _panel;
     public GameObject _camera;
     public GameObject _camera2;
 
@@ -25,6 +26,8 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
 
     public void Interact()
     {
+        if (_writer._canStart) return;
+        _panel.SetActive(true);
         _writer._canStart = true;
         _camera.SetActive(true);
         _camera2.SetActive(false);
