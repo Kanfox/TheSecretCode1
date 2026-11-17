@@ -29,7 +29,6 @@ public class Door2 : MonoBehaviour, Iinteractable
 
     public void Update()
     {
-        //if (!_isMove) return;
         bool allFinished = true;
         Quaternion target; 
         foreach(var leaf in _doorLeaves)

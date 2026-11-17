@@ -389,8 +389,12 @@ GameObject:
   m_Component:
   - component: {fileID: 6271034422097667490}
   - component: {fileID: 8084471496766740284}
+  - component: {fileID: 8540750810689421009}
+  - component: {fileID: 372077198327078325}
+  - component: {fileID: 6031659621416979942}
+  - component: {fileID: 4490758731098009679}
   m_Layer: 0
-  m_Name: escritora1 1
+  m_Name: escritora1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -405,9 +409,9 @@ Transform:
   m_GameObject: {fileID: 451828357317792687}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 118.00476, y: 0.00000023841858, z: 72.96353}
+  m_LocalPosition: {x: 113.08, y: 1.04, z: 75.624}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 8738549587820289070}
   - {fileID: 4671928588659683992}
@@ -534,6 +538,85 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8540750810689421009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451828357317792687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 289775fd2f3db994cae1a23103d2cd2d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Machine2
+  _strings:
+  - VAMOS
+  - ATACAR
+  - AGORA
+  - TROPA
+  - AEREA
+  - CHEGANDO
+  _TXT: {fileID: 0}
+  _textoEmbaralhado: {fileID: 0}
+  _nameScenes: SpaceShooter
+--- !u!114 &372077198327078325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451828357317792687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f5515646175d4d44b8d301636a85b56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ActiveMachine
+  _firstPersonController: {fileID: 0}
+  _writer: {fileID: 0}
+  _machine2: {fileID: 8540750810689421009}
+  _panel: {fileID: 0}
+  _camera: {fileID: 0}
+  _camera2: {fileID: 0}
+--- !u!114 &6031659621416979942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451828357317792687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
+--- !u!65 &4490758731098009679
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451828357317792687}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.8261654, y: 0.5045058, z: 0.9328025}
+  m_Center: {x: 0.016561236, y: 0.25803643, z: 0.020005362}
 --- !u!1 &478362131916877995
 GameObject:
   m_ObjectHideFlags: 0
@@ -6763,7 +6846,7 @@ Transform:
   m_GameObject: {fileID: 6496475356112633588}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071069, y: 0, z: 0, w: 0.7071067}
-  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
