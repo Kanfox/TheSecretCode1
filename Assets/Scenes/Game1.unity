@@ -5825,8 +5825,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: OpenPanel2, Assembly-CSharp
+      - m_Target: {fileID: 1562478145}
+        m_TargetAssemblyTypeName: Machine, Assembly-CSharp
         m_MethodName: Verificar
         m_Mode: 1
         m_Arguments:
@@ -7195,14 +7195,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e217a36c549142468ca8d99fb304d20, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OpenPanel
-  panel: {fileID: 1342043193}
-  texto: {fileID: 1690491080}
-  frases:
-  - "Governador: Alan Turing, voc\xEA ter que nos ajudar a decifrar as criptografias,
-    se falhar a Alemanha ganhara e espalhara seu ditador em todo o mundo."
-  - "Governador: voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
-  - 'Alan Turing: sim'
-  - "Governador: ent\xE3o comece a trabalhar agora!"
+  _panel: {fileID: 0}
+  _text: {fileID: 0}
+  _frases: []
 --- !u!135 &1082868343
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7333,14 +7328,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e217a36c549142468ca8d99fb304d20, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OpenPanel
-  panel: {fileID: 835663943}
-  texto: {fileID: 749490299}
-  frases:
-  - "Governador: Alan Turing, voc\xEA tem que nos ajudar a decifrar as criptografias.
-    Se falhar, a Alemanha ganhar\xE1 e espalhar\xE1 seu ditador em todo o mundo."
-  - "Governador: Voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
-  - 'Alan Turing: Sim.'
-  - "Governador: \xD3timo. Ent\xE3o comece a trabalhar, agora!"
+  _panel: {fileID: 0}
+  _text: {fileID: 0}
+  _frases: []
 --- !u!114 &1112704256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8563,11 +8553,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3222437308571697655, guid: 2d6132bea13e3b54d9b8a8a8ce94a1dd, type: 3}
   m_PrefabInstance: {fileID: 1312420318}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1342043193 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6201766383712340018, guid: 5e43f3a8a73125a40bbc18272717bcfb, type: 3}
-  m_PrefabInstance: {fileID: 1645275039}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1358264961
 PrefabInstance:
@@ -9945,6 +9930,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 40a6494d8b0491c44b30ab757b9ae5db, type: 3}
   m_PrefabInstance: {fileID: 1541775023}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1562478145 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5844348541779201394, guid: d413fbf489e2d43418b6e8a7ca3993d6, type: 3}
+  m_PrefabInstance: {fileID: 4155869412064472137}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f84af6f31980ff545b67c2e86c268a8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Machine
 --- !u!1001 &1582011341
 PrefabInstance:
   m_ObjectHideFlags: 0
