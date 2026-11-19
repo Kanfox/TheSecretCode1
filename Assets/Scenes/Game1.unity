@@ -5880,8 +5880,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: OpenPanel2, Assembly-CSharp
+      - m_Target: {fileID: 1562478145}
+        m_TargetAssemblyTypeName: Machine, Assembly-CSharp
         m_MethodName: Verificar
         m_Mode: 1
         m_Arguments:
@@ -10100,6 +10100,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 40a6494d8b0491c44b30ab757b9ae5db, type: 3}
   m_PrefabInstance: {fileID: 1541775023}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1562478145 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5844348541779201394, guid: d413fbf489e2d43418b6e8a7ca3993d6, type: 3}
+  m_PrefabInstance: {fileID: 4155869412064472137}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f84af6f31980ff545b67c2e86c268a8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Machine
 --- !u!1001 &1582011341
 PrefabInstance:
   m_ObjectHideFlags: 0
