@@ -165,7 +165,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Menu
   _panel: {fileID: 967601607}
-  _player: {fileID: 0}
 --- !u!1 &397915121 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
@@ -484,7 +483,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Menu
   _panel: {fileID: 967601607}
-  _player: {fileID: 0}
 --- !u!1 &571671422
 GameObject:
   m_ObjectHideFlags: 0
