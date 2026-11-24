@@ -6104,6 +6104,7 @@ GameObject:
   m_Component:
   - component: {fileID: 902636502}
   - component: {fileID: 902636503}
+  - component: {fileID: 902636504}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -6140,6 +6141,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Desativar
   _panel: {fileID: 1987306892}
+--- !u!114 &902636504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 902636501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bada08a72eb9ca42bdf0634509ff762, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FPScontroller
 --- !u!1 &903413764
 GameObject:
   m_ObjectHideFlags: 0
@@ -11196,10 +11209,6 @@ PrefabInstance:
     - target: {fileID: 3222437308571697655, guid: 2d6132bea13e3b54d9b8a8a8ce94a1dd, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 22.989
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: screenOn
-      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

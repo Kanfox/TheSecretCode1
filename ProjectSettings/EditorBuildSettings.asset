@@ -30,5 +30,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Tribunal.unity
     guid: e0943b75fa695914ca952029b936ae39
   m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: febb3418d2dd0184094462a81b62bd49, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: a1d5f077d42215c4b821b093638d461d, type: 2}
   m_UseUCBPForAssetBundles: 0
