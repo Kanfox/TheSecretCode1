@@ -50,5 +50,6 @@ public class MenuSpaceShotter : MonoBehaviour
     {
         _menu.SetActive(false);
         Cursor.lockState = CursorLockMode.None;
+        Time.timeScale = 0;
     }
 }

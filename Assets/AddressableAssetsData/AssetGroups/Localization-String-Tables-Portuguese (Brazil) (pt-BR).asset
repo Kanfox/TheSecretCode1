@@ -15,8 +15,20 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-Portuguese (Brazil) (pt-BR)
   m_GUID: ddc4fe304821c5c4cb01eddcdd8aaaab
   m_SerializeEntries:
+  - m_GUID: 06f341d41e6fccf4e8b7d87e5cdb7d83
+    m_Address: Tribunal_pt-BR
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-pt-BR
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 52a72bdc2a17c85449ec9bffb4377849
     m_Address: Title_pt-BR
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-pt-BR
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef3abac238327984ea81fbf7e1787ef5
+    m_Address: SpaceShotter_pt-BR
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-pt-BR

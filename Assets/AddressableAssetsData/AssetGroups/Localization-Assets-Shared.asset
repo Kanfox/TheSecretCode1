@@ -20,6 +20,16 @@ MonoBehaviour:
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b080a7ee22fd30c4e84d7195f634f9da
+    m_Address: Assets/Localization/Tribunal Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb920fbfde996fe45b436ea7cd053ca5
+    m_Address: Assets/Localization/SpaceShotter Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: c619c00bad1bf2e4a882c4cb0acb52c5, type: 2}
   m_SchemaSet:

@@ -21,6 +21,18 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-en
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 818727b9260d8c64fa0f4e875df49bca
+    m_Address: SpaceShotter_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92cb3cd7de92b8c4897550a39cddd62f
+    m_Address: Tribunal_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: c619c00bad1bf2e4a882c4cb0acb52c5, type: 2}
   m_SchemaSet:

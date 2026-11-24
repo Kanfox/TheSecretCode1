@@ -2,6 +2,7 @@ using System.Collections;
 using System.IO;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.SceneManagement;
 
 public class PointStatus
@@ -24,6 +25,8 @@ public class Points : MonoBehaviour, IPointble
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private GameObject victoryText;
     [SerializeField] private GameObject menuCode;
+    [SerializeField] private LocalizedString _startDialogue;
+    [SerializeField] private LocalizedString _midDialogue;
     private SpaceShoterPlayerMoviment _playerMoviment;
     private bool _isHalfTextAlredygone = false;
     private bool _isHalfTextAlredyAppear = false;
@@ -36,7 +39,7 @@ public class Points : MonoBehaviour, IPointble
         GameController.Instance.OnSaveGame.AddListener(SavePointStatus);
         GameController.Instance.OnLoadGame.AddListener(LoadPointStatus);
         _playerMoviment = GameController.Instance.PlayerMoviment;
-        dialogueText.text = "Parece que a informação do senhor turing estava certa";
+        dialogueText.text = _startDialogue.GetLocalizedString();
         Time.timeScale = 0;
     }
     private void SavePointStatus()
@@ -81,7 +84,7 @@ public class Points : MonoBehaviour, IPointble
         int halfMaxPoints = _maxPoints / 2;
         if (_currentPoints >= halfMaxPoints && _isHalfTextAlredygone == false)
         {
-            dialogueText.text = "Nós estamos ganhando vantagem... devemos continuar!!";
+            dialogueText.text = _midDialogue.GetLocalizedString();
             _playerMoviment.ChangeBoolIsOnDialogue(true);
             Time.timeScale = 0;
             StartCoroutine(WatingToBeAbleToDisableDialogue());

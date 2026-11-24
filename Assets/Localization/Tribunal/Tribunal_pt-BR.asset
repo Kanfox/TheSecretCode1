@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tribunal_pt-BR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: b080a7ee22fd30c4e84d7195f634f9da, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4887941120
+    m_Localized: "O r\xE9u deste caso foi acusado de cometer o crime de homossexualidade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54942765056
+    m_Localized: Passo a palavra agora para o promotor do caso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202192195584
+    m_Localized: "Boa tarde, Vossa Excel\xEAncia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244131041280
+    m_Localized: "Sou o promotor ########. Venho aqui para trazer justi\xE7a contra
+      esse infrator."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 266742534144
+    m_Localized: "O r\xE9u chamou a pol\xEDcia \xE0 sua casa ap\xF3s ter sido roubado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 315367100416
+    m_Localized: "Durante a investiga\xE7\xE3o, o r\xE9u declarou abertamente ter
+      cometido o delito."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332882513920
+    m_Localized: Hmmm...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355598864384
+    m_Localized: "R\xE9u voc\xEA atesta essa informa\xE7\xE3o?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 379254738944
+    m_Localized: "Sim, Vossa Excel\xEAncia, mas eu fui roubado!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 402105307136
+    m_Localized: "Com roubo ou n\xE3o, isso n\xE3o vem ao caso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 460796203008
+    m_Localized: "N\xE3o vejo mais necessidade de continuar o caso, j\xE1 que o r\xE9u
+      j\xE1 confirmou a declara\xE7\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 491116826624
+    m_Localized: "Mas, antes de encerrarmos este processo, precisamos conhecer a
+      senten\xE7a."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 509513043968
+    m_Localized: "Alan Turing, qual das senten\xE7as voc\xEA escolhe: 2 anos de pris\xE3o
+      ou castra\xE7\xE3o qu\xEDmica?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1028902096896
+    m_Localized: "Castra\xE7\xE3o qu\xEDmica..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1047214428160
+    m_Localized: "\xD3timo... Declaro o r\xE9u, senhor Alan Turing, como culpado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1184527552512
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1232803991552
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1258682847232
+    m_Localized: Promotor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1280061214720
+    m_Localized: Promotor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1299514396672
+    m_Localized: Promotor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1322432073728
+    m_Localized: Promotor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1337535762432
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1371526402048
+    m_Localized: Alan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1354380087296
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1394611851264
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1421182767104
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1431018409984
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1440212324352
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460147851264
+    m_Localized: Alan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471245979648
+    m_Localized: Juiz
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
