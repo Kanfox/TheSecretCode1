@@ -89,54 +89,6 @@ MonoBehaviour:
     m_Key: tribunal_3Name
     m_Metadata:
       m_Items: []
-  - m_Id: 1280061214720
-    m_Key: tribunal_4Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1299514396672
-    m_Key: tribunal_5Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1322432073728
-    m_Key: tribunal_6Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1337535762432
-    m_Key: tribunal_7Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1354380087296
-    m_Key: tribunal_8Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1371526402048
-    m_Key: tribunal_9Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1394611851264
-    m_Key: tribunal_10Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1421182767104
-    m_Key: tribunal_11Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1431018409984
-    m_Key: tribunal_12Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1440212324352
-    m_Key: tribunal_13Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1460147851264
-    m_Key: tribunal_14Name
-    m_Metadata:
-      m_Items: []
-  - m_Id: 1471245979648
-    m_Key: tribunal_15Name
-    m_Metadata:
-      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
