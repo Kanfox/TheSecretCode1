@@ -26,7 +26,8 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
 
     public void Interact()
     {
-        if (_writer._canStart) return;
+        if (_writer._canStart)
+            return;
         _panel.SetActive(true);
         _writer._canStart = true;
         _camera.SetActive(true);
