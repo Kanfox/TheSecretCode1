@@ -3505,7 +3505,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Points
   scene: Tribunal
   _currentPoints: 0
-  _maxPoints: 1600
+  _maxPoints: 200
   _enemyQuantity: 0
   pointText: {fileID: 295109963}
   dialogueText: {fileID: 1586138588}

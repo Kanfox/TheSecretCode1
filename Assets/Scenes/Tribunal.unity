@@ -521,7 +521,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 16, y: -130}
+  m_AnchoredPosition: {x: 16, y: -85.92}
   m_SizeDelta: {x: 800, y: 94.16}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &546585644
@@ -793,7 +793,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000019073, y: -178.08}
+  m_AnchoredPosition: {x: -0.000019073, y: -134}
   m_SizeDelta: {x: 800, y: 94.16}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1017935841
@@ -1027,6 +1027,152 @@ MonoBehaviour:
           m_StringArgument: End
           m_BoolArgument: 0
         m_CallState: 2
+  _originLocalizedDialogue:
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 4887941120
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 54942765056
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 202192195584
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 244131041280
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 266742534144
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 315367100416
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 332882513920
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 355598864384
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 379254738944
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 402105307136
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 460796203008
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 491116826624
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 509513043968
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 1028902096896
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 1047214428160
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _originLocalizedName:
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 1184527552512
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 1232803991552
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:b080a7ee22fd30c4e84d7195f634f9da
+    m_TableEntryReference:
+      m_KeyId: 1258682847232
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
   _dialogues:
   - "O r\xE9u deste caso foi acusado de cometer o crime de homossexualidade."
   - Passo a palavra agora para o promotor do caso.
@@ -1045,6 +1191,22 @@ MonoBehaviour:
     qu\xEDmica?"
   - "Castra\xE7\xE3o qu\xEDmica..."
   - "\xD3timo... Declaro o r\xE9u, senhor Alan Turing, como culpado."
+  _localizedDialogues:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   "_birfuca\xE7\xE3o": []
   _names:
   - Juiz
@@ -1062,8 +1224,27 @@ MonoBehaviour:
   - Juiz
   - Alan
   - Juiz
+  _localizedNames:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   _dialogueText: {fileID: 1017935841}
   _namesText: {fileID: 546585644}
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &1279285350
 GameObject:
   m_ObjectHideFlags: 0
@@ -1325,6 +1506,8 @@ MonoBehaviour:
           m_StringArgument: End
           m_BoolArgument: 0
         m_CallState: 2
+  _originLocalizedDialogue: []
+  _originLocalizedName: []
   _dialogues:
   - "O r\xE9u deste caso foi acusado de cometer o crime de homossexualidade."
   - Passo a palavra agora para o promotor do caso.
@@ -1343,6 +1526,7 @@ MonoBehaviour:
     qu\xEDmica?"
   - "Castra\xE7\xE3o qu\xEDmica..."
   - "\xD3timo... Declaro o r\xE9u, senhor Alan Turing, como culpado."
+  _localizedDialogues: []
   "_birfuca\xE7\xE3o": []
   _names:
   - Juiz
@@ -1360,8 +1544,12 @@ MonoBehaviour:
   - Juiz
   - Alan
   - Juiz
+  _localizedNames: []
   _dialogueText: {fileID: 1017935841}
   _namesText: {fileID: 546585644}
+  references:
+    version: 2
+    RefIds: []
 --- !u!4 &1431873953
 Transform:
   m_ObjectHideFlags: 0

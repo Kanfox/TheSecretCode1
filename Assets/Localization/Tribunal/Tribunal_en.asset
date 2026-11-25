@@ -17,7 +17,85 @@ MonoBehaviour:
   m_SharedData: {fileID: 11400000, guid: b080a7ee22fd30c4e84d7195f634f9da, type: 2}
   m_Metadata:
     m_Items: []
-  m_TableData: []
+  m_TableData:
+  - m_Id: 4887941120
+    m_Localized: The defendant in this case was accused of committing the crime of
+      homosexuality.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54942765056
+    m_Localized: I now give the floor to the prosecutor in this case.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202192195584
+    m_Localized: Good afternoon, Your Honour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244131041280
+    m_Localized: Good afternoon, Your Honour. I am Prosecutor ########. I stand before
+      this court today to seek justice against this offender.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 266742534144
+    m_Localized: The defendant called the police to his house after being robbed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 315367100416
+    m_Localized: During the investigation, the defendant openly admitted to having
+      committed the offense.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332882513920
+    m_Localized: Hmmm...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355598864384
+    m_Localized: Defendant, do you confirm this information?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 379254738944
+    m_Localized: Yes, Your Honour, but I was robbed!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 402105307136
+    m_Localized: With or without the robbery, that is irrelevant to this case.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 460796203008
+    m_Localized: I see no need to continue these proceedings, as the defendant has
+      already admitted to the offence.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 491116826624
+    m_Localized: But before we conclude these proceedings, we must hear the verdict.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 509513043968
+    m_Localized: 'Alan Turing, which sentence do you choose: two years'' imprisonment
+      or chemical castration?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1028902096896
+    m_Localized: chemical castration...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1047214428160
+    m_Localized: Very well. The court finds the defendant, Mr. Alan Turing, guilty
+      as charged.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1184527552512
+    m_Localized: Judge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1232803991552
+    m_Localized: Alan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1258682847232
+    m_Localized: Prosecutor
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
