@@ -44,6 +44,10 @@ MonoBehaviour:
     m_Localized: Titulo
     m_Metadata:
       m_Items: []
+  - m_Id: 689939006418944
+    m_Localized: "Voc\xEA j\xE1 fez o suficiente"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
