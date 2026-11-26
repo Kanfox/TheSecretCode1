@@ -11,6 +11,8 @@ public class OpenPanel : MonoBehaviour, Iinteractable
     int i = 0;
     private Outline _outline;
     private float _speed = 0.05f;
+    private bool _istyping = false;
+    private Coroutine _coroutine;
 
     private void Start()
     {
@@ -23,22 +25,43 @@ public class OpenPanel : MonoBehaviour, Iinteractable
         {
             _panel.SetActive(true);
             i = 0;
+            StartDialogue();
+            return;
+        }
+        if (_istyping)
+        {
+            if (_coroutine != null)
+            {
+                StopCoroutine(_coroutine);
+            }
+
+            _text.maxVisibleCharacters = _text.text.Length;
+            _istyping = false;
         }
         else
         {
             i++;
+            if(i < _frases.Length)
+            {
+                StartDialogue();
+            }
+            else
+            {
+                _panel.SetActive(false);
+                i = 0;
+            }
+        }
+    }
+
+    private void StartDialogue()
+    {
+        if (_coroutine != null)
+        {
+            StopCoroutine(_coroutine);
         }
 
-        if (i < _frases.Length)
-        {
-            _text.text = _frases[i];
-            StartCoroutine(Delay());
-        }
-        else
-        {
-            _panel.SetActive(false);
-            i = 0;
-        }
+        _text.text = _frases[i];
+        _coroutine = StartCoroutine(Delay());
     }
 
     public void HideOutline()
@@ -55,7 +78,7 @@ public class OpenPanel : MonoBehaviour, Iinteractable
 
     IEnumerator Delay()
     {
-        _text.text = _frases[i];
+        _istyping = true;
 
         _text.maxVisibleCharacters = 0;
 
@@ -65,5 +88,6 @@ public class OpenPanel : MonoBehaviour, Iinteractable
 
             yield return new WaitForSeconds(_speed);
         }
+        _istyping = false;
     }
 }

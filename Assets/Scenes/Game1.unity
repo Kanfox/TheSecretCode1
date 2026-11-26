@@ -9680,8 +9680,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
   _name: Inicio
-  _fadeCanvasGroup: {fileID: 765801716}
   _fadeDuration: 1
+  _sceneTransition: {fileID: 1602671876}
 --- !u!65 &1215154301
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11995,7 +11995,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransition
   _fadeImage: {fileID: 765801714}
-  _fadeDuration: 5
+  _fadeDuration: 1
 --- !u!1001 &1645275039
 PrefabInstance:
   m_ObjectHideFlags: 0

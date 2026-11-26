@@ -204,8 +204,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
   _name: Game1
-  _fadeCanvasGroup: {fileID: 1456795682}
   _fadeDuration: 1
+  _sceneTransition: {fileID: 1741558501}
 --- !u!114 &397915130
 MonoBehaviour:
   m_ObjectHideFlags: 0
