@@ -5287,6 +5287,7 @@ GameObject:
   - component: {fileID: 765801713}
   - component: {fileID: 765801715}
   - component: {fileID: 765801714}
+  - component: {fileID: 765801716}
   m_Layer: 0
   m_Name: FadeImage
   m_TagString: Untagged
@@ -5351,6 +5352,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 765801712}
   m_CullTransparentMesh: 1
+--- !u!225 &765801716
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 765801712}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &765802753
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9621,21 +9634,15 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1306672481}
-    - targetCorrespondingSourceObject: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1306672482}
-    - targetCorrespondingSourceObject: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1306672483}
     - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1215154300}
     - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1215154299}
+    - targetCorrespondingSourceObject: {fileID: 9052848228963334600, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1215154301}
   m_SourcePrefab: {fileID: 100100000, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
 --- !u!1 &1215154297 stripped
 GameObject:
@@ -9649,7 +9656,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1215154297}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
   m_Name: 
@@ -9667,14 +9674,35 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1215154297}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9b9424992cc2cc84eb9bd9c6a31db45e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
   _name: Inicio
-  _fadeCanvasGroup: {fileID: 0}
+  _fadeCanvasGroup: {fileID: 765801716}
   _fadeDuration: 1
+--- !u!65 &1215154301
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1215154297}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.73837006, y: 2.04517, z: 0.13093051}
+  m_Center: {x: 0.36889517, y: 0.077632904, z: 0.03848469}
 --- !u!1 &1236714247
 GameObject:
   m_ObjectHideFlags: 0
@@ -10133,65 +10161,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 40a6494d8b0491c44b30ab757b9ae5db, type: 3}
---- !u!1 &1306672479 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6300175433457965782, guid: e15f85d9ca331f3418dfe867704ae231, type: 3}
-  m_PrefabInstance: {fileID: 1215154296}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1306672481
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1306672479}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Outline
-  outlineMode: 0
-  outlineColor: {r: 1, g: 1, b: 1, a: 1}
-  outlineWidth: 2
-  precomputeOutline: 0
-  bakeKeys: []
-  bakeValues: []
---- !u!65 &1306672482
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1306672479}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.8490246, y: 1.952459, z: 0.11522332}
-  m_Center: {x: 0.037826512, y: 1.0199293, z: -0.05507846}
---- !u!114 &1306672483
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1306672479}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9b9424992cc2cc84eb9bd9c6a31db45e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorScenes
-  _name: Inicio
-  _fadeCanvasGroup: {fileID: 0}
-  _fadeDuration: 1
 --- !u!1001 &1312420318
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15131,6 +15100,7 @@ GameObject:
   - component: {fileID: 2109901429}
   - component: {fileID: 2109901428}
   - component: {fileID: 2109901427}
+  - component: {fileID: 2109901430}
   m_Layer: 0
   m_Name: Canva
   m_TagString: Untagged
@@ -15227,6 +15197,18 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 100
   m_TargetDisplay: 0
+--- !u!225 &2109901430
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2109901425}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &2135853077
 GameObject:
   m_ObjectHideFlags: 0
