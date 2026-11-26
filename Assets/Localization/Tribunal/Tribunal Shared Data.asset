@@ -89,6 +89,10 @@ MonoBehaviour:
     m_Key: tribunal_3Name
     m_Metadata:
       m_Items: []
+  - m_Id: 676703582351360
+    m_Key: tribunal_Tutorial
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

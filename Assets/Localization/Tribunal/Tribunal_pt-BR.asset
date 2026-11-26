@@ -97,6 +97,10 @@ MonoBehaviour:
     m_Localized: Promotor
     m_Metadata:
       m_Items: []
+  - m_Id: 676703582351360
+    m_Localized: "Aperte \"E\" ou o bot\xE3o esquerdo do mouse para passar o di\xE1logo."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

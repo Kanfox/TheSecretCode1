@@ -96,6 +96,10 @@ MonoBehaviour:
     m_Localized: Prosecutor
     m_Metadata:
       m_Items: []
+  - m_Id: 676703582351360
+    m_Localized: Press "E" or the left mouse button to skip dialogue.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
