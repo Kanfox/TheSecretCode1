@@ -6238,7 +6238,7 @@ GameObject:
   - component: {fileID: 835663946}
   - component: {fileID: 835663945}
   m_Layer: 0
-  m_Name: Panel
+  m_Name: Dialogue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7050,7 +7050,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd6657821165ed04592a11231704828a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Desativar
-  _panel: {fileID: 0}
+  _panel: {fileID: 835663943}
 --- !u!114 &902636504
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8530,6 +8530,10 @@ MonoBehaviour:
   _panel: {fileID: 0}
   _text: {fileID: 0}
   _frases: []
+  _sentences: []
+  references:
+    version: 2
+    RefIds: []
 --- !u!135 &1082868343
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -8663,11 +8667,46 @@ MonoBehaviour:
   _panel: {fileID: 835663943}
   _text: {fileID: 749490299}
   _frases:
-  - "Governador: Alan Turing, voc\xEA tem que nos ajudar a decifrar as criptografias.
-    Se falhar, a Alemanha ganhar\xE1 e espalhar\xE1 seu ditador em todo o mundo."
-  - "Governador: Voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
-  - 'Alan Turing: Sim.'
-  - "Governador: \xD3timo. Ent\xE3o comece a trabalhar, agora!  "
+  - 
+  - 
+  - 
+  - 
+  _sentences:
+  - m_TableReference:
+      m_TableCollectionName: GUID:3ed89b3f663e2af48805f442ebcfb729
+    m_TableEntryReference:
+      m_KeyId: 6490165248
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:3ed89b3f663e2af48805f442ebcfb729
+    m_TableEntryReference:
+      m_KeyId: 69610246144
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:3ed89b3f663e2af48805f442ebcfb729
+    m_TableEntryReference:
+      m_KeyId: 86286798848
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  - m_TableReference:
+      m_TableCollectionName: GUID:3ed89b3f663e2af48805f442ebcfb729
+    m_TableEntryReference:
+      m_KeyId: 91827474432
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []
 --- !u!114 &1112704256
 MonoBehaviour:
   m_ObjectHideFlags: 0

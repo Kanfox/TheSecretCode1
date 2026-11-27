@@ -2,12 +2,14 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
+using UnityEngine.Localization;
 
 public class OpenPanel : MonoBehaviour, Iinteractable
 {
     public GameObject _panel;
     public TMP_Text _text;
-    public string[] _frases;
+    [SerializeField] private string[] _frases;
+    [SerializeField] private LocalizedString[] _sentences;
     int i = 0;
     private Outline _outline;
     private float _speed = 0.05f;
@@ -60,7 +62,7 @@ public class OpenPanel : MonoBehaviour, Iinteractable
             StopCoroutine(_coroutine);
         }
 
-        _text.text = _frases[i];
+        _text.text = _frases[i].ToString();
         _coroutine = StartCoroutine(Delay());
     }
 
