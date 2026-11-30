@@ -8667,10 +8667,11 @@ MonoBehaviour:
   _panel: {fileID: 835663943}
   _text: {fileID: 749490299}
   _frases:
-  - 
-  - 
-  - 
-  - 
+  - "Governador: Alan Turing, voc\xEA tem que nos ajudar a decifrar as criptografias.
+    Se falhar, a Alemanha ganhar\xE1 e espalhar\xE1 seu ditador em todo o mundo."
+  - "Governador: Voc\xEA entende a import\xE2ncia da sua fun\xE7\xE3o?"
+  - 'Alan Turing: Sim.'
+  - "Governador: \xD3timo. Ent\xE3o comece a trabalhar, agora!"
   _sentences:
   - m_TableReference:
       m_TableCollectionName: GUID:3ed89b3f663e2af48805f442ebcfb729
