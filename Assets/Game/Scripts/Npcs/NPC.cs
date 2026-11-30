@@ -7,6 +7,7 @@ public class NPC : MonoBehaviour
     [SerializeField] private Transform[] _points;
     [SerializeField] private float _speed;
     [SerializeField]private Animator _animator;
+    private Rigidbody _rb;
 
     private int _curentPoints = 0;
     private bool _isWaiting = false;
@@ -14,38 +15,38 @@ public class NPC : MonoBehaviour
     private void Start()
     {
         _animator.SetBool("isWalking", true);
+        _rb = GetComponent<Rigidbody>();
     }
 
-    void Update()
+    void FixedUpdate()
     {
-        if( _isWaiting )
-            return;
+        if( _isWaiting)
+        {
+            _rb.linearVelocity = Vector3.zero;
+        }
 
        Transform target = _points[_curentPoints];
 
-        // Ignora o eixo Y
         Vector3 targetPosition = new Vector3(
             target.position.x,
             transform.position.y,
             target.position.z
         );
 
-        //direção até o ponto
         Vector3 direction = targetPosition - transform.position;
 
-        //movimento
-        transform.position += direction.normalized * _speed * Time.deltaTime;
+        Vector3 newPosition = _rb.position + direction.normalized * _speed * Time.fixedDeltaTime;
+        _rb.MovePosition(newPosition);
 
-        // Faz o NPC olhar para o próximo ponto
         if (direction != Vector3.zero)
         {
-            transform.rotation = Quaternion.LookRotation(direction);
+            Quaternion targetRotation = Quaternion.LookRotation(direction);
+            // Suaviza a rotação do NPC para não virar de uma vez só (opcional)
+            transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 10f * Time.fixedDeltaTime);
         }
 
-        //se chegou
         if (direction.magnitude < 0.2f)
         {
-            //Se chegou ao último, volta para o primeiro
             StartCoroutine(WaitAndChooseNewPoint());
         }
     }
@@ -54,7 +55,7 @@ public class NPC : MonoBehaviour
     {
         _isWaiting = true;
         _animator.SetBool("isWalking", false);
-        yield return new WaitForSeconds(3);
+        yield return new WaitForSeconds(5);
 
         ChooseNewPoint();
         _animator.SetBool("isWalking", true);
