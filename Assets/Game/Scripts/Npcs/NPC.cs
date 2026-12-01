@@ -3,10 +3,9 @@ using UnityEngine;
 
 public class NPC : MonoBehaviour
 {
-
     [SerializeField] private Transform[] _points;
-    [SerializeField] private float _speed;
-    [SerializeField]private Animator _animator;
+    [SerializeField] private float _speed = 3f;
+    [SerializeField] private Animator _animator;
     private Rigidbody _rb;
 
     private int _curentPoints = 0;
@@ -14,18 +13,29 @@ public class NPC : MonoBehaviour
 
     private void Start()
     {
-        _animator.SetBool("isWalking", true);
         _rb = GetComponent<Rigidbody>();
+
+        if (_points == null || _points.Length == 0)
+        {
+            Debug.LogError("Nenhum ponto de patrulha foi atribuído ao NPC!");
+            enabled = false;
+            return;
+        }
+
+        _animator.SetBool("isWalking", true);
     }
 
     void FixedUpdate()
     {
-        if( _isWaiting)
+        // Se estiver esperando, zera a velocidade e SAI da função imediatamente.
+        // Isso impede que o NPC tente se mover ou girar durante a pausa.
+        if (_isWaiting)
         {
             _rb.linearVelocity = Vector3.zero;
+            return;
         }
 
-       Transform target = _points[_curentPoints];
+        Transform target = _points[_curentPoints];
 
         Vector3 targetPosition = new Vector3(
             target.position.x,
@@ -35,16 +45,18 @@ public class NPC : MonoBehaviour
 
         Vector3 direction = targetPosition - transform.position;
 
+        // Move o NPC usando Rigidbody
         Vector3 newPosition = _rb.position + direction.normalized * _speed * Time.fixedDeltaTime;
         _rb.MovePosition(newPosition);
 
-        if (direction != Vector3.zero)
+        // Rotaciona suavemente para olhar na direção do alvo
+        if (direction.sqrMagnitude > 0.001f)
         {
             Quaternion targetRotation = Quaternion.LookRotation(direction);
-            // Suaviza a rotação do NPC para não virar de uma vez só (opcional)
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 10f * Time.fixedDeltaTime);
         }
 
+        // Se chegou perto o suficiente do ponto, inicia a espera
         if (direction.magnitude < 0.2f)
         {
             StartCoroutine(WaitAndChooseNewPoint());
@@ -55,16 +67,20 @@ public class NPC : MonoBehaviour
     {
         _isWaiting = true;
         _animator.SetBool("isWalking", false);
-        yield return new WaitForSeconds(5);
+        _rb.linearVelocity = Vector3.zero; // Garante parada total
+
+        yield return new WaitForSeconds(5f);
 
         ChooseNewPoint();
         _animator.SetBool("isWalking", true);
         _isWaiting = false;
     }
+
     private void ChooseNewPoint()
     {
-        int newPoint;
+        if (_points.Length <= 1) return;
 
+        int newPoint;
         do
         {
             newPoint = Random.Range(0, _points.Length);
