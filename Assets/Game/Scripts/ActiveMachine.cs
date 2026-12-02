@@ -12,11 +12,14 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
     [SerializeField]private GameObject _panel;
     public GameObject _camera;
     public GameObject _camera2;
+    private AudioSource _audioSource;
+    [SerializeField]private AudioClip _audioClip;
 
     private void Start()
     {
         _outline = GetComponent<Outline>();
         _outline.enabled = false;
+        _audioSource = GetComponent<AudioSource>();
     }
     public void HideOutline()
     {
@@ -34,11 +37,17 @@ public class ActiveMachine : MonoBehaviour, Iinteractable
         _camera2.SetActive(false);
         _firstPersonController.enabled = false;
         _machine2.Starter();
+        _audioSource.PlayOneShot(_audioClip);
     }
 
     public void ShowOutline()
     {
         if (_outline != null)
             _outline.enabled = true;
+    }
+
+    public void StopSound()
+    {
+        _audioSource.Stop();
     }
 }

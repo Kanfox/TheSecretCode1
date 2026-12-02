@@ -31,13 +31,11 @@ public class Machine2 : MonoBehaviour
             _palavraAtual = _strings[_indiceAtual];
             _palavraEmbaralhada = EmbaralharPalavra(_palavraAtual);
 
-            // Exibe a palavra embaralhada na UI
             if (_textoEmbaralhado != null)
             {
                 _textoEmbaralhado.text = _palavraEmbaralhada;
             }
 
-            // Limpa o texto que o jogador está digitando
             if (_TXT != null)
             {
                 _TXT.text = "";
@@ -45,7 +43,6 @@ public class Machine2 : MonoBehaviour
         }
         else
         {
-            // O jogador completou todas as palavras!
             if (_textoEmbaralhado != null)
             {
                 _textoEmbaralhado.text = "CONCLUÍDO!";
@@ -54,12 +51,10 @@ public class Machine2 : MonoBehaviour
         }
     }
 
-    // Função para misturar as letras de uma palavra de forma aleatória
     private string EmbaralharPalavra(string palavra)
     {
         char[] letras = palavra.ToCharArray();
 
-        // Algoritmo de Fisher-Yates para embaralhar
         for (int i = letras.Length - 1; i > 0; i--)
         {
             int rnd = Random.Range(0, i + 1);
@@ -70,7 +65,6 @@ public class Machine2 : MonoBehaviour
 
         string resultado = new string(letras);
 
-        // Evita que a palavra embaralhada seja igual à original por coincidência
         if (resultado == palavra && palavra.Length > 1)
         {
             return EmbaralharPalavra(palavra);
@@ -79,13 +73,10 @@ public class Machine2 : MonoBehaviour
         return resultado;
     }
 
-    // Chamado quando o jogador aperta Enter
     public void VerificarResposta(string digitado)
     {
-        // Remove espaços extras no começo/fim e garante que _palavraAtual não seja nula
         string textoLimpo = digitado != null ? digitado.Trim() : "";
 
-        // Compara ignorando maiúsculas/minúsculas (Case-Insensitive)
         if (string.Equals(textoLimpo, _palavraAtual, System.StringComparison.OrdinalIgnoreCase))
         {
             Debug.Log("Acertou!");
@@ -96,7 +87,6 @@ public class Machine2 : MonoBehaviour
         {
             Debug.Log("Errou! Tente novamente.");
 
-            // Se errar, limpa o texto da folha
             if (_TXT != null)
             {
                 _TXT.text = "";

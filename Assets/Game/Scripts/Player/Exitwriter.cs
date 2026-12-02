@@ -12,6 +12,7 @@ public class Exitwriter : MonoBehaviour
 
     public void OnExit(InputValue inputValue)
     {
+        _activeMachine.StopSound();
         _panel.SetActive(false);
         _activeMachine._camera.SetActive(false);
         _activeMachine._camera2.SetActive(true);
