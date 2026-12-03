@@ -6,6 +6,9 @@ using UnityEngine.UIElements;
 
 public class writer : MonoBehaviour
 {
+    private AudioSource _audioSource;
+    private bool _isSound = false;
+    [SerializeField]private AudioClip _audioClip;
     [SerializeField] private Animator _teclaW;
     [SerializeField] private Animator _teclaE;
     [SerializeField] private Animator _teclaQ;
@@ -38,6 +41,11 @@ public class writer : MonoBehaviour
     [SerializeField] private TMP_Text _folha;
     public bool _canStart = false;
     [SerializeField] private Machine2 _machine2;
+
+    void Awake()
+    {
+        _audioSource = GetComponent<AudioSource>();
+    }
 
     void Update()
     {
@@ -153,6 +161,7 @@ public class writer : MonoBehaviour
             }
             if (Keyboard.current.backspaceKey.wasPressedThisFrame)
             {
+                PlaySound();
                 write(_teclaBackSpace, "");
                 if (_folha.text.Length > 0)
                 {
@@ -161,15 +170,21 @@ public class writer : MonoBehaviour
             }
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                //_folha.text = "";
+                PlaySound();
                 _machine2.VerificarResposta(_folha.text);
             }
         }
     }
 
+    private void PlaySound()
+    {
+        _audioSource.PlayOneShot(_audioClip);
+    }
+
     private void write(Animator tecla, string letra)
     {
         tecla.Play("Pressionado", 0, 0f);
+        PlaySound();
         _folha.text += letra;
     }
     public void Cancel()
