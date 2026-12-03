@@ -5,6 +5,6 @@ public class MudarCena : MonoBehaviour
 {
     public void IrParaTitle()
     {
-        SceneManager.LoadScene("Title");
+        SceneManager.LoadScene("Demo1");
     }
 }

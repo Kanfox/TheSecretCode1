@@ -7,6 +7,8 @@ public class DoorScenes : MonoBehaviour, Iinteractable
     [SerializeField] private string _name;
     [SerializeField] private float _fadeDuration = 1f;
     [SerializeField] private SceneTransition _sceneTransition;
+    private AudioSource _audioSource;
+    [SerializeField]private AudioClip _audioClip;
 
     private Outline _outline;
     private bool _isTransitioning;
@@ -14,6 +16,7 @@ public class DoorScenes : MonoBehaviour, Iinteractable
     private void Awake()
     {
         _outline = GetComponent<Outline>();
+        _audioSource = GetComponent<AudioSource>();
         if (_outline != null)
         {
             _outline.enabled = false;
@@ -44,6 +47,7 @@ public class DoorScenes : MonoBehaviour, Iinteractable
     public void Interact()
     {
         if (_isTransitioning) return;
+        _audioSource.PlayOneShot(_audioClip);
 
         if (_sceneTransition != null)
         {

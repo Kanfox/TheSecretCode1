@@ -4,7 +4,6 @@ using UnityEngine.InputSystem;
 
 public class Menu : MonoBehaviour
 {
-   // [SerializeField] private AudioSource _audioSource;
     [SerializeField] private GameObject _panel;
     private StarterAssets.FirstPersonController _firstPersonController;
     private bool _isPressed = false;
@@ -18,26 +17,23 @@ public class Menu : MonoBehaviour
 
     public void OnMenu(InputValue inputValue)
     {
-        //_audioSource.Play();
         _panel.SetActive(!_panel.activeSelf);
 
-        //bool MenuOpen = !_panel.activeSelf;
 
         if (!_isPressed)
         {
+            print("1");
             Cursor.visible = true;
             Cursor.lockState = CursorLockMode.None;
             _firstPersonController.enabled = false;
-            print("foi pressionado");
             _isPressed = true;
         }
         else
         {
+            print("2");
             Cursor.visible = false;
             Cursor.lockState = CursorLockMode.Locked;
             _firstPersonController.enabled = true;
-
-            print("foi pressionado de novo");
             _isPressed = false;
         }
     }
