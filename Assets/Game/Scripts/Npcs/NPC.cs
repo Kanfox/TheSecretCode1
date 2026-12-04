@@ -11,9 +11,17 @@ public class NPC : MonoBehaviour
     private int _curentPoints = 0;
     private bool _isWaiting = false;
 
+    [Header("Áudio de Passos")]
+    private AudioSource _audioSource;
+    [SerializeField] private AudioClip[] _audioClips;
+    [SerializeField] private float _stepInterval = 0.5f; // Tempo entre cada passo
+    private int _currentClipIndex = 0;
+    private Coroutine _footstepCoroutine;
+
     private void Start()
     {
         _rb = GetComponent<Rigidbody>();
+        _audioSource = GetComponent<AudioSource>();
 
         if (_points == null || _points.Length == 0)
         {
@@ -23,12 +31,16 @@ public class NPC : MonoBehaviour
         }
 
         _animator.SetBool("isWalking", true);
+
+        // Inicia o som de passos já que ele começa andando
+        if (_audioClips != null && _audioClips.Length > 0)
+        {
+            _footstepCoroutine = StartCoroutine(PlayFootstepsRoutine());
+        }
     }
 
     void FixedUpdate()
     {
-        // Se estiver esperando, zera a velocidade e SAI da função imediatamente.
-        // Isso impede que o NPC tente se mover ou girar durante a pausa.
         if (_isWaiting)
         {
             _rb.linearVelocity = Vector3.zero;
@@ -63,16 +75,49 @@ public class NPC : MonoBehaviour
         }
     }
 
+    private IEnumerator PlayFootstepsRoutine()
+    {
+        while (true)
+        {
+            // Se tiver áudios configurados e não estiver parado/esperando
+            if (_audioClips != null && _audioClips.Length > 0 && !_isWaiting)
+            {
+                // Toca o som atual da lista
+                _audioSource.PlayOneShot(_audioClips[_currentClipIndex]);
+
+                // Avança para o próximo som e reseta se chegar ao fim do array
+                _currentClipIndex = (_currentClipIndex + 1) % _audioClips.Length;
+            }
+
+            // Espera o tempo determinado antes de tocar o próximo passo
+            yield return new WaitForSeconds(_stepInterval);
+        }
+    }
+
     private IEnumerator WaitAndChooseNewPoint()
     {
         _isWaiting = true;
         _animator.SetBool("isWalking", false);
         _rb.linearVelocity = Vector3.zero; // Garante parada total
 
+        // Para os sons de passos imediatamente quando ele para
+        if (_footstepCoroutine != null)
+        {
+            StopCoroutine(_footstepCoroutine);
+        }
+        _audioSource.Stop();
+
         yield return new WaitForSeconds(5f);
 
         ChooseNewPoint();
         _animator.SetBool("isWalking", true);
+
+        // Retoma os passos quando voltar a andar
+        if (_audioClips != null && _audioClips.Length > 0)
+        {
+            _footstepCoroutine = StartCoroutine(PlayFootstepsRoutine());
+        }
+
         _isWaiting = false;
     }
 
