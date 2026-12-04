@@ -21,24 +21,32 @@ public class Door2 : MonoBehaviour, Iinteractable
 
     void Start()
     {
-        _audioSource = GetComponent<AudioSource>();
+        if (_audioSource == null)
+            _audioSource = GetComponent<AudioSource>();
+
         _outline = GetComponent<Outline>();
-        _outline.enabled = false;
+        if (_outline != null)
+            _outline.enabled = false;
+
         _collider = GetComponent<Collider>();
     }
 
     public void Update()
     {
+        if (!_isMove)
+            return;
+
         bool allFinished = true;
-        Quaternion target; 
-        foreach(var leaf in _doorLeaves)
+        float t = Mathf.Clamp01(Time.deltaTime * 5f * _smooth);
+
+        foreach (var leaf in _doorLeaves)
         {
             if (leaf._transform == null) continue;
 
             float targetAngleY = _open ? leaf._DoorOpenAngle : leaf._DoorCloseAngle;
-            target = Quaternion.Euler(0, targetAngleY, 0);
+            Quaternion target = Quaternion.Euler(0f, targetAngleY, 0f);
 
-            leaf._transform.localRotation = Quaternion.Slerp(leaf._transform.localRotation, target, Time.deltaTime * 5 * _smooth);
+            leaf._transform.localRotation = Quaternion.Slerp(leaf._transform.localRotation, target, t);
 
             if (Quaternion.Angle(leaf._transform.localRotation, target) > 0.5f)
             {
@@ -48,19 +56,13 @@ public class Door2 : MonoBehaviour, Iinteractable
             {
                 leaf._transform.localRotation = target;
             }
-            if (_open)
-            {
-                _collider.isTrigger = true;
-            }
-            else
-            {
-                _collider.isTrigger = false;
-            }
         }
+
+        if (_collider != null)
+            _collider.isTrigger = _open;
+
         if (allFinished)
-        {
             _isMove = false;
-        }
     }
 
     public void Interact()
@@ -71,8 +73,11 @@ public class Door2 : MonoBehaviour, Iinteractable
         _open = !_open;
         _isMove = true;
 
-        _audioSource.clip = _open ? _openDoor : _closeDoor;
-        _audioSource.Play();
+        if (_audioSource != null)
+        {
+            _audioSource.clip = _open ? _openDoor : _closeDoor;
+            _audioSource.Play();
+        }
     }
 
     public void ShowOutline()

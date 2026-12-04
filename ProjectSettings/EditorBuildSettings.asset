@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Cena Jogo.unity
     guid: f6a7a7d060ffab7419abbcb0ba6dbe59
   - enabled: 1
+    path: Assets/Game/Scenes/Demo1.unity
+    guid: 829a86ba161cdd840842063447f41aab
+  - enabled: 1
     path: Assets/Game/Scenes/SpaceShooter.unity
     guid: 1cb807f7e1807d2439e071a08dd1e393
   - enabled: 1
@@ -32,9 +35,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Game/Scenes/Start.unity
     guid: 80c92408c9904fa4bb0523d55718a031
-  - enabled: 1
-    path: Assets/Game/Scenes/Demo1.unity
-    guid: 829a86ba161cdd840842063447f41aab
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: febb3418d2dd0184094462a81b62bd49, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
